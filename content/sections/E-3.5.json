@@ -1,0 +1,465 @@
+{
+ "id": "E-3.5",
+ "intro": "How central banks use interest rates and the money supply to manage aggregate demand, and how well it works.",
+ "misconception": {
+  "wrong": "Monetary policy is the government changing taxes and spending.",
+  "right": "Monetary policy is run by the central bank (interest rates, money supply). Taxes and spending are fiscal policy."
+ },
+ "notes": [
+  {
+   "id": "cb",
+   "title": "Central banks and the goals of monetary policy",
+   "body": "**Monetary policy** is the use of **interest rates** and the **money supply** by the **central bank** to influence aggregate demand. In Kazakhstan this is the **National Bank of Kazakhstan**, which sets the **base rate** and follows an **inflation-targeting** regime with a floating tenge (since 2015).\n\nGoals: **low and stable inflation** (often a target around 2–5%), low unemployment, stable growth, and sometimes exchange-rate stability. Central banks are usually **independent** of the government, so that politicians cannot loosen policy before elections."
+  },
+  {
+   "id": "money",
+   "title": "Money and interest rates",
+   "body": "Money's functions: medium of exchange, store of value, unit of account. The **money supply** includes cash and bank deposits.\n\nThe **interest rate** is the price of borrowing money. In a simple **money market**, the demand for money slopes down (at higher interest rates, people prefer to hold interest-bearing assets), and the central bank fixes the money supply. Increasing the money supply lowers the equilibrium interest rate.\n\n**Real interest rate = nominal interest rate − inflation rate.** If inflation is higher than the nominal rate, savers lose purchasing power.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity of money",
+     "yLabel": "Interest rate",
+     "title": "The money market: the central bank sets the money supply; the interest rate is where money demand equals supply",
+     "lines": [
+      {
+       "id": "Dm",
+       "label": "Dm",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         9,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "Sm",
+       "label": "Sm",
+       "color": "s",
+       "pts": [
+        [
+         4,
+         0
+        ],
+        [
+         4,
+         9.6
+        ]
+       ]
+      },
+      {
+       "id": "Sm2",
+       "label": "Sm2",
+       "color": "s",
+       "pts": [
+        [
+         6,
+         0
+        ],
+        [
+         6,
+         9.6
+        ]
+       ],
+       "dash": true
+      }
+     ],
+     "points": [
+      {
+       "x": 4,
+       "y": 5,
+       "xTick": "M1",
+       "yTick": "i1"
+      },
+      {
+       "x": 6,
+       "y": 3,
+       "xTick": "M2",
+       "yTick": "i2"
+      }
+     ],
+     "alt": "The money market: the central bank sets the money supply; the interest rate is where money demand equals supply"
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "Tools of monetary policy",
+   "body": "- **Policy (base) interest rate**: the rate at which the central bank lends to commercial banks; it guides all other interest rates.\n- **Open market operations**: buying government bonds puts money into banks' reserves (expansionary); selling them takes it out (contractionary).\n- **Minimum reserve requirements**: the share of deposits banks must hold as reserves; lowering it lets banks lend more.\n- **Quantitative easing (QE)**: large-scale buying of bonds and other assets to inject money when interest rates are already near zero."
+  },
+  {
+   "id": "trans",
+   "title": "How it works and how well",
+   "body": "**Expansionary (easy) monetary policy** in a recession: lower interest rates → cheaper borrowing and less reward for saving → more consumption (C) and investment (I); often a weaker currency → more exports (X − M) → **AD shifts right**, raising real GDP and employment.\n\n**Contractionary (tight) monetary policy** against demand-pull inflation: higher rates → less C and I → AD shifts left.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Real GDP",
+     "yLabel": "Price level",
+     "title": "Expansionary monetary policy: lower interest rates raise C, I and net exports, so AD shifts right",
+     "lines": [
+      {
+       "id": "AD",
+       "label": "AD",
+       "color": "d",
+       "pts": [
+        [
+         -1.2,
+         9
+        ],
+        [
+         10.05,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "AD2",
+       "label": "AD2",
+       "color": "d",
+       "pts": [
+        [
+         0.4,
+         9
+        ],
+        [
+         11.65,
+         0
+        ]
+       ],
+       "dash": true
+      },
+      {
+       "id": "SRAS",
+       "label": "SRAS",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 4.333,
+       "y": 4.467,
+       "xTick": "Y1",
+       "yTick": "PL1"
+      },
+      {
+       "x": 5.222,
+       "y": 5.178,
+       "xTick": "Y2",
+       "yTick": "PL2"
+      }
+     ],
+     "alt": "Expansionary monetary policy: lower interest rates raise C, I and net exports, so AD shifts right"
+    }
+   ],
+   "after": "**Strengths**: decided quickly by an independent central bank; small, gradual changes are possible; no direct effect on the budget deficit; no political pressure.\n\n**Limitations**: **time lags** (about 18–24 months to affect inflation fully); in a deep recession low **confidence** means households and firms may not borrow even at very low rates (**liquidity trap**: rates cannot go much below zero); it cannot fix **cost-push** inflation without hurting output; it affects the whole economy, not one region; in economies where many loans are in foreign currency or where many people do not use banks, its effect is weaker."
+  },
+  {
+   "id": "hlmc",
+   "hl": true,
+   "title": "HL: money creation",
+   "body": "Commercial banks **create money** when they lend. A bank keeps a fraction of each deposit as reserves (the **reserve requirement**) and lends the rest; the loan is spent and deposited in another bank, which lends again, and so on.\n\n**Money multiplier = 1 ÷ reserve requirement.** With a 10% requirement, an initial deposit of $1,000 can support up to $10,000 of total deposits (a $9,000 increase in new money). In practice the effect is smaller because people hold cash and banks may keep extra reserves."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Monetary policy",
+   "def": "The use of interest rates and the money supply by the central bank to influence aggregate demand."
+  },
+  {
+   "term": "Central bank",
+   "def": "The institution that manages a country's currency, money supply and interest rates, and acts as banker to the government and to commercial banks."
+  },
+  {
+   "term": "Inflation targeting",
+   "def": "A monetary policy framework in which the central bank aims to keep inflation at or near an announced target."
+  },
+  {
+   "term": "Base (policy) interest rate",
+   "def": "The interest rate set by the central bank, which influences all other interest rates in the economy."
+  },
+  {
+   "term": "Open market operations",
+   "def": "The buying and selling of government bonds by the central bank to change the money supply."
+  },
+  {
+   "term": "Minimum reserve requirement",
+   "def": "The share of deposits that commercial banks must hold as reserves."
+  },
+  {
+   "term": "Quantitative easing",
+   "def": "Large-scale purchases of financial assets by a central bank to increase the money supply when interest rates are near zero."
+  },
+  {
+   "term": "Real interest rate",
+   "def": "The nominal interest rate minus the rate of inflation."
+  },
+  {
+   "term": "Money creation",
+   "def": "The process by which commercial banks increase the money supply by lending out part of their deposits.",
+   "hl": true
+  }
+ ],
+ "items": [
+  {
+   "id": "E-3.5-01",
+   "type": "classify",
+   "prompt": "Expansionary or contractionary monetary policy?",
+   "categories": [
+    {
+     "id": "ex",
+     "label": "Expansionary"
+    },
+    {
+     "id": "co",
+     "label": "Contractionary"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Cutting the base rate",
+     "cat": "ex",
+     "why": ""
+    },
+    {
+     "text": "Selling government bonds to banks",
+     "cat": "co",
+     "why": "Takes money out of the system."
+    },
+    {
+     "text": "Raising the minimum reserve requirement",
+     "cat": "co",
+     "why": "Banks can lend less."
+    },
+    {
+     "text": "Quantitative easing",
+     "cat": "ex",
+     "why": ""
+    },
+    {
+     "text": "Raising the base rate to fight inflation",
+     "cat": "co",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-3.5-02",
+   "type": "numeric",
+   "prompt": "A bank pays {n}% interest on savings. Inflation is {i}%. Calculate the real interest rate.",
+   "params": {
+    "n": [
+     1,
+     16,
+     0.5
+    ],
+    "i": [
+     1,
+     16,
+     0.5
+    ]
+   },
+   "solution": "Real rate = nominal − inflation = {n} − {i} = **{=n-i|1}%**. A negative real rate means savers lose purchasing power.",
+   "hypothetical": true,
+   "answer": "n-i",
+   "dp": 1,
+   "unit": "%",
+   "tol": {
+    "abs": 0.01
+   }
+  },
+  {
+   "id": "E-3.5-03",
+   "type": "mcq",
+   "prompt": "Which is the correct transmission of a cut in interest rates?",
+   "options": [
+    {
+     "text": "Cheaper borrowing → more consumption and investment → AD shifts right → higher real GDP",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Cheaper borrowing → SRAS shifts left → inflation",
+     "correct": false,
+     "why": "Interest rates work mainly through AD."
+    },
+    {
+     "text": "Higher saving → more consumption",
+     "correct": false,
+     "why": "Lower rates reduce the reward for saving."
+    },
+    {
+     "text": "Stronger currency → more exports",
+     "correct": false,
+     "why": "Lower rates usually weaken the currency."
+    }
+   ]
+  },
+  {
+   "id": "E-3.5-04",
+   "type": "multi",
+   "prompt": "Why might a cut in interest rates fail to raise AD in a deep recession? Choose all that apply.",
+   "options": [
+    {
+     "text": "Consumer and business confidence is very low",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Banks are unwilling to lend",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Rates are already near zero and cannot be cut much further",
+     "correct": true,
+     "why": "The zero lower bound."
+    },
+    {
+     "text": "Interest rates have no effect on borrowing ever",
+     "correct": false,
+     "why": "They usually do."
+    }
+   ]
+  },
+  {
+   "id": "E-3.5-05",
+   "type": "mcq",
+   "prompt": "Why is contractionary monetary policy less suitable for cost-push inflation?",
+   "options": [
+    {
+     "text": "It reduces AD, which lowers output further when SRAS has already fallen",
+     "correct": true,
+     "why": "It cuts inflation at the cost of a deeper fall in output and employment."
+    },
+    {
+     "text": "It always increases inflation",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "It shifts SRAS left",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "It has no effect on prices",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-3.5-06",
+   "type": "numeric",
+   "prompt": "The reserve requirement is {r}%. Calculate the money multiplier.",
+   "params": {
+    "r": [
+     5,
+     25,
+     5
+    ]
+   },
+   "solution": "Money multiplier = 1 ÷ reserve requirement = 1 ÷ {=r/100} = **{=100/r}**.",
+   "hypothetical": true,
+   "answer": "100/r",
+   "dp": 2,
+   "tol": {
+    "abs": 0.011
+   },
+   "hl": true
+  },
+  {
+   "id": "E-3.5-07",
+   "type": "mcq",
+   "prompt": "Why are central banks usually made independent of the government?",
+   "options": [
+    {
+     "text": "So interest-rate decisions are not driven by short-term political goals such as elections",
+     "correct": true,
+     "why": "This makes inflation targets more credible."
+    },
+    {
+     "text": "So they can set tax rates",
+     "correct": false,
+     "why": "That is fiscal policy."
+    },
+    {
+     "text": "So they can avoid all time lags",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "So they can fix the exchange rate",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-3.5-P1a",
+   "paper": "P1",
+   "kind": "p1a",
+   "marks": 10,
+   "minutes": 20,
+   "minWords": 250,
+   "diagram": true,
+   "title": "Paper 1 (a): monetary policy against inflation",
+   "prompt": "Explain how a central bank could use monetary policy to reduce demand-pull inflation. [10]",
+   "keyTerms": [
+    "monetary policy",
+    "central bank",
+    "interest rate",
+    "demand-pull",
+    "aggregate demand|AD",
+    "consumption",
+    "investment",
+    "exchange rate|appreciat",
+    "price level"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define monetary policy and demand-pull inflation."
+    },
+    {
+     "id": "diag",
+     "text": "My AD/AS diagram shows AD shifting left, with PL and Y falling."
+    },
+    {
+     "id": "chain",
+     "text": "I explain the chain: higher rate → borrowing dearer, saving more attractive → C and I fall (and appreciation → X − M falls) → AD left → lower inflation."
+    },
+    {
+     "id": "tools",
+     "text": "I mention another tool (open market operations, reserve requirements)."
+    },
+    {
+     "id": "ex",
+     "text": "I refer to a real central bank (e.g. the National Bank of Kazakhstan's base rate)."
+    }
+   ],
+   "model": "**Monetary policy** is the use of interest rates and the money supply by the central bank to influence aggregate demand. **Demand-pull inflation** occurs when AD grows faster than the economy's capacity to produce.\n\nTo reduce demand-pull inflation, the central bank uses **contractionary monetary policy**. Its main tool is the policy interest rate; the National Bank of Kazakhstan, for example, raises its base rate when inflation is above target. A higher base rate raises the interest rates that commercial banks charge on loans and pay on deposits.\n\nHigher rates make borrowing more expensive, so households spend less on goods bought on credit, such as cars and housing, and the higher return on savings encourages saving instead of spending: **consumption falls**. Firms face higher costs of borrowing, so fewer investment projects are profitable: **investment falls**. Higher interest rates may also attract foreign capital and cause the currency to appreciate, making exports dearer and imports cheaper, so **net exports fall**.\n\nAs C, I and (X − M) fall, **AD shifts left** from AD1 to AD2. In the diagram, the price level rises less, or falls, from PL1 to PL2, and real GDP falls from Y1 to Y2, reducing the inflationary gap. The central bank could also sell government bonds through **open market operations** or raise reserve requirements, reducing the money supply and banks' ability to lend.",
+   "defineTerm": "monetary policy"
+  }
+ ]
+}

@@ -1,0 +1,1501 @@
+{
+ "id": "E-3.4",
+ "intro": "How inequality and poverty are measured (Lorenz curve, Gini coefficient, poverty lines), their causes and consequences, and the role of taxes and transfers.",
+ "misconception": {
+  "wrong": "A progressive tax means the rich pay more money in tax.",
+  "right": "A progressive tax means the rich pay a higher *percentage* (average tax rate) of their income. With a flat tax the rich also pay more money, but the same percentage."
+ },
+ "notes": [
+  {
+   "id": "concepts",
+   "title": "Equality, equity, income and wealth",
+   "body": "- **Income** is a flow (earnings per year); **wealth** is a stock (assets owned: property, savings, shares). Wealth is usually far more unequally distributed than income.\n- **Equality** means everyone has the same; **equity** means fairness. Most debates are about how much inequality is fair.\n- **Inequality of opportunity** (unequal access to education, health care, jobs) is widely seen as unfair even by those who accept some inequality of outcome."
+  },
+  {
+   "id": "measure",
+   "title": "Measuring inequality: the Lorenz curve and Gini coefficient",
+   "body": "The **Lorenz curve** plots the cumulative share of income received by the cumulative share of the population, from poorest to richest. Perfect equality is the 45° **line of equality**; the more the curve bows away from it, the more unequal the distribution.\n\nThe **Gini coefficient** = area A ÷ (area A + area B), where A is between the line of equality and the Lorenz curve and B is under the Lorenz curve. It ranges from **0** (perfect equality) to **1** (one person has everything); sometimes shown as 0–100.\n\n**Limitations**: one number cannot show *where* the inequality is (the top or the bottom); different Lorenz curves can give the same Gini; income data may miss informal income and the very rich; it does not measure wealth or opportunity. Other measures: **income shares** (e.g. top 10% vs bottom 40%), the **Palma ratio**.",
+   "diagrams": [
+    {
+     "w": 100,
+     "h": 100,
+     "xLabel": "Cumulative % of population",
+     "yLabel": "Cumulative % of income",
+     "title": "Lorenz curve: the further it bows away from the line of equality, the more unequal the distribution",
+     "lines": [
+      {
+       "id": "eq",
+       "label": "Line of equality",
+       "color": "x",
+       "pts": [
+        [
+         0,
+         0
+        ],
+        [
+         100,
+         100
+        ]
+       ]
+      },
+      {
+       "id": "L1",
+       "label": "Lorenz curve",
+       "color": "d",
+       "pts": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         2.5,
+         0.03
+        ],
+        [
+         5.0,
+         0.137
+        ],
+        [
+         7.5,
+         0.335
+        ],
+        [
+         10.0,
+         0.631
+        ],
+        [
+         12.5,
+         1.031
+        ],
+        [
+         15.0,
+         1.54
+        ],
+        [
+         17.5,
+         2.161
+        ],
+        [
+         20.0,
+         2.899
+        ],
+        [
+         22.5,
+         3.757
+        ],
+        [
+         25.0,
+         4.737
+        ],
+        [
+         27.5,
+         5.842
+        ],
+        [
+         30.0,
+         7.074
+        ],
+        [
+         32.5,
+         8.436
+        ],
+        [
+         35.0,
+         9.93
+        ],
+        [
+         37.5,
+         11.558
+        ],
+        [
+         40.0,
+         13.321
+        ],
+        [
+         42.5,
+         15.221
+        ],
+        [
+         45.0,
+         17.261
+        ],
+        [
+         47.5,
+         19.441
+        ],
+        [
+         50.0,
+         21.764
+        ],
+        [
+         52.5,
+         24.23
+        ],
+        [
+         55.0,
+         26.841
+        ],
+        [
+         57.5,
+         29.598
+        ],
+        [
+         60.0,
+         32.504
+        ],
+        [
+         62.5,
+         35.558
+        ],
+        [
+         65.0,
+         38.762
+        ],
+        [
+         67.5,
+         42.118
+        ],
+        [
+         70.0,
+         45.626
+        ],
+        [
+         72.5,
+         49.288
+        ],
+        [
+         75.0,
+         53.105
+        ],
+        [
+         77.5,
+         57.077
+        ],
+        [
+         80.0,
+         61.207
+        ],
+        [
+         82.5,
+         65.494
+        ],
+        [
+         85.0,
+         69.939
+        ],
+        [
+         87.5,
+         74.545
+        ],
+        [
+         90.0,
+         79.311
+        ],
+        [
+         92.5,
+         84.239
+        ],
+        [
+         95.0,
+         89.329
+        ],
+        [
+         97.5,
+         94.582
+        ],
+        [
+         100.0,
+         100.0
+        ]
+       ],
+       "labelAt": [
+        72,
+        44
+       ]
+      },
+      {
+       "id": "L2",
+       "label": "More unequal",
+       "color": "s",
+       "pts": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         2.5,
+         0.0
+        ],
+        [
+         5.0,
+         0.001
+        ],
+        [
+         7.5,
+         0.003
+        ],
+        [
+         10.0,
+         0.01
+        ],
+        [
+         12.5,
+         0.024
+        ],
+        [
+         15.0,
+         0.051
+        ],
+        [
+         17.5,
+         0.094
+        ],
+        [
+         20.0,
+         0.16
+        ],
+        [
+         22.5,
+         0.256
+        ],
+        [
+         25.0,
+         0.391
+        ],
+        [
+         27.5,
+         0.572
+        ],
+        [
+         30.0,
+         0.81
+        ],
+        [
+         32.5,
+         1.116
+        ],
+        [
+         35.0,
+         1.501
+        ],
+        [
+         37.5,
+         1.978
+        ],
+        [
+         40.0,
+         2.56
+        ],
+        [
+         42.5,
+         3.263
+        ],
+        [
+         45.0,
+         4.101
+        ],
+        [
+         47.5,
+         5.091
+        ],
+        [
+         50.0,
+         6.25
+        ],
+        [
+         52.5,
+         7.597
+        ],
+        [
+         55.0,
+         9.151
+        ],
+        [
+         57.5,
+         10.931
+        ],
+        [
+         60.0,
+         12.96
+        ],
+        [
+         62.5,
+         15.259
+        ],
+        [
+         65.0,
+         17.851
+        ],
+        [
+         67.5,
+         20.759
+        ],
+        [
+         70.0,
+         24.01
+        ],
+        [
+         72.5,
+         27.628
+        ],
+        [
+         75.0,
+         31.641
+        ],
+        [
+         77.5,
+         36.075
+        ],
+        [
+         80.0,
+         40.96
+        ],
+        [
+         82.5,
+         46.325
+        ],
+        [
+         85.0,
+         52.201
+        ],
+        [
+         87.5,
+         58.618
+        ],
+        [
+         90.0,
+         65.61
+        ],
+        [
+         92.5,
+         73.209
+        ],
+        [
+         95.0,
+         81.451
+        ],
+        [
+         97.5,
+         90.369
+        ],
+        [
+         100.0,
+         100.0
+        ]
+       ],
+       "dash": true,
+       "labelAt": [
+        78,
+        30
+       ]
+      }
+     ],
+     "regions": [
+      {
+       "id": "A",
+       "pts": [
+        [
+         0,
+         0
+        ],
+        [
+         100,
+         100
+        ],
+        [
+         97.5,
+         94.58
+        ],
+        [
+         95.0,
+         89.33
+        ],
+        [
+         92.5,
+         84.24
+        ],
+        [
+         90.0,
+         79.31
+        ],
+        [
+         87.5,
+         74.54
+        ],
+        [
+         85.0,
+         69.94
+        ],
+        [
+         82.5,
+         65.49
+        ],
+        [
+         80.0,
+         61.21
+        ],
+        [
+         77.5,
+         57.08
+        ],
+        [
+         75.0,
+         53.1
+        ],
+        [
+         72.5,
+         49.29
+        ],
+        [
+         70.0,
+         45.63
+        ],
+        [
+         67.5,
+         42.12
+        ],
+        [
+         65.0,
+         38.76
+        ],
+        [
+         62.5,
+         35.56
+        ],
+        [
+         60.0,
+         32.5
+        ],
+        [
+         57.5,
+         29.6
+        ],
+        [
+         55.0,
+         26.84
+        ],
+        [
+         52.5,
+         24.23
+        ],
+        [
+         50.0,
+         21.76
+        ],
+        [
+         47.5,
+         19.44
+        ],
+        [
+         45.0,
+         17.26
+        ],
+        [
+         42.5,
+         15.22
+        ],
+        [
+         40.0,
+         13.32
+        ],
+        [
+         37.5,
+         11.56
+        ],
+        [
+         35.0,
+         9.93
+        ],
+        [
+         32.5,
+         8.44
+        ],
+        [
+         30.0,
+         7.07
+        ],
+        [
+         27.5,
+         5.84
+        ],
+        [
+         25.0,
+         4.74
+        ],
+        [
+         22.5,
+         3.76
+        ],
+        [
+         20.0,
+         2.9
+        ],
+        [
+         17.5,
+         2.16
+        ],
+        [
+         15.0,
+         1.54
+        ],
+        [
+         12.5,
+         1.03
+        ],
+        [
+         10.0,
+         0.63
+        ],
+        [
+         7.5,
+         0.34
+        ],
+        [
+         5.0,
+         0.14
+        ],
+        [
+         2.5,
+         0.03
+        ]
+       ],
+       "fill": "a",
+       "shade": true,
+       "tag": "A"
+      }
+     ],
+     "marks": [
+      {
+       "x": 68,
+       "y": 14,
+       "text": "B"
+      }
+     ],
+     "alt": "Lorenz curve: the further it bows away from the line of equality, the more unequal the distribution"
+    }
+   ]
+  },
+  {
+   "id": "poverty",
+   "title": "Poverty",
+   "body": "- **Absolute poverty**: income below what is needed for basic necessities (food, shelter, clothing). The World Bank's international poverty line is set in US dollars per person per day at PPP (check the current value on the World Bank's site before quoting it).\n- **Relative poverty**: income well below the typical income in that society, often below 50% or 60% of median income.\n- **Multidimensional poverty**: deprivation in health, education and living standards together, measured by the **Multidimensional Poverty Index (MPI)** of UNDP and Oxford (OPHI).\n- Kazakhstan measures poverty against a **subsistence minimum** published by the government; the Bureau of National Statistics reports the share of people below it.\n\n**Difficulties of measurement**: setting a line is a value judgement; household surveys miss homeless people and informal income; prices differ between regions."
+  },
+  {
+   "id": "causes",
+   "title": "Causes and consequences of inequality and poverty",
+   "body": "**Causes**: unequal ownership of factors of production (land, capital, inherited wealth); differences in education, skills and health (**human capital**); discrimination by gender, ethnicity or region; unemployment; technological change that raises the pay of skilled workers; globalisation; tax and benefit systems; regional differences (urban vs rural).\n\n**Consequences**: lower living standards and health for the poor; **lower intergenerational mobility** (poverty passed to children); under-investment in human capital, which lowers potential growth; social and political tension; higher crime; greater power of the rich over policy. Some argue a degree of inequality is needed to provide **incentives** to work, invest and take risks."
+  },
+  {
+   "id": "tax",
+   "title": "Taxation",
+   "body": "- **Direct taxes** are taxes on income and wealth, paid directly to the government (personal income tax, corporate income tax, property tax).\n- **Indirect taxes** are taxes on spending (VAT, excise duties).\n\n- **Progressive tax**: the average tax rate rises as income rises (the rich pay a larger *share* of their income). This reduces inequality.\n- **Proportional (flat) tax**: everyone pays the same percentage.\n- **Regressive tax**: the average tax rate falls as income rises. Indirect taxes are regressive in effect, because low-income households spend a larger share of their income.\n\n- **Average tax rate** = total tax ÷ total income × 100. **Marginal tax rate** = the tax rate on the *last* unit of income earned (the rate in the highest tax band reached).\n\nKazakhstan used a flat 10% personal income tax for many years; the new Tax Code in force from 2026 changed the rules, so check the current bands on the State Revenue Committee site (kgd.gov.kz) before quoting them."
+  },
+  {
+   "id": "pol",
+   "title": "Policies to reduce inequality and poverty",
+   "body": "- **Progressive taxation**, taxes on wealth, property and inheritance.\n- **Transfer payments**: pensions, unemployment benefits, child benefits, **targeted social assistance** (Kazakhstan's ASP for low-income families).\n- **Investment in human capital**: free and better education and health care, especially for low-income and rural areas.\n- **Minimum wage** legislation.\n- **Universal basic income** (UBI): a regular payment to everyone, tested in some countries.\n- Policies against **discrimination**; improving access to credit (microfinance).\n\n**Evaluation**: higher taxes may reduce incentives to work or invest and encourage tax avoidance; benefits cost money (opportunity cost) and can create a 'poverty trap' if they are withdrawn as soon as people earn more; minimum wages may reduce employment if set too high; education spending works only in the long run but tackles causes rather than symptoms."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Income",
+   "def": "A flow of money received over a period of time, such as wages or interest."
+  },
+  {
+   "term": "Wealth",
+   "def": "The stock of assets owned at a point in time, such as property, savings and shares."
+  },
+  {
+   "term": "Lorenz curve",
+   "def": "A curve showing the cumulative share of income received by cumulative shares of the population."
+  },
+  {
+   "term": "Gini coefficient",
+   "def": "A measure of inequality equal to A ÷ (A + B) on a Lorenz diagram, from 0 (perfect equality) to 1."
+  },
+  {
+   "term": "Absolute poverty",
+   "def": "Having an income below the level needed to meet basic needs."
+  },
+  {
+   "term": "Relative poverty",
+   "def": "Having an income well below the typical income in one's society, e.g. below 50% of median income."
+  },
+  {
+   "term": "Multidimensional Poverty Index (MPI)",
+   "def": "A measure of poverty based on deprivations in health, education and living standards."
+  },
+  {
+   "term": "Direct tax",
+   "def": "A tax on income or wealth paid directly to the government."
+  },
+  {
+   "term": "Indirect tax",
+   "def": "A tax on spending on goods and services."
+  },
+  {
+   "term": "Progressive tax",
+   "def": "A tax where the average tax rate rises as income rises."
+  },
+  {
+   "term": "Regressive tax",
+   "def": "A tax where the average tax rate falls as income rises."
+  },
+  {
+   "term": "Proportional tax",
+   "def": "A tax where the average tax rate is the same at all income levels."
+  },
+  {
+   "term": "Average tax rate",
+   "def": "Total tax paid as a percentage of total income."
+  },
+  {
+   "term": "Marginal tax rate",
+   "def": "The tax rate paid on an additional unit of income."
+  },
+  {
+   "term": "Transfer payment",
+   "def": "A payment from the government to an individual with no good or service in return, such as a pension."
+  },
+  {
+   "term": "Universal basic income",
+   "def": "A regular, unconditional payment made by the government to every individual."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-3.4-01",
+   "type": "area",
+   "prompt": "Click **area A**, which is used to calculate the Gini coefficient.",
+   "diagram": {
+    "w": 100,
+    "h": 100,
+    "xLabel": "Cumulative % of population",
+    "yLabel": "Cumulative % of income",
+    "title": "Lorenz curve: the further it bows away from the line of equality, the more unequal the distribution",
+    "lines": [
+     {
+      "id": "eq",
+      "label": "Line of equality",
+      "color": "x",
+      "pts": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        100
+       ]
+      ]
+     },
+     {
+      "id": "L1",
+      "label": "Lorenz curve",
+      "color": "d",
+      "pts": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        2.5,
+        0.03
+       ],
+       [
+        5.0,
+        0.137
+       ],
+       [
+        7.5,
+        0.335
+       ],
+       [
+        10.0,
+        0.631
+       ],
+       [
+        12.5,
+        1.031
+       ],
+       [
+        15.0,
+        1.54
+       ],
+       [
+        17.5,
+        2.161
+       ],
+       [
+        20.0,
+        2.899
+       ],
+       [
+        22.5,
+        3.757
+       ],
+       [
+        25.0,
+        4.737
+       ],
+       [
+        27.5,
+        5.842
+       ],
+       [
+        30.0,
+        7.074
+       ],
+       [
+        32.5,
+        8.436
+       ],
+       [
+        35.0,
+        9.93
+       ],
+       [
+        37.5,
+        11.558
+       ],
+       [
+        40.0,
+        13.321
+       ],
+       [
+        42.5,
+        15.221
+       ],
+       [
+        45.0,
+        17.261
+       ],
+       [
+        47.5,
+        19.441
+       ],
+       [
+        50.0,
+        21.764
+       ],
+       [
+        52.5,
+        24.23
+       ],
+       [
+        55.0,
+        26.841
+       ],
+       [
+        57.5,
+        29.598
+       ],
+       [
+        60.0,
+        32.504
+       ],
+       [
+        62.5,
+        35.558
+       ],
+       [
+        65.0,
+        38.762
+       ],
+       [
+        67.5,
+        42.118
+       ],
+       [
+        70.0,
+        45.626
+       ],
+       [
+        72.5,
+        49.288
+       ],
+       [
+        75.0,
+        53.105
+       ],
+       [
+        77.5,
+        57.077
+       ],
+       [
+        80.0,
+        61.207
+       ],
+       [
+        82.5,
+        65.494
+       ],
+       [
+        85.0,
+        69.939
+       ],
+       [
+        87.5,
+        74.545
+       ],
+       [
+        90.0,
+        79.311
+       ],
+       [
+        92.5,
+        84.239
+       ],
+       [
+        95.0,
+        89.329
+       ],
+       [
+        97.5,
+        94.582
+       ],
+       [
+        100.0,
+        100.0
+       ]
+      ],
+      "labelAt": [
+       72,
+       44
+      ]
+     },
+     {
+      "id": "L2",
+      "label": "More unequal",
+      "color": "s",
+      "pts": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        2.5,
+        0.0
+       ],
+       [
+        5.0,
+        0.001
+       ],
+       [
+        7.5,
+        0.003
+       ],
+       [
+        10.0,
+        0.01
+       ],
+       [
+        12.5,
+        0.024
+       ],
+       [
+        15.0,
+        0.051
+       ],
+       [
+        17.5,
+        0.094
+       ],
+       [
+        20.0,
+        0.16
+       ],
+       [
+        22.5,
+        0.256
+       ],
+       [
+        25.0,
+        0.391
+       ],
+       [
+        27.5,
+        0.572
+       ],
+       [
+        30.0,
+        0.81
+       ],
+       [
+        32.5,
+        1.116
+       ],
+       [
+        35.0,
+        1.501
+       ],
+       [
+        37.5,
+        1.978
+       ],
+       [
+        40.0,
+        2.56
+       ],
+       [
+        42.5,
+        3.263
+       ],
+       [
+        45.0,
+        4.101
+       ],
+       [
+        47.5,
+        5.091
+       ],
+       [
+        50.0,
+        6.25
+       ],
+       [
+        52.5,
+        7.597
+       ],
+       [
+        55.0,
+        9.151
+       ],
+       [
+        57.5,
+        10.931
+       ],
+       [
+        60.0,
+        12.96
+       ],
+       [
+        62.5,
+        15.259
+       ],
+       [
+        65.0,
+        17.851
+       ],
+       [
+        67.5,
+        20.759
+       ],
+       [
+        70.0,
+        24.01
+       ],
+       [
+        72.5,
+        27.628
+       ],
+       [
+        75.0,
+        31.641
+       ],
+       [
+        77.5,
+        36.075
+       ],
+       [
+        80.0,
+        40.96
+       ],
+       [
+        82.5,
+        46.325
+       ],
+       [
+        85.0,
+        52.201
+       ],
+       [
+        87.5,
+        58.618
+       ],
+       [
+        90.0,
+        65.61
+       ],
+       [
+        92.5,
+        73.209
+       ],
+       [
+        95.0,
+        81.451
+       ],
+       [
+        97.5,
+        90.369
+       ],
+       [
+        100.0,
+        100.0
+       ]
+      ],
+      "dash": true,
+      "labelAt": [
+       78,
+       30
+      ]
+     }
+    ],
+    "regions": [
+     {
+      "id": "A",
+      "pts": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        100
+       ],
+       [
+        97.5,
+        94.58
+       ],
+       [
+        95.0,
+        89.33
+       ],
+       [
+        92.5,
+        84.24
+       ],
+       [
+        90.0,
+        79.31
+       ],
+       [
+        87.5,
+        74.54
+       ],
+       [
+        85.0,
+        69.94
+       ],
+       [
+        82.5,
+        65.49
+       ],
+       [
+        80.0,
+        61.21
+       ],
+       [
+        77.5,
+        57.08
+       ],
+       [
+        75.0,
+        53.1
+       ],
+       [
+        72.5,
+        49.29
+       ],
+       [
+        70.0,
+        45.63
+       ],
+       [
+        67.5,
+        42.12
+       ],
+       [
+        65.0,
+        38.76
+       ],
+       [
+        62.5,
+        35.56
+       ],
+       [
+        60.0,
+        32.5
+       ],
+       [
+        57.5,
+        29.6
+       ],
+       [
+        55.0,
+        26.84
+       ],
+       [
+        52.5,
+        24.23
+       ],
+       [
+        50.0,
+        21.76
+       ],
+       [
+        47.5,
+        19.44
+       ],
+       [
+        45.0,
+        17.26
+       ],
+       [
+        42.5,
+        15.22
+       ],
+       [
+        40.0,
+        13.32
+       ],
+       [
+        37.5,
+        11.56
+       ],
+       [
+        35.0,
+        9.93
+       ],
+       [
+        32.5,
+        8.44
+       ],
+       [
+        30.0,
+        7.07
+       ],
+       [
+        27.5,
+        5.84
+       ],
+       [
+        25.0,
+        4.74
+       ],
+       [
+        22.5,
+        3.76
+       ],
+       [
+        20.0,
+        2.9
+       ],
+       [
+        17.5,
+        2.16
+       ],
+       [
+        15.0,
+        1.54
+       ],
+       [
+        12.5,
+        1.03
+       ],
+       [
+        10.0,
+        0.63
+       ],
+       [
+        7.5,
+        0.34
+       ],
+       [
+        5.0,
+        0.14
+       ],
+       [
+        2.5,
+        0.03
+       ]
+      ],
+      "fill": "a",
+      "shade": true,
+      "tag": "A"
+     }
+    ],
+    "marks": [
+     {
+      "x": 68,
+      "y": 14,
+      "text": "B"
+     }
+    ],
+    "alt": "Lorenz curve: the further it bows away from the line of equality, the more unequal the distribution"
+   },
+   "answer": [
+    "A"
+   ],
+   "explanation": "A is the area between the line of equality and the Lorenz curve. Gini = A ÷ (A + B)."
+  },
+  {
+   "id": "E-3.4-02",
+   "type": "mcq",
+   "prompt": "A country's Gini coefficient rises from 0.28 to 0.36. This means:",
+   "options": [
+    {
+     "text": "Income has become more unequally distributed",
+     "correct": true,
+     "why": "Closer to 1 means more unequal."
+    },
+    {
+     "text": "Income has become more equal",
+     "correct": false,
+     "why": "That would be a fall."
+    },
+    {
+     "text": "Average income has risen",
+     "correct": false,
+     "why": "The Gini says nothing about the average."
+    },
+    {
+     "text": "Absolute poverty has fallen",
+     "correct": false,
+     "why": "Not necessarily."
+    }
+   ]
+  },
+  {
+   "id": "E-3.4-03",
+   "type": "numeric",
+   "prompt": "On a Lorenz diagram, area A = {a} and area B = {b} (in square units). Calculate the Gini coefficient.",
+   "params": {
+    "a": [
+     500,
+     2500,
+     100
+    ],
+    "b": [
+     2500,
+     4500,
+     100
+    ]
+   },
+   "solution": "Gini = A ÷ (A + B) = {a} ÷ {=a+b} = **{=a/(a+b)}**.",
+   "hypothetical": true,
+   "answer": "a/(a+b)",
+   "dp": 2,
+   "tol": {
+    "abs": 0.006
+   }
+  },
+  {
+   "id": "E-3.4-04",
+   "type": "classify",
+   "prompt": "Progressive, proportional or regressive?",
+   "categories": [
+    {
+     "id": "pr",
+     "label": "Progressive"
+    },
+    {
+     "id": "fl",
+     "label": "Proportional"
+    },
+    {
+     "id": "re",
+     "label": "Regressive"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Everyone pays 10% of income",
+     "cat": "fl",
+     "why": ""
+    },
+    {
+     "text": "0% on the first $10,000, 20% above it",
+     "cat": "pr",
+     "why": "Average rate rises with income."
+    },
+    {
+     "text": "VAT on food, for households who spend a larger share of their income on food when poor",
+     "cat": "re",
+     "why": ""
+    },
+    {
+     "text": "A fixed $100 annual charge per adult, whatever their income",
+     "cat": "re",
+     "why": "It is a larger share of a small income."
+    }
+   ]
+  },
+  {
+   "id": "E-3.4-05",
+   "type": "numeric",
+   "prompt": "Income tax: 0% on the first $10,000, {r1}% on income from $10,001 to $40,000 and {r2}% on income above $40,000. A person earns ${y}. Calculate the total tax paid.",
+   "params": {
+    "r1": [
+     10,
+     20,
+     5
+    ],
+    "r2": [
+     25,
+     40,
+     5
+    ],
+    "y": [
+     42000,
+     90000,
+     2000
+    ]
+   },
+   "solution": "Band 2: $30,000 × {r1}% = ${=30000*r1/100}. Band 3: (${y} − $40,000) × {r2}% = ${=(y-40000)*r2/100}. Total = **${=30000*r1/100 + (y-40000)*r2/100}**. The marginal rate is {r2}%; the average rate is {=(30000*r1/100 + (y-40000)*r2/100)/y*100|1}%.",
+   "hypothetical": true,
+   "answer": "30000*r1/100 + (y-40000)*r2/100",
+   "dp": 2,
+   "unit": "$",
+   "tol": {
+    "abs": 0.6
+   }
+  },
+  {
+   "id": "E-3.4-06",
+   "type": "numeric",
+   "prompt": "Income tax: 0% on the first $10,000, {r1}% on income from $10,001 to $40,000 and {r2}% above $40,000. Calculate the average tax rate of a person earning ${y}.",
+   "params": {
+    "r1": [
+     10,
+     20,
+     5
+    ],
+    "r2": [
+     25,
+     40,
+     5
+    ],
+    "y": [
+     42000,
+     90000,
+     2000
+    ]
+   },
+   "solution": "Tax = 30,000 × {r1}% + ({y} − 40,000) × {r2}% = ${=30000*r1/100 + (y-40000)*r2/100}. Average rate = tax ÷ income × 100 = **{=(30000*r1/100 + (y-40000)*r2/100)/y*100|1}%**.",
+   "hypothetical": true,
+   "answer": "(30000*r1/100 + (y-40000)*r2/100)/y*100",
+   "dp": 1,
+   "unit": "%",
+   "tol": {
+    "abs": 0.06
+   }
+  },
+  {
+   "id": "E-3.4-07",
+   "type": "classify",
+   "prompt": "Absolute, relative or multidimensional poverty?",
+   "categories": [
+    {
+     "id": "ab",
+     "label": "Absolute"
+    },
+    {
+     "id": "re",
+     "label": "Relative"
+    },
+    {
+     "id": "mu",
+     "label": "Multidimensional"
+    }
+   ],
+   "statements": [
+    {
+     "text": "A family cannot afford enough food to meet basic nutritional needs",
+     "cat": "ab",
+     "why": ""
+    },
+    {
+     "text": "A household earns less than 50% of the median income",
+     "cat": "re",
+     "why": ""
+    },
+    {
+     "text": "A household lacks clean water, a child is out of school and an adult is malnourished",
+     "cat": "mu",
+     "why": "Several deprivations at once."
+    }
+   ]
+  },
+  {
+   "id": "E-3.4-08",
+   "type": "multi",
+   "prompt": "Which are possible drawbacks of very high marginal tax rates on top incomes? Choose all that apply.",
+   "options": [
+    {
+     "text": "Reduced incentives to work extra hours or take risks",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "More tax avoidance and evasion",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Highly skilled workers moving abroad",
+     "correct": true,
+     "why": "A 'brain drain'."
+    },
+    {
+     "text": "They always reduce tax revenue to zero",
+     "correct": false,
+     "why": "No: revenue effects are uncertain."
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-3.4-P1b",
+   "paper": "P1",
+   "kind": "p1b",
+   "marks": 15,
+   "minutes": 30,
+   "minWords": 450,
+   "diagram": true,
+   "title": "Paper 1 (b): reducing income inequality",
+   "prompt": "Using real-world examples, evaluate the effectiveness of progressive taxation and transfer payments in reducing income inequality. [15]",
+   "keyTerms": [
+    "progressive",
+    "transfer payments|benefits|pensions",
+    "Lorenz",
+    "Gini",
+    "incentive",
+    "tax avoidance|evasion",
+    "opportunity cost",
+    "poverty trap",
+    "however|on the other hand",
+    "in conclusion|overall"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define progressive taxation and transfer payments."
+    },
+    {
+     "id": "diag",
+     "text": "I draw a Lorenz curve shifting towards the line of equality."
+    },
+    {
+     "id": "mech",
+     "text": "I explain how each policy changes the distribution of disposable income."
+    },
+    {
+     "id": "ex",
+     "text": "I use real examples with detail (e.g. Kazakhstan's targeted social assistance, Nordic tax systems)."
+    },
+    {
+     "id": "eval",
+     "text": "I evaluate: incentives, avoidance, cost and opportunity cost, targeting, poverty trap, causes vs symptoms."
+    },
+    {
+     "id": "judge",
+     "text": "I reach a justified conclusion."
+    }
+   ],
+   "model": "A **progressive tax** is one where the average tax rate rises as income rises. **Transfer payments** are payments from the government to individuals, such as pensions and social assistance, for which no good or service is provided in return. Both are used to reduce **income inequality**, which is shown by a Lorenz curve that bows away from the line of equality and measured by the Gini coefficient.\n\n**How they work.** A progressive tax takes a larger share of high incomes than of low incomes, so after-tax income is more equal than market income. Transfers raise the disposable income of the poorest households. Together they shift the Lorenz curve towards the line of equality and reduce the Gini coefficient. Countries with highly progressive taxes and generous transfers, such as the Nordic countries, have among the lowest Gini coefficients for disposable income in the world. In Kazakhstan, targeted social assistance (ASP) supports families whose income is below a set share of the subsistence minimum. [Use verified figures from the OECD, World Bank or stat.gov.kz in a real answer.]\n\n**Evaluation.** First, **incentives**: very high marginal tax rates may reduce the incentive to work, invest or start businesses, and encourage **avoidance**, **evasion** or skilled workers moving abroad; if so, the tax raises less than expected. Second, transfers have an **opportunity cost**: the money could fund education or infrastructure. Third, if benefits are withdrawn sharply as income rises, people may face a **poverty trap** where working more barely raises their income. Fourth, targeting is hard: means-tested benefits may miss eligible families, especially in rural areas and the informal sector, while universal benefits are expensive. Finally, taxes and transfers treat the **symptoms** of inequality (unequal incomes), not the **causes** (unequal education, health and opportunities).\n\n**In conclusion**, progressive taxes and transfers are effective at reducing inequality of disposable income in the short run, as the low Gini coefficients of high-tax countries show, provided tax collection is effective and benefits are well targeted. In the long run they work best combined with investment in education and health that tackles the causes of inequality.",
+   "defineTerm": "progressive tax"
+  }
+ ]
+}

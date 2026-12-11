@@ -1,0 +1,1069 @@
+{
+ "id": "E-3.2",
+ "intro": "The AD/AS model: what drives total spending and production, short-run and long-run equilibrium, output gaps, and (HL) the multiplier.",
+ "misconception": {
+  "wrong": "A fall in the price level shifts the AD curve.",
+  "right": "A change in the price level is a movement along AD. AD shifts only when a component of spending (C, I, G, X − M) changes for another reason."
+ },
+ "notes": [
+  {
+   "id": "ad",
+   "title": "Aggregate demand (AD)",
+   "body": "**AD** is the total spending on an economy's goods and services at each price level in a given period: **AD = C + I + G + (X − M)**. The AD curve slopes down: a higher price level reduces real wealth, raises interest rates and makes exports less competitive.\n\n**Determinants that shift AD:**\n\n- **Consumption (C)**: consumer confidence, interest rates, wealth (house and share prices), income taxes, household debt.\n- **Investment (I)**: interest rates, business confidence, technology, corporate taxes, the level of demand.\n- **Government spending (G)**: political and economic priorities.\n- **Net exports (X − M)**: incomes in trading partners, exchange rates, trade policy. For Kazakhstan, world oil prices and demand in China, Russia and the EU matter a great deal.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Real GDP",
+     "yLabel": "Price level",
+     "title": "An increase in aggregate demand: AD shifts right; real GDP and the price level rise",
+     "lines": [
+      {
+       "id": "AD",
+       "label": "AD",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "AD2",
+       "label": "AD2",
+       "color": "d",
+       "pts": [
+        [
+         1.6,
+         9
+        ],
+        [
+         12.85,
+         0
+        ]
+       ],
+       "dash": true
+      },
+      {
+       "id": "SRAS",
+       "label": "SRAS",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 5,
+       "y": 5,
+       "xTick": "Y1",
+       "yTick": "PL1"
+      },
+      {
+       "x": 5.889,
+       "y": 5.711,
+       "xTick": "Y2",
+       "yTick": "PL2"
+      }
+     ],
+     "alt": "An increase in aggregate demand: AD shifts right; real GDP and the price level rise"
+    }
+   ]
+  },
+  {
+   "id": "sras",
+   "title": "Short-run aggregate supply (SRAS)",
+   "body": "**SRAS** shows the quantity of real output firms will produce at each price level when wages and other input prices are fixed. It slopes up. It **shifts** with: wages, the prices of raw materials and energy, business taxes and subsidies, and supply shocks (a drought, a pipeline outage).\n\nA fall in SRAS raises the price level **and** lowers output: **stagflation** (cost-push inflation with rising unemployment).",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Real GDP",
+     "yLabel": "Price level",
+     "title": "A rise in costs: SRAS shifts left; the price level rises and real GDP falls (stagflation)",
+     "lines": [
+      {
+       "id": "AD",
+       "label": "AD",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "SRAS",
+       "label": "SRAS",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      },
+      {
+       "id": "SRAS2",
+       "label": "SRAS2",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         2.6
+        ],
+        [
+         12,
+         12.2
+        ]
+       ],
+       "dash": true
+      }
+     ],
+     "points": [
+      {
+       "x": 5,
+       "y": 5,
+       "xTick": "Y1",
+       "yTick": "PL1"
+      },
+      {
+       "x": 4,
+       "y": 5.8,
+       "xTick": "Y2",
+       "yTick": "PL2"
+      }
+     ],
+     "alt": "A rise in costs: SRAS shifts left; the price level rises and real GDP falls (stagflation)"
+    }
+   ]
+  },
+  {
+   "id": "lras",
+   "title": "Long-run aggregate supply: two views",
+   "body": "**Monetarist / new classical view**: in the long run, wages and prices adjust fully, so **LRAS is vertical** at **potential output** (full employment, the natural rate of unemployment). AD changes affect only the price level in the long run. Any gap closes by itself: in a recession, wages fall, SRAS shifts right and output returns to potential, so there is little need for government intervention.\n\n**Keynesian view**: wages and prices are 'sticky' downwards, so an economy can stay in a recession with high unemployment for a long time. The Keynesian AS curve has three sections: **horizontal** (lots of spare capacity: more AD raises output without inflation), **upward-sloping** (bottlenecks appear) and **vertical** at full employment. This supports active government demand management.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Real GDP",
+     "yLabel": "Price level",
+     "title": "Keynesian AS: horizontal with spare capacity, rising as bottlenecks appear, vertical at full employment (Yf)",
+     "lines": [
+      {
+       "id": "AS",
+       "label": "AS (Keynesian)",
+       "color": "s",
+       "pts": [
+        [
+         0.0,
+         2
+        ],
+        [
+         0.127,
+         2
+        ],
+        [
+         0.253,
+         2
+        ],
+        [
+         0.38,
+         2
+        ],
+        [
+         0.507,
+         2
+        ],
+        [
+         0.633,
+         2
+        ],
+        [
+         0.76,
+         2
+        ],
+        [
+         0.887,
+         2
+        ],
+        [
+         1.013,
+         2
+        ],
+        [
+         1.14,
+         2
+        ],
+        [
+         1.267,
+         2
+        ],
+        [
+         1.393,
+         2
+        ],
+        [
+         1.52,
+         2
+        ],
+        [
+         1.647,
+         2
+        ],
+        [
+         1.773,
+         2
+        ],
+        [
+         1.9,
+         2
+        ],
+        [
+         2.027,
+         2
+        ],
+        [
+         2.153,
+         2
+        ],
+        [
+         2.28,
+         2
+        ],
+        [
+         2.407,
+         2
+        ],
+        [
+         2.533,
+         2
+        ],
+        [
+         2.66,
+         2
+        ],
+        [
+         2.787,
+         2
+        ],
+        [
+         2.913,
+         2
+        ],
+        [
+         3.04,
+         2
+        ],
+        [
+         3.167,
+         2
+        ],
+        [
+         3.293,
+         2
+        ],
+        [
+         3.42,
+         2
+        ],
+        [
+         3.547,
+         2
+        ],
+        [
+         3.673,
+         2
+        ],
+        [
+         3.8,
+         2
+        ],
+        [
+         3.927,
+         2
+        ],
+        [
+         4.053,
+         2.0
+        ],
+        [
+         4.18,
+         2.003
+        ],
+        [
+         4.307,
+         2.011
+        ],
+        [
+         4.433,
+         2.024
+        ],
+        [
+         4.56,
+         2.045
+        ],
+        [
+         4.687,
+         2.073
+        ],
+        [
+         4.813,
+         2.11
+        ],
+        [
+         4.94,
+         2.155
+        ],
+        [
+         5.067,
+         2.21
+        ],
+        [
+         5.193,
+         2.275
+        ],
+        [
+         5.32,
+         2.35
+        ],
+        [
+         5.447,
+         2.437
+        ],
+        [
+         5.573,
+         2.534
+        ],
+        [
+         5.7,
+         2.643
+        ],
+        [
+         5.827,
+         2.764
+        ],
+        [
+         5.953,
+         2.898
+        ],
+        [
+         6.08,
+         3.044
+        ],
+        [
+         6.207,
+         3.203
+        ],
+        [
+         6.333,
+         3.375
+        ],
+        [
+         6.46,
+         3.561
+        ],
+        [
+         6.587,
+         3.761
+        ],
+        [
+         6.713,
+         3.976
+        ],
+        [
+         6.84,
+         4.204
+        ],
+        [
+         6.967,
+         4.447
+        ],
+        [
+         7.093,
+         4.706
+        ],
+        [
+         7.22,
+         4.979
+        ],
+        [
+         7.347,
+         5.268
+        ],
+        [
+         7.473,
+         5.573
+        ],
+        [
+         7.6,
+         9.8
+        ]
+       ],
+       "labelAt": [
+        7.6,
+        9.4
+       ]
+      },
+      {
+       "id": "v",
+       "label": "",
+       "color": "s",
+       "pts": [
+        [
+         7.6,
+         5.891427441025627
+        ],
+        [
+         7.6,
+         9.8
+        ]
+       ]
+      },
+      {
+       "id": "AD1",
+       "label": "AD1",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         4
+        ],
+        [
+         4.4,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "AD2",
+       "label": "AD2",
+       "color": "d",
+       "pts": [
+        [
+         2.2,
+         9.5
+        ],
+        [
+         9.5,
+         2.2
+        ]
+       ],
+       "dash": true
+      }
+     ],
+     "ticks": {
+      "x": [
+       {
+        "v": 7.6,
+        "label": "Yf"
+       }
+      ]
+     },
+     "alt": "Keynesian AS: horizontal with spare capacity, rising as bottlenecks appear, vertical at full employment (Yf)"
+    }
+   ]
+  },
+  {
+   "id": "gaps",
+   "title": "Short-run equilibrium, gaps and long-run growth",
+   "body": "Short-run equilibrium is where **AD = SRAS**. Compared with potential output (where LRAS stands):\n\n- a **deflationary (recessionary) gap**: equilibrium output below Yf, with cyclical unemployment;\n- an **inflationary gap**: equilibrium output above Yf, with rising inflation;\n- **full-employment equilibrium** when AD = SRAS on LRAS.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Real GDP",
+     "yLabel": "Price level",
+     "title": "Deflationary (recessionary) gap: equilibrium output below potential output (Yf)",
+     "lines": [
+      {
+       "id": "AD",
+       "label": "AD",
+       "color": "d",
+       "pts": [
+        [
+         -1.4,
+         9
+        ],
+        [
+         9.85,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "SRAS",
+       "label": "SRAS",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      },
+      {
+       "id": "LRAS",
+       "label": "LRAS",
+       "color": "x",
+       "pts": [
+        [
+         5,
+         0
+        ],
+        [
+         5,
+         9.6
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 4.125,
+       "y": 4.3,
+       "xTick": "Ye",
+       "yTick": "PL"
+      }
+     ],
+     "ticks": {
+      "x": [
+       {
+        "v": 5,
+        "label": "Yf"
+       }
+      ]
+     },
+     "alt": "Deflationary (recessionary) gap: equilibrium output below potential output (Yf)"
+    },
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Real GDP",
+     "yLabel": "Price level",
+     "title": "Inflationary gap: equilibrium output above potential output (Yf)",
+     "lines": [
+      {
+       "id": "AD",
+       "label": "AD",
+       "color": "d",
+       "pts": [
+        [
+         1.4,
+         9
+        ],
+        [
+         12.65,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "SRAS",
+       "label": "SRAS",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      },
+      {
+       "id": "LRAS",
+       "label": "LRAS",
+       "color": "x",
+       "pts": [
+        [
+         5,
+         0
+        ],
+        [
+         5,
+         9.6
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 5.875,
+       "y": 5.7,
+       "xTick": "Ye",
+       "yTick": "PL"
+      }
+     ],
+     "ticks": {
+      "x": [
+       {
+        "v": 5,
+        "label": "Yf"
+       }
+      ]
+     },
+     "alt": "Inflationary gap: equilibrium output above potential output (Yf)"
+    }
+   ],
+   "after": "**Shifts in LRAS** (long-term growth in potential output) come from more or better **factors of production**: a larger labour force, better education and health (human capital), more physical capital, new technology, better institutions. On a PPC this is an outward shift."
+  },
+  {
+   "id": "lrasd",
+   "title": "LRAS shift",
+   "body": "An increase in potential output shifts LRAS (and the PPC) outward.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Real GDP",
+     "yLabel": "Price level",
+     "title": "Long-run growth: an increase in the quantity or quality of resources shifts LRAS right",
+     "lines": [
+      {
+       "id": "LRAS",
+       "label": "LRAS",
+       "color": "x",
+       "pts": [
+        [
+         4,
+         0
+        ],
+        [
+         4,
+         9.6
+        ]
+       ]
+      },
+      {
+       "id": "LRAS2",
+       "label": "LRAS2",
+       "color": "x",
+       "pts": [
+        [
+         6,
+         0
+        ],
+        [
+         6,
+         9.6
+        ]
+       ],
+       "dash": true
+      },
+      {
+       "id": "AD",
+       "label": "AD",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      }
+     ],
+     "alt": "Long-run growth: an increase in the quantity or quality of resources shifts LRAS right"
+    }
+   ]
+  },
+  {
+   "id": "mult",
+   "hl": true,
+   "title": "HL: the Keynesian multiplier",
+   "body": "An injection of new spending creates income for others, who spend part of it, creating more income, and so on. The final increase in real GDP is a multiple of the initial injection.\n\n- **Multiplier = 1 ÷ (1 − MPC)** = **1 ÷ (MPS + MPT + MPM)**\n- MPC = marginal propensity to consume (the share of extra income spent on domestic goods); MPS, MPT and MPM are the shares saved, taxed and spent on imports.\n- **Change in real GDP = multiplier × change in injection.**\n\nExample: MPS = 0.1, MPT = 0.2, MPM = 0.2 → multiplier = 1 ÷ 0.5 = 2. An extra $10bn of government spending raises real GDP by $20bn (in the Keynesian range, before prices rise). Large leakages, especially high import spending, make the multiplier small."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Aggregate demand (AD)",
+   "def": "Total planned spending on an economy's goods and services at each price level: C + I + G + (X − M)."
+  },
+  {
+   "term": "Consumption",
+   "def": "Household spending on goods and services."
+  },
+  {
+   "term": "Investment",
+   "def": "Spending by firms on capital goods such as machinery and buildings."
+  },
+  {
+   "term": "Short-run aggregate supply (SRAS)",
+   "def": "The total output firms will produce at each price level when input prices are fixed."
+  },
+  {
+   "term": "Long-run aggregate supply (LRAS)",
+   "def": "The economy's potential output when all resources are fully employed; vertical in the monetarist/new classical view."
+  },
+  {
+   "term": "Deflationary (recessionary) gap",
+   "def": "The situation where equilibrium real GDP is below potential output, with cyclical unemployment."
+  },
+  {
+   "term": "Inflationary gap",
+   "def": "The situation where equilibrium real GDP is above potential output, creating inflationary pressure."
+  },
+  {
+   "term": "Stagflation",
+   "def": "Rising inflation together with falling output and rising unemployment, usually caused by a fall in SRAS."
+  },
+  {
+   "term": "Keynesian multiplier",
+   "def": "The ratio of the final change in real GDP to the initial change in an injection: 1 ÷ (1 − MPC).",
+   "hl": true
+  },
+  {
+   "term": "Marginal propensity to consume (MPC)",
+   "def": "The share of an extra unit of income that is spent on domestic consumption.",
+   "hl": true
+  }
+ ],
+ "items": [
+  {
+   "id": "E-3.2-01",
+   "type": "classify",
+   "prompt": "Does each event shift AD or SRAS?",
+   "categories": [
+    {
+     "id": "adr",
+     "label": "AD right"
+    },
+    {
+     "id": "adl",
+     "label": "AD left"
+    },
+    {
+     "id": "srl",
+     "label": "SRAS left"
+    },
+    {
+     "id": "srr",
+     "label": "SRAS right"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Consumer confidence rises sharply",
+     "cat": "adr",
+     "why": ""
+    },
+    {
+     "text": "The central bank raises interest rates",
+     "cat": "adl",
+     "why": "Less borrowing for C and I."
+    },
+    {
+     "text": "World oil prices fall for an oil-importing country",
+     "cat": "srr",
+     "why": "Lower input costs."
+    },
+    {
+     "text": "A national minimum wage rise raises firms' costs",
+     "cat": "srl",
+     "why": ""
+    },
+    {
+     "text": "A recession in the main trading partner",
+     "cat": "adl",
+     "why": "Exports fall."
+    },
+    {
+     "text": "The government cuts income tax",
+     "cat": "adr",
+     "why": "More disposable income, more C."
+    }
+   ]
+  },
+  {
+   "id": "E-3.2-02",
+   "type": "shift",
+   "prompt": "Which curve moves, and which way? (Here D = AD and S = SRAS.)",
+   "event": "A long drought destroys a large share of the country's harvest.",
+   "market": {
+    "a": 8,
+    "b": 0.8,
+    "c": 2,
+    "d": 0.8,
+    "w": 10,
+    "h": 10
+   },
+   "answer": {
+    "curve": "S",
+    "dir": "left"
+   },
+   "explanation": "Higher input costs and lower output capacity shift SRAS left: the price level rises and real GDP falls.",
+   "by": 1.6,
+   "labels": {
+    "D": "AD",
+    "S": "SRAS"
+   }
+  },
+  {
+   "id": "E-3.2-03",
+   "type": "shift",
+   "prompt": "Which curve moves, and which way? (Here D = AD and S = SRAS.)",
+   "event": "Business confidence rises and firms increase spending on new machinery.",
+   "market": {
+    "a": 8,
+    "b": 0.8,
+    "c": 2,
+    "d": 0.8,
+    "w": 10,
+    "h": 10
+   },
+   "answer": {
+    "curve": "D",
+    "dir": "right"
+   },
+   "explanation": "Investment is a component of AD, so AD shifts right: real GDP and the price level rise.",
+   "by": 1.6,
+   "labels": {
+    "D": "AD",
+    "S": "SRAS"
+   }
+  },
+  {
+   "id": "E-3.2-04",
+   "type": "mcq",
+   "prompt": "According to the monetarist/new classical model, in the long run an increase in AD leads to:",
+   "options": [
+    {
+     "text": "A higher price level with no change in real GDP",
+     "correct": true,
+     "why": "LRAS is vertical at potential output."
+    },
+    {
+     "text": "Higher real GDP and a constant price level",
+     "correct": false,
+     "why": "That is the horizontal Keynesian section."
+    },
+    {
+     "text": "Lower real GDP",
+     "correct": false,
+     "why": "No."
+    },
+    {
+     "text": "A permanent fall in unemployment below its natural rate",
+     "correct": false,
+     "why": "Unemployment returns to the natural rate."
+    }
+   ]
+  },
+  {
+   "id": "E-3.2-05",
+   "type": "mcq",
+   "prompt": "In the horizontal section of the Keynesian AS curve, an increase in AD causes:",
+   "options": [
+    {
+     "text": "Higher real GDP with no increase in the price level",
+     "correct": true,
+     "why": "There is spare capacity, so output can rise without bidding up prices."
+    },
+    {
+     "text": "Only inflation",
+     "correct": false,
+     "why": "That is the vertical section."
+    },
+    {
+     "text": "Lower employment",
+     "correct": false,
+     "why": "No."
+    },
+    {
+     "text": "A fall in potential output",
+     "correct": false,
+     "why": "No."
+    }
+   ]
+  },
+  {
+   "id": "E-3.2-06",
+   "type": "mcq",
+   "prompt": "Equilibrium real GDP is below potential output. This is:",
+   "options": [
+    {
+     "text": "A deflationary (recessionary) gap, with cyclical unemployment",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "An inflationary gap",
+     "correct": false,
+     "why": "That is output above potential."
+    },
+    {
+     "text": "Full-employment equilibrium",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Stagflation",
+     "correct": false,
+     "why": "Stagflation needs rising prices with falling output."
+    }
+   ]
+  },
+  {
+   "id": "E-3.2-07",
+   "type": "numeric",
+   "prompt": "MPS = {s}, MPT = {t} and MPM = {m}. Government spending rises by ${g}bn. Calculate the final change in real GDP.",
+   "params": {
+    "s": [
+     0.05,
+     0.2,
+     0.05
+    ],
+    "t": [
+     0.1,
+     0.25,
+     0.05
+    ],
+    "m": [
+     0.1,
+     0.3,
+     0.05
+    ],
+    "g": [
+     2,
+     20,
+     2
+    ]
+   },
+   "solution": "Multiplier = 1 ÷ (MPS + MPT + MPM) = 1 ÷ {=s+t+m} = {=1/(s+t+m)}. Change in real GDP = {=1/(s+t+m)} × {g} = **${=g/(s+t+m)|1}bn**.",
+   "hypothetical": true,
+   "answer": "g/(s+t+m)",
+   "dp": 1,
+   "unit": "$bn",
+   "tol": {
+    "abs": 0.06
+   },
+   "hl": true
+  },
+  {
+   "id": "E-3.2-08",
+   "type": "numeric",
+   "prompt": "The MPC is {c}. Calculate the value of the multiplier.",
+   "params": {
+    "c": [
+     0.5,
+     0.9,
+     0.05
+    ]
+   },
+   "solution": "Multiplier = 1 ÷ (1 − MPC) = 1 ÷ {=1-c} = **{=1/(1-c)}**.",
+   "hypothetical": true,
+   "answer": "1/(1-c)",
+   "dp": 2,
+   "tol": {
+    "abs": 0.011
+   },
+   "hl": true
+  },
+  {
+   "id": "E-3.2-09",
+   "type": "mcq",
+   "prompt": "Which would shift LRAS to the right?",
+   "options": [
+    {
+     "text": "Improvements in the education and skills of the labour force",
+     "correct": true,
+     "why": "Better human capital raises potential output."
+    },
+    {
+     "text": "A fall in interest rates",
+     "correct": false,
+     "why": "Affects AD."
+    },
+    {
+     "text": "A rise in consumer confidence",
+     "correct": false,
+     "why": "Affects AD."
+    },
+    {
+     "text": "A rise in oil prices",
+     "correct": false,
+     "why": "Shifts SRAS left."
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-3.2-P1a",
+   "paper": "P1",
+   "kind": "p1a",
+   "marks": 10,
+   "minutes": 20,
+   "minWords": 250,
+   "diagram": true,
+   "title": "Paper 1 (a): causes of a recession",
+   "prompt": "Using an AD/AS diagram, explain two possible causes of a fall in real GDP. [10]",
+   "keyTerms": [
+    "aggregate demand|AD",
+    "aggregate supply|SRAS",
+    "real GDP",
+    "price level",
+    "consumption|investment|exports",
+    "costs|oil",
+    "unemployment",
+    "deflationary|recessionary"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define real GDP or aggregate demand."
+    },
+    {
+     "id": "diag",
+     "text": "I draw two correct diagrams: AD shifting left; SRAS shifting left, with labels Y1, Y2, PL1, PL2."
+    },
+    {
+     "id": "ad",
+     "text": "I explain a demand-side cause with a chain (e.g. higher interest rates → less C and I → AD left)."
+    },
+    {
+     "id": "as",
+     "text": "I explain a supply-side cause (e.g. oil price rise → costs → SRAS left)."
+    },
+    {
+     "id": "ex",
+     "text": "I mention a real-world example."
+    }
+   ],
+   "model": "**Real GDP** is the value of all final goods and services produced in an economy in a year, adjusted for inflation. A fall in real GDP can come from the demand side or the supply side of the economy.\n\n**1. A fall in aggregate demand.** AD is total spending, C + I + G + (X − M). Suppose the central bank raises interest rates sharply. Borrowing becomes more expensive, so households cut spending on cars and housing (C falls) and firms postpone investment projects (I falls). AD shifts left from AD1 to AD2. In the diagram, the new equilibrium is at a lower real GDP (Y2) and a lower price level (PL2). Firms need fewer workers, so cyclical unemployment rises and a deflationary gap opens. A recession in a major trading partner would have a similar effect through lower exports.\n\n**2. A fall in short-run aggregate supply.** Suppose world energy prices rise sharply for an energy-importing economy. Firms' costs of production rise, so at each price level they supply less output: SRAS shifts left from SRAS1 to SRAS2. In the second diagram, real GDP falls from Y1 to Y2 while the price level rises from PL1 to PL2: **stagflation**. A natural disaster or a drought that destroys part of a harvest would have the same effect.\n\nThe difference matters for policy: a demand-side recession comes with lower inflation, while a supply-side one comes with higher inflation, which makes it harder to deal with using demand-side policies.",
+   "defineTerm": "real GDP"
+  }
+ ]
+}

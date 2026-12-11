@@ -1,0 +1,277 @@
+{
+ "id": "E-4.10",
+ "intro": "Strategies for growth and development: trade strategies, FDI, aid, multilateral lending, human capital, women's empowerment, microfinance and good governance.",
+ "misconception": {
+  "wrong": "More foreign aid always leads to more development.",
+  "right": "Aid's effect depends on how it is used, whether it is tied, and on institutions; it can help or create dependency."
+ },
+ "notes": [
+  {
+   "id": "trade",
+   "title": "Trade-related strategies",
+   "body": "- **Import substitution** (inward-oriented): protect domestic industries with tariffs and quotas so they replace imports. Can build new industries, but often leads to inefficient firms and lost export opportunities.\n- **Export promotion** (outward-oriented): support industries that can export, through infrastructure, exchange-rate policy, special economic zones; the strategy of the East Asian 'tigers'. Depends on access to foreign markets.\n- **Export diversification**: moving beyond a few primary commodities into manufacturing and services.\n- **Trade liberalisation** and joining trading blocs and the WTO.\n- **Fair trade** schemes for some commodity producers."
+  },
+  {
+   "id": "fdi",
+   "title": "Foreign direct investment (FDI) and multinational corporations (MNCs)",
+   "body": "**FDI** is long-term investment by a firm from one country in productive assets in another (building a factory, buying a controlling stake). It is undertaken by **MNCs**.\n\n**Benefits**: capital, jobs, technology and skills transfer, tax revenue, export earnings, infrastructure. Kazakhstan has attracted large FDI flows, mostly into oil, gas and mining.\n\n**Costs**: profits repatriated abroad (so GNI < GDP); few links to the local economy if concentrated in extraction; tax concessions reduce revenue; environmental damage; MNCs' bargaining power over governments; possible exploitation of workers."
+  },
+  {
+   "id": "aid",
+   "title": "Aid and multilateral assistance",
+   "body": "- **Official development assistance (ODA)**: grants and concessional loans from governments (bilateral) or international organisations (multilateral). **Humanitarian aid**: emergency food, medical aid. **Development aid**: projects, programmes, budget support. Aid from NGOs.\n- **Tied aid** must be spent on goods from the donor country, reducing its value.\n- **Multilateral lending**: the **World Bank** (long-term development loans and projects) and the **International Monetary Fund (IMF)** (short-term loans for balance-of-payments crises, often with conditions).\n\n**Evaluation**: aid can fund health, education and infrastructure and break poverty traps, but may be stolen, create dependency, be tied, or support donors' political goals. IMF conditionality has been criticised for requiring austerity."
+  },
+  {
+   "id": "other",
+   "title": "Other strategies",
+   "body": "- **Investment in human capital**: education, health, nutrition, especially for girls and women.\n- **Empowering women**: better access to education, credit, land rights and jobs.\n- **Microfinance**: small loans to low-income people, mostly women, without collateral. It can support small businesses, but interest rates can be high and its effect on poverty is debated.\n- **Good governance**: tackling corruption, secure property rights, rule of law.\n- **Debt relief** for heavily indebted countries, freeing money for development.\n- **Infrastructure** and **appropriate technology**.\n- **Sovereign wealth funds** and diversification for resource-rich economies (Kazakhstan's National Fund).\n- **Targeted social programmes**: conditional cash transfers (payments to poor families on condition that children attend school and health check-ups).\n\n**Market-oriented vs interventionist**: in practice, successful countries have combined markets with active government investment in people and infrastructure."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Import substitution",
+   "def": "A strategy of protecting domestic industries so that they replace imported goods."
+  },
+  {
+   "term": "Export promotion",
+   "def": "A strategy of growth based on expanding exports, often of manufactured goods."
+  },
+  {
+   "term": "Diversification",
+   "def": "Expanding the range of goods and services a country produces and exports."
+  },
+  {
+   "term": "Multinational corporation (MNC)",
+   "def": "A firm that owns or controls production in more than one country."
+  },
+  {
+   "term": "Official development assistance (ODA)",
+   "def": "Aid given by governments or international organisations to developing countries on concessional terms."
+  },
+  {
+   "term": "Tied aid",
+   "def": "Aid that must be spent on goods and services from the donor country."
+  },
+  {
+   "term": "Humanitarian aid",
+   "def": "Emergency assistance such as food, shelter and medical care after disasters or conflicts."
+  },
+  {
+   "term": "World Bank",
+   "def": "A multilateral institution that provides long-term loans and grants for development projects."
+  },
+  {
+   "term": "International Monetary Fund (IMF)",
+   "def": "A multilateral institution that provides short-term loans to countries with balance-of-payments problems, often with conditions."
+  },
+  {
+   "term": "Microfinance",
+   "def": "Small loans and other financial services for people who lack access to traditional banking."
+  },
+  {
+   "term": "Conditional cash transfer",
+   "def": "A payment to low-income families on condition that they meet requirements such as school attendance."
+  },
+  {
+   "term": "Debt relief",
+   "def": "Cancelling or reducing part of a country's foreign debt."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-4.10-01",
+   "type": "classify",
+   "prompt": "Import substitution or export promotion?",
+   "categories": [
+    {
+     "id": "is",
+     "label": "Import substitution"
+    },
+    {
+     "id": "ep",
+     "label": "Export promotion"
+    }
+   ],
+   "statements": [
+    {
+     "text": "High tariffs to help a domestic car industry replace imports",
+     "cat": "is",
+     "why": ""
+    },
+    {
+     "text": "Special economic zones with low taxes for exporting firms",
+     "cat": "ep",
+     "why": ""
+    },
+    {
+     "text": "Quotas on imported consumer goods",
+     "cat": "is",
+     "why": ""
+    },
+    {
+     "text": "Government support for firms to enter foreign markets",
+     "cat": "ep",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.10-02",
+   "type": "multi",
+   "prompt": "Which are possible costs of FDI for a host country? Choose all that apply.",
+   "options": [
+    {
+     "text": "Profits sent back to the MNC's home country",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Few links to local suppliers if it is concentrated in extraction",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Tax concessions that reduce government revenue",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Guaranteed technology transfer in every case",
+     "correct": false,
+     "why": "Not guaranteed."
+    }
+   ]
+  },
+  {
+   "id": "E-4.10-03",
+   "type": "mcq",
+   "prompt": "Tied aid is aid that:",
+   "options": [
+    {
+     "text": "Must be spent on goods and services from the donor country",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Is given only after a disaster",
+     "correct": false,
+     "why": "That is humanitarian aid."
+    },
+    {
+     "text": "Comes from the IMF",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Never has to be repaid",
+     "correct": false,
+     "why": "That is a grant."
+    }
+   ]
+  },
+  {
+   "id": "E-4.10-04",
+   "type": "match",
+   "prompt": "Match the institution or tool with its main role.",
+   "pairs": [
+    {
+     "left": "IMF",
+     "right": "Short-term loans for balance-of-payments problems"
+    },
+    {
+     "left": "World Bank",
+     "right": "Long-term development loans and projects"
+    },
+    {
+     "left": "Microfinance",
+     "right": "Small loans to people without access to banks"
+    },
+    {
+     "left": "Conditional cash transfer",
+     "right": "Payments if children attend school and health checks"
+    }
+   ]
+  },
+  {
+   "id": "E-4.10-05",
+   "type": "mcq",
+   "prompt": "Why is empowering women often seen as an effective development strategy?",
+   "options": [
+    {
+     "text": "It raises human capital and labour-force participation, and improves children's health and education",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "It reduces the size of the labour force",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "It lowers GDP",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "It has no economic effects",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-4.10-P1b",
+   "paper": "P1",
+   "kind": "p1b",
+   "marks": 15,
+   "minutes": 30,
+   "minWords": 450,
+   "diagram": false,
+   "title": "Paper 1 (b): FDI as a development strategy",
+   "prompt": "Using real-world examples, evaluate the role of foreign direct investment in promoting economic growth and development. [15]",
+   "keyTerms": [
+    "foreign direct investment|FDI",
+    "multinational|MNC",
+    "capital",
+    "technology|skills",
+    "employment|jobs",
+    "repatriat|profits",
+    "GNI|GDP",
+    "linkages|local",
+    "environment",
+    "however|on the other hand",
+    "in conclusion|overall"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define FDI, growth and development."
+    },
+    {
+     "id": "ben",
+     "text": "I explain at least two benefits with chains."
+    },
+    {
+     "id": "cost",
+     "text": "I explain at least two costs."
+    },
+    {
+     "id": "ex",
+     "text": "I use real examples (e.g. FDI in Kazakhstan's oil sector, Tengiz)."
+    },
+    {
+     "id": "eval",
+     "text": "I weigh: sector, linkages, institutions, tax terms, growth vs development."
+    },
+    {
+     "id": "judge",
+     "text": "Justified conclusion."
+    }
+   ],
+   "model": "**Foreign direct investment (FDI)** is long-term investment by a firm, usually a multinational corporation (MNC), in productive assets in another country. **Economic growth** is an increase in real GDP; **economic development** is a broader improvement in living standards.\n\n**Benefits.** FDI brings **capital** that may not be available from domestic saving, helping to break a poverty trap. MNCs create **jobs**, pay taxes and royalties, and bring **technology and management skills**, which can spread to local firms through training and supply chains. FDI can raise **exports** and foreign-exchange earnings. Kazakhstan's oil and gas sector, including large projects such as Tengiz and Kashagan developed with foreign partners, has been the main destination of FDI into the country and a major source of growth and government revenue. [Add verified figures from the National Bank of Kazakhstan.]\n\n**Costs.** Much of the income may leave the country as **repatriated profits**, so GNI grows less than GDP. Extractive FDI is capital-intensive and creates relatively few jobs, with weak **linkages** to the rest of the economy, so it may deepen commodity dependence rather than diversify. Tax concessions offered to attract MNCs reduce revenue for health and education. Environmental damage and the bargaining power of large MNCs over governments are further concerns.\n\n**Evaluation.** The effect of FDI depends on the **sector** (manufacturing and services FDI usually creates more jobs and linkages than extraction), on **institutions** and contract terms (the share of revenue the state captures and how it is spent), and on whether the country invests in the skills needed to absorb technology. FDI is more likely to promote **growth** than **development**, unless the revenue is used for health, education and infrastructure.\n\n**In conclusion**, FDI can make an important contribution to growth, as Kazakhstan's experience shows, but it promotes development only when governments capture a fair share of the revenue, use it well and encourage FDI in sectors with strong local linkages.",
+   "defineTerm": "FDI"
+  }
+ ]
+}

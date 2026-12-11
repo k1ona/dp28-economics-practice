@@ -1,0 +1,152 @@
+{
+ "id": "E-4.7",
+ "intro": "What sustainable development means, the UN SDGs, and the links between poverty and the environment.",
+ "misconception": {
+  "wrong": "Economic growth and economic development are the same.",
+  "right": "Growth is a rise in real GDP; development is a broader improvement in well-being, which growth may or may not bring."
+ },
+ "notes": [
+  {
+   "id": "def",
+   "title": "Sustainable development",
+   "body": "**Sustainable development** is development that meets the needs of the present without compromising the ability of future generations to meet their own needs (Brundtland Report, 1987). It has **economic, social and environmental** dimensions.\n\n**Economic development** is broader than economic growth: it means improvements in living standards, health, education, freedom and choice, and a reduction in poverty and inequality. Growth can happen without development (if gains go to a few, or the environment is destroyed) and development can improve with slow growth."
+  },
+  {
+   "id": "sdg",
+   "title": "The UN Sustainable Development Goals (SDGs)",
+   "body": "In 2015 the United Nations adopted **17 Sustainable Development Goals** with targets for 2030, including: no poverty; zero hunger; good health and well-being; quality education; gender equality; clean water and sanitation; affordable and clean energy; decent work and economic growth; industry, innovation and infrastructure; reduced inequalities; sustainable cities; responsible consumption and production; climate action; life below water; life on land; peace, justice and strong institutions; partnerships for the goals.\n\nLinks: poverty and environmental damage reinforce each other: poor households may over-use common resources (forests, soil, water) because they have few alternatives, while environmental damage (drought, desertification) deepens poverty. In Central Asia, the drying of the Aral Sea is a well-known example of unsustainable resource use."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Sustainable development",
+   "def": "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs."
+  },
+  {
+   "term": "Economic development",
+   "def": "A broad improvement in living standards, including health, education, freedom and reduced poverty and inequality."
+  },
+  {
+   "term": "Sustainable Development Goals (SDGs)",
+   "def": "The 17 goals adopted by the United Nations in 2015, with targets for 2030."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-4.7-01",
+   "type": "mcq",
+   "prompt": "Which best describes the difference between economic growth and economic development?",
+   "options": [
+    {
+     "text": "Growth is an increase in real GDP; development is a broader improvement in well-being",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "They are the same",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Development is only about higher incomes",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Growth always means development",
+     "correct": false,
+     "why": "Growth can occur without development."
+    }
+   ]
+  },
+  {
+   "id": "E-4.7-02",
+   "type": "multi",
+   "prompt": "Which are among the UN Sustainable Development Goals? Choose all that apply.",
+   "options": [
+    {
+     "text": "Quality education",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Climate action",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Gender equality",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Maximise GDP growth whatever the environmental cost",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.7-03",
+   "type": "mcq",
+   "prompt": "Why can poverty lead to environmental damage?",
+   "options": [
+    {
+     "text": "Poor households with few alternatives may over-use common resources like forests and soil",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Poor households always pollute more than rich ones",
+     "correct": false,
+     "why": "Rich households usually have larger footprints."
+    },
+    {
+     "text": "Because poverty raises GDP",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "It cannot",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-4.7-SQ",
+   "paper": "P1",
+   "kind": "short",
+   "marks": 4,
+   "minutes": 8,
+   "minWords": 80,
+   "diagram": false,
+   "title": "Short answer: sustainable development",
+   "prompt": "Explain the difference between economic growth and sustainable development. [4]",
+   "keyTerms": [
+    "economic growth",
+    "real GDP",
+    "sustainable development",
+    "future generations",
+    "environment"
+   ],
+   "checklist": [
+    {
+     "id": "g",
+     "text": "I define growth (increase in real GDP)."
+    },
+    {
+     "id": "s",
+     "text": "I define sustainable development (future generations)."
+    },
+    {
+     "id": "d",
+     "text": "I explain how growth can be unsustainable."
+    }
+   ],
+   "model": "**Economic growth** is an increase in a country's real GDP over time. **Sustainable development** is development that meets present needs without compromising the ability of future generations to meet theirs; it includes social and environmental dimensions as well as income. Growth based on depleting resources or polluting the environment raises GDP today but reduces the resources available to future generations, so it is not sustainable development."
+  }
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "id": "E-2.5",
+ "intro": "How strongly quantity demanded responds to price (PED) and to income (YED), and why it matters for firms, governments and whole economies.",
+ "misconception": {
+  "wrong": "A steep demand curve and an inelastic demand curve are always the same thing, and PED is constant along a straight line.",
+  "right": "Slope and elasticity differ: along a straight-line demand curve PED falls from elastic at the top to inelastic at the bottom. Also keep the sign: PED is negative, YED can be either sign."
+ },
+ "notes": [
+  {
+   "id": "ped",
+   "title": "Price elasticity of demand (PED)",
+   "body": "**PED** measures how responsive quantity demanded is to a change in the good's own price.\n\n**PED = %Δ quantity demanded ÷ %Δ price**, where %Δ (percentage change) = (new − old) ÷ old × 100.\n\nPED is negative (law of demand); economists usually look at its absolute value:\n\n- |PED| > 1: **elastic**. Quantity changes by a larger percentage than price.\n- |PED| < 1: **inelastic**.\n- |PED| = 1: **unit elastic**.\n- PED = 0: **perfectly inelastic** (vertical demand). PED = ∞: **perfectly elastic** (horizontal demand).",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity",
+     "yLabel": "Price",
+     "title": "Elastic (flat) and inelastic (steep) demand",
+     "lines": [
+      {
+       "id": "De",
+       "label": "D elastic",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         6
+        ],
+        [
+         10,
+         3
+        ]
+       ]
+      },
+      {
+       "id": "Di",
+       "label": "D inelastic",
+       "color": "s",
+       "pts": [
+        [
+         3,
+         10
+        ],
+        [
+         6,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity",
+     "yLabel": "Price",
+     "title": "Perfectly inelastic (PED = 0), perfectly elastic (PED = ∞) and unit elastic demand",
+     "lines": [
+      {
+       "id": "v",
+       "label": "PED = 0",
+       "color": "s",
+       "pts": [
+        [
+         3,
+         0
+        ],
+        [
+         3,
+         9.5
+        ]
+       ]
+      },
+      {
+       "id": "h",
+       "label": "PED = ∞",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         7
+        ],
+        [
+         9.5,
+         7
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "after": "Careful: slope is not elasticity. Comparing two curves on the same axes, the flatter one is more elastic at a given price, but along one straight line, PED changes (HL)."
+  },
+  {
+   "id": "det",
+   "title": "Determinants of PED",
+   "body": "- **Number and closeness of substitutes**: more and closer substitutes → more elastic. This is the most important determinant.\n- **Necessity or luxury**: necessities are inelastic.\n- **Proportion of income spent on the good**: a small share (salt) → inelastic.\n- **Time**: demand becomes more elastic over time as people find alternatives.\n- **Addictive or habit-forming goods** are inelastic.\n- **Definition of the market**: demand for 'fuel' is inelastic; demand for one brand of petrol is elastic."
+  },
+  {
+   "id": "tr",
+   "title": "PED and total revenue",
+   "body": "**Total revenue (TR) = P × Q.**\n\n- If demand is **elastic**, a price cut **raises** TR (quantity rises by a larger %), and a price rise lowers it.\n- If demand is **inelastic**, a price rise **raises** TR, and a price cut lowers it.\n- If unit elastic, TR does not change.\n\n**Why it matters**: firms use PED in pricing decisions; governments tax goods with inelastic demand (fuel, tobacco) because revenue is large and stable, but such taxes change consumption little (see 2.7)."
+  },
+  {
+   "id": "linear",
+   "hl": true,
+   "title": "HL: PED along a straight-line demand curve; primary commodities",
+   "body": "Along a straight-line demand curve the slope is constant but PED is not: at high prices and low quantities, a given price change is a small % of the price but a large % of the quantity, so demand is **elastic**; at low prices it is **inelastic**; at the midpoint |PED| = 1.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity",
+     "yLabel": "Price",
+     "title": "PED changes along a straight-line demand curve",
+     "lines": [
+      {
+       "id": "D",
+       "label": "D",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 5.625,
+       "y": 4.5,
+       "label": "|PED| = 1 (midpoint)",
+       "guide": false
+      }
+     ],
+     "marks": [
+      {
+       "x": 2.5,
+       "y": 8.6,
+       "text": "|PED| > 1 (elastic)",
+       "anchor": "start"
+      },
+      {
+       "x": 8,
+       "y": 2.4,
+       "text": "|PED| < 1",
+       "anchor": "start"
+      }
+     ]
+    }
+   ],
+   "after": "**Primary commodities** (food, metals, oil) usually have **low PED**: they are necessities or inputs with few substitutes. So supply shocks (a bad harvest) cause large price swings and unstable incomes for producers, a key issue for commodity-exporting countries such as Kazakhstan (oil, metals, wheat)."
+  },
+  {
+   "id": "yed",
+   "title": "Income elasticity of demand (YED)",
+   "body": "**YED** measures how responsive demand is to a change in income.\n\n**YED = %Δ quantity demanded ÷ %Δ income.**\n\n- YED > 0: **normal good**. 0 < YED < 1: **necessity** (income-inelastic). YED > 1: **luxury** (income-elastic).\n- YED < 0: **inferior good**.\n\nAn **Engel curve** plots quantity demanded against income: it slopes up for normal goods and bends backward/down for inferior goods."
+  },
+  {
+   "id": "yedhl",
+   "hl": true,
+   "title": "HL: why YED matters for firms and the economy",
+   "body": "- **Firms**: in a boom, demand for luxuries (YED > 1) grows fastest; in a recession, inferior goods sell better. Firms plan output and product ranges accordingly.\n- **Sectoral change**: as incomes grow, the share of spending on primary products (low YED, mainly food) falls, while the shares of manufactured goods and services (higher YED) rise. Economies therefore shift from agriculture towards manufacturing and services, and countries that depend on primary exports face slower growth in demand for their products."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Price elasticity of demand (PED)",
+   "def": "The responsiveness of quantity demanded to a change in the good's own price: %ΔQd ÷ %ΔP."
+  },
+  {
+   "term": "Elastic demand",
+   "def": "Demand where the percentage change in quantity is larger than the percentage change in price (|PED| > 1)."
+  },
+  {
+   "term": "Inelastic demand",
+   "def": "Demand where the percentage change in quantity is smaller than the percentage change in price (|PED| < 1)."
+  },
+  {
+   "term": "Unit elastic demand",
+   "def": "Demand where the percentage change in quantity equals the percentage change in price (|PED| = 1)."
+  },
+  {
+   "term": "Total revenue",
+   "def": "Price × quantity sold."
+  },
+  {
+   "term": "Income elasticity of demand (YED)",
+   "def": "The responsiveness of demand to a change in income: %ΔQd ÷ %ΔY."
+  },
+  {
+   "term": "Luxury (income-elastic) good",
+   "def": "A normal good with YED greater than 1."
+  },
+  {
+   "term": "Necessity (income-inelastic) good",
+   "def": "A normal good with YED between 0 and 1."
+  },
+  {
+   "term": "Engel curve",
+   "def": "A curve showing the relationship between income and quantity demanded of a good."
+  },
+  {
+   "term": "Primary commodities",
+   "def": "Raw materials and agricultural products such as oil, metals and wheat.",
+   "hl": true
+  }
+ ],
+ "items": [
+  {
+   "id": "E-2.5-01",
+   "type": "numeric",
+   "prompt": "The price of a good rises from ${p1} to ${p2}. Quantity demanded falls from {q1} to {q2} units. Calculate PED.",
+   "params": {
+    "p1": [
+     10,
+     40,
+     2
+    ],
+    "rise": [
+     10,
+     40,
+     5
+    ],
+    "q1": [
+     100,
+     400,
+     20
+    ],
+    "fallpct": [
+     5,
+     60,
+     5
+    ]
+   },
+   "solution": "%ΔQd = ({=q2} − {q1}) ÷ {q1} × 100 = −{fallpct}%. %ΔP = ({=p2} − {p1}) ÷ {p1} × 100 = +{rise}%. PED = −{fallpct} ÷ {rise} = **{=-fallpct/rise}**. If the absolute value is above 1, demand is elastic; below 1, inelastic.",
+   "hypothetical": true,
+   "derive": {
+    "p2": "p1*(1 + rise/100)",
+    "q2": "q1*(1 - fallpct/100)"
+   },
+   "answer": "-(fallpct)/(rise)",
+   "dp": 2,
+   "tol": {
+    "abs": 0.011
+   },
+   "roundingNote": "Round to 2 decimal places. Include the minus sign."
+  },
+  {
+   "id": "E-2.5-02",
+   "type": "mcq",
+   "prompt": "PED for a good is −0.4. If the price rises by 10%, quantity demanded will:",
+   "options": [
+    {
+     "text": "Fall by 4%",
+     "correct": true,
+     "why": "%ΔQd = PED × %ΔP = −0.4 × 10 = −4%."
+    },
+    {
+     "text": "Fall by 40%",
+     "correct": false,
+     "why": "Multiply, don't divide: −0.4 × 10."
+    },
+    {
+     "text": "Rise by 4%",
+     "correct": false,
+     "why": "A price rise lowers quantity demanded."
+    },
+    {
+     "text": "Fall by 25%",
+     "correct": false,
+     "why": "10 ÷ 0.4 is the wrong operation."
+    }
+   ]
+  },
+  {
+   "id": "E-2.5-03",
+   "type": "classify",
+   "prompt": "Is demand likely to be elastic or inelastic?",
+   "categories": [
+    {
+     "id": "el",
+     "label": "Elastic"
+    },
+    {
+     "id": "in",
+     "label": "Inelastic"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Salt",
+     "cat": "in",
+     "why": "Tiny share of income, no close substitutes."
+    },
+    {
+     "text": "One brand of bottled water",
+     "cat": "el",
+     "why": "Many close substitutes."
+    },
+    {
+     "text": "Cigarettes",
+     "cat": "in",
+     "why": "Addictive."
+    },
+    {
+     "text": "Foreign holidays",
+     "cat": "el",
+     "why": "Luxury, large share of income."
+    },
+    {
+     "text": "Petrol (all brands) in the short run",
+     "cat": "in",
+     "why": "Few substitutes in the short run."
+    },
+    {
+     "text": "Petrol at one particular station",
+     "cat": "el",
+     "why": "Other stations are close substitutes."
+    }
+   ]
+  },
+  {
+   "id": "E-2.5-04",
+   "type": "classify",
+   "prompt": "What happens to total revenue?",
+   "categories": [
+    {
+     "id": "up",
+     "label": "TR rises"
+    },
+    {
+     "id": "down",
+     "label": "TR falls"
+    },
+    {
+     "id": "same",
+     "label": "TR unchanged"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Price rises, demand is inelastic",
+     "cat": "up",
+     "why": "Quantity falls by a smaller % than price rises."
+    },
+    {
+     "text": "Price falls, demand is elastic",
+     "cat": "up",
+     "why": "Quantity rises by a larger %."
+    },
+    {
+     "text": "Price rises, demand is elastic",
+     "cat": "down",
+     "why": "Quantity falls by a larger %."
+    },
+    {
+     "text": "Price falls, demand is inelastic",
+     "cat": "down",
+     "why": "Quantity rises by a smaller %."
+    },
+    {
+     "text": "Price rises, demand is unit elastic",
+     "cat": "same",
+     "why": "The two % changes cancel out."
+    }
+   ]
+  },
+  {
+   "id": "E-2.5-05",
+   "type": "numeric",
+   "prompt": "Average income rises by {y}%. Demand for a good changes by {d}%. Calculate YED.",
+   "params": {
+    "y": [
+     2,
+     10,
+     1
+    ],
+    "d": [
+     -12,
+     24,
+     2
+    ]
+   },
+   "solution": "YED = %ΔQd ÷ %ΔY = {d} ÷ {y} = **{=d/y}**. YED > 1: luxury; 0–1: necessity; < 0: inferior.",
+   "hypothetical": true,
+   "require": [
+    "d != 0"
+   ],
+   "answer": "d/y",
+   "dp": 2,
+   "tol": {
+    "abs": 0.011
+   }
+  },
+  {
+   "id": "E-2.5-06",
+   "type": "classify",
+   "prompt": "Classify each good by its YED.",
+   "categories": [
+    {
+     "id": "lux",
+     "label": "Luxury (YED > 1)"
+    },
+    {
+     "id": "nec",
+     "label": "Necessity (0 < YED < 1)"
+    },
+    {
+     "id": "inf",
+     "label": "Inferior (YED < 0)"
+    }
+   ],
+   "statements": [
+    {
+     "text": "YED = 1.8",
+     "cat": "lux",
+     "why": ""
+    },
+    {
+     "text": "YED = 0.3",
+     "cat": "nec",
+     "why": ""
+    },
+    {
+     "text": "YED = −0.6",
+     "cat": "inf",
+     "why": ""
+    },
+    {
+     "text": "Demand rises by 2% when income rises by 5%",
+     "cat": "nec",
+     "why": "YED = 0.4."
+    },
+    {
+     "text": "Demand rises by 12% when income rises by 4%",
+     "cat": "lux",
+     "why": "YED = 3."
+    },
+    {
+     "text": "Demand falls by 3% when income rises by 6%",
+     "cat": "inf",
+     "why": "YED = −0.5."
+    }
+   ]
+  },
+  {
+   "id": "E-2.5-07",
+   "type": "mcq",
+   "prompt": "Why does PED change along a straight-line demand curve?",
+   "options": [
+    {
+     "text": "Because the same absolute changes in P and Q are different percentages at different points",
+     "correct": true,
+     "why": "At high prices a change in P is a small % and a change in Q a large %: elastic."
+    },
+    {
+     "text": "Because the slope changes along the line",
+     "correct": false,
+     "why": "A straight line has a constant slope."
+    },
+    {
+     "text": "Because consumers' incomes change",
+     "correct": false,
+     "why": "Income is held constant."
+    },
+    {
+     "text": "It does not change",
+     "correct": false,
+     "why": "It does: elastic at the top, inelastic at the bottom."
+    }
+   ],
+   "hl": true
+  },
+  {
+   "id": "E-2.5-08",
+   "type": "mcq",
+   "prompt": "Why do the prices of primary commodities tend to fluctuate more than prices of manufactured goods?",
+   "options": [
+    {
+     "text": "Their demand and supply are both price inelastic, so shifts cause large price changes",
+     "correct": true,
+     "why": "With inelastic curves, a shift moves price a lot and quantity little."
+    },
+    {
+     "text": "Because they have many substitutes",
+     "correct": false,
+     "why": "They have few."
+    },
+    {
+     "text": "Because they are luxuries",
+     "correct": false,
+     "why": "They are mostly necessities or inputs."
+    },
+    {
+     "text": "Because governments set their prices",
+     "correct": false,
+     "why": "Most are traded on world markets."
+    }
+   ],
+   "hl": true
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-2.5-P1a",
+   "paper": "P1",
+   "kind": "p1a",
+   "marks": 10,
+   "minutes": 20,
+   "minWords": 250,
+   "diagram": true,
+   "title": "Paper 1 (a): PED and total revenue",
+   "prompt": "Explain why a firm should consider the price elasticity of demand for its product before changing its price. [10]",
+   "keyTerms": [
+    "price elasticity of demand|PED",
+    "elastic",
+    "inelastic",
+    "total revenue|revenue",
+    "substitutes",
+    "percentage change|%",
+    "quantity demanded"
+   ],
+   "defineTerm": "price elasticity of demand",
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define PED and give the formula."
+    },
+    {
+     "id": "diag",
+     "text": "I include diagrams of elastic and inelastic demand showing the change in total revenue (areas)."
+    },
+    {
+     "id": "tr",
+     "text": "I explain the effect of a price change on total revenue for elastic and for inelastic demand."
+    },
+    {
+     "id": "det",
+     "text": "I explain at least one determinant of PED that the firm should consider (e.g. substitutes)."
+    }
+   ],
+   "model": "**Price elasticity of demand (PED)** measures how responsive quantity demanded is to a change in a good's own price: PED = %Δ quantity demanded ÷ %Δ price. Demand is elastic when |PED| > 1 and inelastic when |PED| < 1.\n\nA firm cares about **total revenue (TR)**, which equals price × quantity. Whether a price change raises or lowers TR depends on PED.\n\nIf demand is **elastic**, for example because the product has many close substitutes, a price rise causes a proportionately larger fall in quantity demanded. In the elastic-demand diagram, the revenue gained from the higher price on the units still sold (a small rectangle) is smaller than the revenue lost on the units no longer sold (a larger rectangle), so TR falls. A firm facing elastic demand should therefore consider **lowering** its price: quantity demanded would rise by a larger percentage and TR would increase.\n\nIf demand is **inelastic**, for example for a necessity or a habit-forming good with few substitutes, a price rise causes only a small percentage fall in quantity demanded. In the inelastic-demand diagram, the revenue gained from the higher price is greater than the revenue lost from lower sales, so TR rises. A firm facing inelastic demand can **raise** its price to increase revenue, while a price cut would reduce TR.\n\nBefore changing its price, the firm should therefore estimate its PED, considering how many substitutes its product has, what share of consumers' income it takes and the time period, since demand becomes more elastic over time. Without this knowledge a firm could cut its price and see its revenue fall, or raise it and lose most of its customers."
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "id": "E-4.1",
+ "intro": "Why countries trade, absolute and comparative advantage (HL calculations) and the role of the WTO.",
+ "misconception": {
+  "wrong": "A country that is better at producing everything gains nothing from trade.",
+  "right": "Gains come from comparative, not absolute, advantage: if opportunity costs differ, both countries gain by specialising."
+ },
+ "notes": [
+  {
+   "id": "why",
+   "title": "Why countries trade",
+   "body": "**International trade** is the exchange of goods and services across borders. Benefits:\n\n- **Lower prices** and **greater choice** for consumers.\n- **Specialisation** according to comparative advantage raises total output.\n- **Economies of scale**: access to larger markets lets firms produce more at lower average cost.\n- **Access to resources** a country lacks (Kazakhstan imports machinery and consumer goods; exports oil, metals, uranium and grain).\n- **Increased competition** and efficiency; transfer of **technology** and ideas.\n- A source of **foreign exchange** to buy imports and repay foreign debt."
+  },
+  {
+   "id": "adv",
+   "title": "Absolute and comparative advantage",
+   "body": "- **Absolute advantage**: a country can produce more of a good than another country with the same resources.\n- **Comparative advantage**: a country can produce a good at a **lower opportunity cost** than another country.\n\nDavid Ricardo showed that even if one country has an absolute advantage in everything, **both** countries gain if each specialises in the good where its opportunity cost is lower and they trade at terms in between their opportunity costs.\n\n**Sources of comparative advantage**: differences in **factor endowments** (land, natural resources, labour, capital), technology, skills and climate.\n\n**Limitations of the theory**: it assumes no transport costs, perfect factor mobility within a country, constant costs and full employment; specialisation can make an economy vulnerable to price swings (over-dependence on oil, for example); comparative advantage can change over time (dynamic comparative advantage)."
+  },
+  {
+   "id": "hl",
+   "hl": true,
+   "title": "HL: calculating opportunity costs and gains from trade",
+   "body": "Example (Hypothetical data): with the same resources, Country A produces 20 tonnes of wheat or 10 machines; Country B produces 12 wheat or 12 machines.\n\n- Opportunity cost of **1 machine**: A = 20/10 = **2 wheat**; B = 12/12 = **1 wheat**. B has the comparative advantage in machines.\n- Opportunity cost of **1 wheat**: A = 10/20 = **0.5 machine**; B = 1 machine. A has the comparative advantage in wheat.\n- A specialises in wheat, B in machines. Any **terms of trade** between 1 and 2 wheat per machine benefit both.\n\nOn PPC diagrams, the slope of each country's PPC shows its opportunity cost; trade lets each country consume **outside** its own PPC."
+  },
+  {
+   "id": "wto",
+   "title": "The World Trade Organization (WTO)",
+   "body": "The **WTO** sets and enforces the rules of world trade, runs negotiations to reduce trade barriers and settles trade disputes between members. Kazakhstan became a WTO member in **2015**. Critics argue rules can favour rich countries (e.g. agricultural subsidies in high-income countries) and that negotiations have stalled since the Doha Round."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "International trade",
+   "def": "The exchange of goods and services between countries."
+  },
+  {
+   "term": "Absolute advantage",
+   "def": "The ability of a country to produce more of a good than another country using the same resources."
+  },
+  {
+   "term": "Comparative advantage",
+   "def": "The ability of a country to produce a good at a lower opportunity cost than another country."
+  },
+  {
+   "term": "Specialisation",
+   "def": "Concentrating production on a limited range of goods in which a country has a comparative advantage."
+  },
+  {
+   "term": "Factor endowments",
+   "def": "The quantity and quality of factors of production (land, labour, capital) a country has."
+  },
+  {
+   "term": "World Trade Organization (WTO)",
+   "def": "The international organisation that sets the rules of trade, negotiates trade liberalisation and settles trade disputes."
+  },
+  {
+   "term": "Terms of trade (in comparative advantage)",
+   "def": "The rate at which one good is exchanged for another in trade.",
+   "hl": true
+  }
+ ],
+ "items": [
+  {
+   "id": "E-4.1-01",
+   "type": "multi",
+   "prompt": "Which are benefits of international trade? Choose all that apply.",
+   "options": [
+    {
+     "text": "Lower prices and more choice for consumers",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Economies of scale for exporting firms",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "More competition, improving efficiency",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Guaranteed protection of all domestic jobs",
+     "correct": false,
+     "why": "Some domestic industries lose out to imports."
+    }
+   ]
+  },
+  {
+   "id": "E-4.1-02",
+   "type": "mcq",
+   "prompt": "A country has a comparative advantage in a good when:",
+   "options": [
+    {
+     "text": "It can produce it at a lower opportunity cost than other countries",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "It can produce more of it than any other country",
+     "correct": false,
+     "why": "That is absolute advantage."
+    },
+    {
+     "text": "It exports more of it than other countries",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Its wages are higher",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.1-03",
+   "type": "numeric",
+   "prompt": "With the same resources, Country A can produce {a1} tonnes of wheat or {a2} machines. What is A's opportunity cost of one machine, in tonnes of wheat?",
+   "params": {
+    "a1": [
+     10,
+     40,
+     2
+    ],
+    "a2": [
+     4,
+     20,
+     2
+    ]
+   },
+   "solution": "Giving up all wheat ({a1}) gives {a2} machines, so 1 machine costs {a1} ÷ {a2} = **{=a1/a2}** tonnes of wheat.",
+   "hypothetical": true,
+   "answer": "a1/a2",
+   "dp": 2,
+   "tol": {
+    "abs": 0.011
+   },
+   "hl": true
+  },
+  {
+   "id": "E-4.1-04",
+   "type": "mcq",
+   "prompt": "Country A: 20 wheat or 10 machines. Country B: 12 wheat or 12 machines. Which is true?",
+   "options": [
+    {
+     "text": "A should specialise in wheat and B in machines",
+     "correct": true,
+     "why": "A's opportunity cost of wheat (0.5 machine) is lower than B's (1 machine)."
+    },
+    {
+     "text": "A should produce both goods because it has an absolute advantage in both",
+     "correct": false,
+     "why": "Absolute advantage does not decide specialisation."
+    },
+    {
+     "text": "B should specialise in wheat",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "No gains from trade are possible",
+     "correct": false,
+     "why": "Opportunity costs differ, so both can gain."
+    }
+   ],
+   "hl": true
+  },
+  {
+   "id": "E-4.1-05",
+   "type": "mcq",
+   "prompt": "In the example above, which terms of trade would benefit both countries?",
+   "options": [
+    {
+     "text": "1 machine for 1.5 tonnes of wheat",
+     "correct": true,
+     "why": "Between B's cost (1 wheat) and A's cost (2 wheat)."
+    },
+    {
+     "text": "1 machine for 0.5 tonnes of wheat",
+     "correct": false,
+     "why": "B would lose."
+    },
+    {
+     "text": "1 machine for 3 tonnes of wheat",
+     "correct": false,
+     "why": "A would lose."
+    },
+    {
+     "text": "Any terms at all",
+     "correct": false,
+     "why": ""
+    }
+   ],
+   "hl": true
+  },
+  {
+   "id": "E-4.1-06",
+   "type": "mcq",
+   "prompt": "Which is a limitation of the theory of comparative advantage?",
+   "options": [
+    {
+     "text": "It ignores transport costs and assumes factors move easily between industries",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "It says trade makes both countries worse off",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "It only applies to services",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "It requires identical opportunity costs",
+     "correct": false,
+     "why": "Gains come from different opportunity costs."
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-4.1-P1a",
+   "paper": "P1",
+   "kind": "p1a",
+   "marks": 10,
+   "minutes": 20,
+   "minWords": 250,
+   "diagram": true,
+   "title": "Paper 1 (a): gains from trade",
+   "prompt": "Explain how countries can gain from international trade based on comparative advantage. [10]",
+   "keyTerms": [
+    "comparative advantage",
+    "opportunity cost",
+    "specialis",
+    "production possibilit|PPC",
+    "absolute advantage",
+    "terms of trade|exchange",
+    "total output|world output"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define comparative advantage (lower opportunity cost)."
+    },
+    {
+     "id": "diag",
+     "text": "I show PPCs for two countries with different slopes, and consumption outside the PPC after trade."
+    },
+    {
+     "id": "num",
+     "text": "I use a numerical example to show the opportunity costs."
+    },
+    {
+     "id": "chain",
+     "text": "I explain specialisation → higher total output → trade at favourable terms → both consume more."
+    }
+   ],
+   "model": "**Comparative advantage** exists when a country can produce a good at a lower **opportunity cost** than another country.\n\nSuppose (hypothetical data) Country A can produce either 20 tonnes of wheat or 10 machines, and Country B either 12 tonnes of wheat or 12 machines. A has an absolute advantage in wheat, but what matters is opportunity cost. For A, one machine costs 2 tonnes of wheat; for B, one machine costs only 1 tonne. So B has a comparative advantage in machines, and A, whose wheat costs only 0.5 machines per tonne compared with B's 1 machine, has a comparative advantage in wheat.\n\nIf each country **specialises** in the good with the lower opportunity cost, total world output of both goods increases, because each good is produced where it costs least in terms of other goods given up. The countries can then trade at terms between their opportunity costs, for example 1.5 tonnes of wheat for one machine. A gets machines more cheaply than the 2 tonnes it would sacrifice at home, and B gets more wheat per machine than it could produce itself.\n\nOn the PPC diagram, each country's PPC has a different slope reflecting its opportunity cost. After specialisation and trade, each country can consume a combination of goods **outside its own PPC**, which would be impossible without trade. This is the gain from trade.",
+   "defineTerm": "comparative advantage"
+  }
+ ]
+}

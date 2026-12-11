@@ -1,0 +1,297 @@
+{
+ "schema": "dp28econ.ia.v1",
+ "overview": "The IA is a **portfolio of three commentaries**. Each one is up to **800 words** and is based on a **different published news article**.\n\n- Commentary 1 uses Unit 2 (Microeconomics), Commentary 2 Unit 3 (Macroeconomics), Commentary 3 Unit 4 (The global economy). Unit 1 cannot be used.\n- Each commentary is seen through **one key concept**, and the three must use **three different concepts**.\n- The portfolio is marked out of **45**: 14 marks per commentary (criteria A–E) plus 3 for the whole portfolio (criterion F). It is worth 30% of the final grade at SL and 20% at HL. The rules and criteria are the same for SL and HL.\n\n**What a commentary is.** Not an essay and not a summary. You take one real event from the article, explain it with an economic model and a diagram, look at it through one key concept, and judge its consequences: an economist's 800-word briefing on a news story.",
+ "units": [
+  "Unit 2 Microeconomics",
+  "Unit 3 Macroeconomics",
+  "Unit 4 The global economy"
+ ],
+ "concepts": [
+  "Scarcity",
+  "Choice",
+  "Efficiency",
+  "Equity",
+  "Economic well-being",
+  "Sustainability",
+  "Change",
+  "Interdependence",
+  "Intervention"
+ ],
+ "timeline": [
+  {
+   "when": "Fri 27 Nov 2026",
+   "what": "Commentary 1 proposal: three Unit 2 articles with a reason for each"
+  },
+  {
+   "when": "Wed 2 Dec 2026",
+   "what": "Feedback on proposals; choose one article"
+  },
+  {
+   "when": "Week of 21 Dec 2026",
+   "what": "Commentary 1 full draft"
+  },
+  {
+   "when": "January 2027",
+   "what": "One round of teacher feedback on the draft"
+  },
+  {
+   "when": "By 31 Mar 2027",
+   "what": "Final Commentary 1"
+  },
+  {
+   "when": "Week of 26 Apr 2027",
+   "what": "Commentary 2 proposals (Unit 3)"
+  },
+  {
+   "when": "Week of 17 May 2027",
+   "what": "Commentary 2 draft"
+  },
+  {
+   "when": "Week of 6 Sep 2027",
+   "what": "Commentary 3 proposals (Unit 4)"
+  },
+  {
+   "when": "Week of 20 Dec 2027",
+   "what": "Commentary 3 draft"
+  },
+  {
+   "when": "6 Mar 2028",
+   "what": "Final portfolio hand-in (school date may move)"
+  }
+ ],
+ "timelineNote": "Planned dates. The ManageBac task always shows the confirmed date.",
+ "rules": [
+  {
+   "title": "The article",
+   "body": "- From a newspaper, a journal or the internet. **Not television or radio.**\n- Published **no earlier than one year before you write** the commentary (check against the day you write it).\n- **You choose it.** Your teacher cannot give you an article or choose one for you, so no article in this app can be your IA article.\n- Short is better. If the article is long, highlight the part your commentary is based on.\n- Ideally in English. An article in Russian or Kazakh needs the original plus an accurate translation of the whole article.\n- **Three different sources** across the portfolio: \"source\" means the publication, so three articles from the same website break the rule."
+  },
+  {
+   "title": "The key concept",
+   "body": "Choose one of the nine: scarcity, choice, efficiency, equity, economic well-being, sustainability, change, interdependence, intervention. **Reusing a concept in a later commentary scores 0 on criterion D** for that commentary, so plan all three early (use the planner)."
+  },
+  {
+   "title": "The 800 words",
+   "body": "**Counts:** all body text including definitions, quotations from the article, headings you add.\n\n**Does not count:** diagrams, labels of 5 words or fewer, diagram titles of 10 words or fewer, tables of data, equations, formulae and calculations, citations and references, the cover information.\n\nThe examiner stops reading at word 800. Anything after that, often the evaluation, earns nothing. Never hide text in footnotes."
+  },
+  {
+   "title": "The cover information",
+   "body": "Title of the article · source (and date accessed, for internet sources) · date published · date you wrote the commentary · word count · unit of the syllabus · key concept. Attach the article with the parts you used highlighted."
+  },
+  {
+   "title": "Academic honesty",
+   "body": "- The commentary is individual work. You may discuss economics with classmates; you may not plan or write commentaries together.\n- Cite every source in APA.\n- **No AI-written text anywhere in the commentary.** If you use a tool to search for articles or check spelling, say so in a footnote. Follow the school's academic integrity policy.\n- Your teacher may ask you to explain any paragraph or diagram aloud. You must be able to.\n- One full draft, **one round of teacher feedback**. Your teacher points out problems but cannot edit or rewrite your work."
+  }
+ ],
+ "criteriaNote": "Each commentary is marked on criteria A–E (14 marks). The marker chooses the level that fits best overall. This is a plain-language version, not the official wording.",
+ "criteria": [
+  {
+   "id": "A",
+   "name": "Diagrams",
+   "marks": 3,
+   "top": "A relevant, accurate, correctly labelled diagram of the article's event, with the article's names and numbers on it, fully explained in the text: what shifts, why, what happens to price and quantity, what any shaded area means.",
+   "lose": "A generic textbook diagram. Missing axis labels. A diagram never mentioned in the text. A shift drawn as a movement. A diagram copied from the internet."
+  },
+  {
+   "id": "B",
+   "name": "Terminology",
+   "marks": 2,
+   "top": "Relevant economic terms used appropriately throughout. Define key terms briefly once, then use them precisely.",
+   "lose": "Everyday words instead of economic ones. Terms dropped in without meaning. Long textbook definitions that waste words."
+  },
+  {
+   "id": "C",
+   "name": "Application and analysis",
+   "marks": 3,
+   "top": "Theory applied to the facts in the article (places, numbers, dates, people) throughout, with clear cause-and-effect chains.",
+   "lose": "Summarising the article. Explaining theory in general terms. Conclusions without the chain of reasoning."
+  },
+  {
+   "id": "D",
+   "name": "Key concept",
+   "marks": 3,
+   "top": "The concept is named and its link to the article is fully explained: you return to it in the analysis and the evaluation and show why this story is about that concept.",
+   "lose": "Naming the concept once and never again. A concept that does not fit. Reusing a concept from another commentary (0 marks)."
+  },
+  {
+   "id": "E",
+   "name": "Evaluation",
+   "marks": 3,
+   "top": "Judgements supported by effective, balanced reasoning: stakeholders, short run vs long run, size of the effect (elasticity), assumptions, unintended consequences, alternatives, ending in a clear judgement.",
+   "lose": "A list of pros and cons with no conclusion. Evaluation squeezed into the last 50 words. Opinions without economics."
+  },
+  {
+   "id": "F",
+   "name": "Rubric requirements (portfolio)",
+   "marks": 3,
+   "top": "One mark each if all three commentaries: use a different unit; use a different, appropriate source; use an article published within one year of writing.",
+   "lose": "Two articles from the same publication. An article older than one year. A TV or radio source."
+  }
+ ],
+ "criteriaTip": "**The secret of A, C and D is linking.** The diagram, the analysis and the key concept must all be about *this* article. If your commentary would still make sense with a different article attached, it is too general.\n\n**E is where most marks are lost.** Plan for the evaluation to take about 35–40% of your words (around 300 of 800).",
+ "write": [
+  {
+   "title": "Step 1 · Plan on one page",
+   "body": "- **Event:** what happened, where, when, to whom (2 lines)\n- **Theory:** which model explains it\n- **Diagram:** a sketch with the article's labels and numbers\n- **Key concept:** which one, and why it is the best lens for this article\n- **Evaluation:** 3–4 points: stakeholders, short vs long run, elasticity, assumptions, alternatives\n- **Judgement:** your one-sentence conclusion"
+  },
+  {
+   "title": "Step 2 · Write to a word budget",
+   "body": "One structure that works (not an IB requirement):\n\n- Introduction (about 80 words): the event in 2–3 sentences, define 1–2 key terms, name the key concept and why it fits\n- Diagram and explanation (about 180): walk through the diagram with the article's facts\n- Analysis (about 180): cause-and-effect chains, link to the key concept, calculations\n- Evaluation (about 300): 3–4 points weighed, return to the key concept\n- Conclusion (about 50): a supported judgement"
+  },
+  {
+   "title": "Step 3 · Rules that protect your marks",
+   "body": "- Quote the article sparingly: quotations count towards the 800 words.\n- Refer to the diagram by name and label (\"as Figure 1 shows, the tax shifts supply from S to S + tax\").\n- Use the article's numbers and calculate where you can; calculations do not count towards the word count.\n- Name the key concept at least three times: introduction, analysis, evaluation.\n- Give every evaluation point a reason and a weight (\"This matters more because…\").\n- Draw your own diagrams. Never paste one from the internet."
+  }
+ ],
+ "checker": [
+  {
+   "id": "event",
+   "q": "Does the article report one clear event (a tax, a price cap, a subsidy, a shortage, pollution)?",
+   "good": true,
+   "fail": "Opinion columns and long features are weak: find an article with one clear event."
+  },
+  {
+   "id": "diagram",
+   "q": "Can you say exactly which diagram you would draw, with the article's numbers on it?",
+   "good": true,
+   "fail": "If you cannot name a specific diagram, drop the article."
+  },
+  {
+   "id": "eval",
+   "q": "Are there stakeholders who gain and others who lose?",
+   "good": true,
+   "fail": "Without winners and losers there is little to evaluate."
+  },
+  {
+   "id": "unit",
+   "q": "Is it about the right unit for this commentary?",
+   "good": true,
+   "fail": "Each commentary must use a different unit (2, 3 and 4)."
+  },
+  {
+   "id": "date",
+   "q": "Was it published within the last 12 months, counting back from the day you will write?",
+   "good": true,
+   "fail": "The article must be published no more than one year before you write the commentary."
+  },
+  {
+   "id": "tv",
+   "q": "Is it from television or radio?",
+   "good": false,
+   "fail": "Television and radio sources are not allowed."
+  },
+  {
+   "id": "teacher",
+   "q": "Was it given to you or chosen for you by a teacher (including the articles in this app)?",
+   "good": false,
+   "fail": "You must choose the article yourself."
+  },
+  {
+   "id": "source",
+   "q": "Is it from a publication you have already used for another commentary?",
+   "good": false,
+   "fail": "All three commentaries need different sources (publications)."
+  }
+ ],
+ "selfCheck": [
+  "The article is from a newspaper, journal or website, published within one year of the date I wrote this.",
+  "The source is different from my other commentaries' sources.",
+  "The cover information is complete: title, source, published date, accessed date, date written, word count, unit, key concept.",
+  "The word count is 800 or fewer, counted honestly.",
+  "My diagram is my own, fully labelled with the article's market and numbers, and explained in the text.",
+  "Every paragraph uses facts from the article.",
+  "The key concept appears in the introduction, the analysis and the evaluation.",
+  "The evaluation weighs at least three points and ends in a judgement.",
+  "Every source is cited in APA, the article is attached with my highlights, and I can explain every sentence aloud."
+ ],
+ "countRules": "**Counts:** body text, definitions, quotations, headings you add. **Does not count:** diagrams and short labels, tables, equations and calculations, references, the cover information. Paste only the text that counts.",
+ "practiceWarning": "**Practice only.** These articles are hypothetical and were written for practice. Because they come from your teacher, **none of them can be used as your IA article**, and congestion charging cannot be your Commentary 1 topic. Practise the skills here; write your real commentary on an article you find yourself. Your real IA drafts are never checked by the app's online feedback.",
+ "practiceChecklist": [],
+ "practice": [
+  {
+   "id": "daryn",
+   "unit": "Unit 2 Microeconomics",
+   "concept": "Efficiency",
+   "headline": "Daryn City to charge drivers 600 tenge to enter centre",
+   "outlet": "The Daryn Herald (hypothetical)",
+   "date": "3 November 2026",
+   "article": "From 1 February 2027, private cars entering Daryn City's central zone on weekdays between 07:00 and 19:00 will pay 600 tenge per entry, the city council announced on Monday. About 200,000 car trips enter the centre each weekday, and average peak-hour speeds have fallen to 14 km/h.\n\nA study commissioned by the council estimates that each additional car trip imposes about 900 tenge of costs on other people through delays, air pollution and accidents. Officials expect the number of trips to fall by about a fifth, to around 160,000 a day. The revenue will pay for 120 new electric buses, which the council says will cost 18 billion tenge. Buses, emergency vehicles and drivers with disabilities are exempt.\n\nThe taxi drivers' association warned that fares would rise. Shop owners on Central Avenue fear losing customers who drive.\"We have no alternative,\" said a resident of the outer Zhana district, where buses run every 40 minutes.",
+   "numbers": [
+    "600",
+    "900",
+    "200,000",
+    "160,000",
+    "200 000",
+    "160 000",
+    "18 billion",
+    "120"
+   ],
+   "keyTerms": [
+    "negative externality|negative externalities|external cost",
+    "marginal social cost|MSC",
+    "marginal social benefit|MSB",
+    "marginal private benefit|MPB",
+    "allocative efficiency|allocatively efficient|efficient",
+    "welfare loss",
+    "price elasticity of demand|PED|inelastic|elastic"
+   ],
+   "task": "Write a practice commentary of up to 800 words using the key concept **efficiency**. Draw the diagram on paper with the article's numbers. Then compare your work with the model commentary.",
+   "model": "Daryn City will charge private cars 600 ₸ each time they enter the city centre on weekdays. Car travel creates a negative externality: a cost that falls on third parties outside the transaction. Each extra car slows other road users and adds pollution and accident risk, costs that the council's study puts at 900 ₸ per trip. This commentary uses the key concept of efficiency. A market is allocatively efficient when it produces the quantity at which marginal social benefit (MSB) equals marginal social cost (MSC), and the charge is an attempt to move the market for car trips towards that point.\n\nFigure 1 shows the market for car trips into the centre. The marginal private benefit (MPB) curve is drivers' demand. The marginal private cost (MPC) of a trip, mainly fuel and time, rises as more cars use the roads. Because drivers ignore the 900 ₸ they impose on others, MSB lies 900 ₸ below MPB. Without the charge, the market settles at Qm, 200,000 trips, where MPB = MPC. The socially optimal quantity is Qopt, where MSB = MSC. Every trip between Qopt and Qm is worth less to society than it costs, so resources are over-allocated to car travel and the shaded area is a welfare loss. The 600 ₸ charge shifts MPC vertically upwards to MPC + charge. Drivers now pay P1 per trip, trips fall to Q1, the 160,000 the council expects, and the welfare loss shrinks to the darker triangle. It does not disappear: the charge is smaller than the external cost, so Q1 remains above Qopt.\n\nThe charge works by correcting a price signal. Before it, each driver weighed the benefit of a trip against its private cost only. The charge internalises two-thirds of the external cost (Calculation 1), so a driver now makes a trip only if it is worth at least P1 to them. The 40,000 trips that disappear, a 20% fall, are those with the lowest marginal benefit, such as short journeys that could be walked or made by bus, which is why efficiency improves. For the drivers who stay, part of the charge is offset: with fewer cars, journeys are faster and the private cost of a trip falls from Pm to P2, so their total cost rises by less than 600 ₸. The charge also raises about 96 million ₸ each weekday (Calculation 2), so the 18 billion ₸ cost of the buses could be covered within the first year (Calculation 3). Better buses give drivers a closer substitute, making demand for car trips more price elastic, so in future the same charge would remove more trips.\n\nCalculation 1. Share of the external cost internalised = 600 ÷ 900 = 0.67, so 67%. The charge is 300 ₸  per trip below the estimated external cost.\n\nCalculation 2. Change in trips = (160,000 − 200,000) ÷ 200,000 × 100 = −20%. Daily revenue = 600 ₸  × 160,000 = 96,000,000 ₸.\n\nCalculation 3. With about 250 weekdays a year: 96,000,000 × 250 = 24 billion ₸  a year, more than the 18 billion ₸  cost of 120 buses (assuming all 160,000 trips pay).\n\nHowever, the efficiency gain rests on assumptions. First, the 900 ₸ figure is only an estimate. If the true external cost is lower, 600 ₸ may be close to the efficient charge; if it is higher, the city still allows too many trips. External costs are also not constant: congestion is far worse at 08:30 than at midday, so a flat charge from 07:00 to 19:00 over-charges some trips and under-charges others. A charge that varies with the time of day would be more efficient.\n\nSecond, the result depends on price elasticity of demand. The council's 20% forecast assumes drivers can switch. The Zhana resident, whose buses run every 40 minutes, has \"no alternative\"; her demand is inelastic, so she pays the charge but keeps driving. If lower-income households tend to live in outer districts with weak bus links, the charge takes a larger share of their income and is regressive, an equity cost that the efficiency gain hides. Spending the revenue first on buses for those districts would reduce both problems.\n\nThird, stakeholders are affected unevenly. Taxi passengers will pay higher fares, and Central Avenue shops may lose customers who drive, although faster journeys and more bus passengers could offset this. Pedestrians, cyclists and bus users gain from cleaner air and quicker buses. There is also a risk of displacement: drivers may park just outside the zone, moving congestion to neighbouring streets rather than removing it.\n\nFinally, the long run matters. Over time people change their routes, travel times and even where they work, so demand becomes more elastic and the fall in trips is likely to be larger than in the first months.\n\nOn balance, the charge should improve allocative efficiency, because it targets the external cost directly and its revenue funds the substitute that makes it work. Its main weakness is equity: without reliable buses for outer districts, it becomes a tax on drivers who have no choice."
+  },
+  {
+   "id": "bread",
+   "unit": "Unit 2 Microeconomics",
+   "concept": "Equity",
+   "headline": "Region caps bread price at 180 tenge as flour costs rise",
+   "outlet": "Steppe Regional News (hypothetical)",
+   "date": "14 October 2026",
+   "article": "The akimat of the (hypothetical) Steppe Region announced on Tuesday that a standard 500 g loaf of white bread may not be sold for more than 180 tenge from 1 November. The average price of the loaf has risen from 170 to 230 tenge this year, after a poor harvest pushed up the price of flour.\n\nOfficials said the cap protects low-income families, who spend about 12% of their income on bread, compared with 3% for the richest households. The akimat will pay bakeries a subsidy of 20 tenge for each loaf sold at the capped price, at an expected cost of 2.4 billion tenge a year.\n\nThe association of regional bakers warned that, even with the subsidy, many small bakeries would lose money on every loaf and might switch to speciality breads that are not covered by the cap. A baker in a district town said, \"At 200 tenge with flour at today's price, I am working for free.\" Shoppers in the regional capital reported empty shelves by mid-morning in the first week of a similar cap last year.",
+   "numbers": [
+    "180",
+    "230",
+    "170",
+    "12%",
+    "3%",
+    "20",
+    "2.4 billion"
+   ],
+   "keyTerms": [
+    "maximum price|price ceiling|price cap",
+    "shortage|excess demand",
+    "subsidy",
+    "equity|equitable|fair",
+    "consumer surplus",
+    "producer surplus",
+    "parallel market|black market",
+    "non-price rationing|queues|rationing"
+   ],
+   "task": "Write a practice commentary of up to 800 words using the key concept **equity**. Draw a maximum-price diagram (and show the effect of the subsidy) with the article's numbers."
+  },
+  {
+   "id": "soda",
+   "unit": "Unit 2 Microeconomics",
+   "concept": "Intervention",
+   "headline": "New excise adds 60 tenge to every litre of sugary drink",
+   "outlet": "Capital Business Daily (hypothetical)",
+   "date": "2 September 2026",
+   "article": "From 1 January, producers of soft drinks containing more than 5 g of sugar per 100 ml will pay an excise tax of 60 tenge per litre, the Ministry of Finance confirmed. About 900 million litres of such drinks were sold last year at an average shelf price of 400 tenge per litre.\n\nThe Ministry of Health expects sales to fall by around 10% and says the revenue, estimated at 48 billion tenge in the first year, will go to school sports programmes. Child obesity has doubled over the past fifteen years, according to the ministry.\n\nTwo of the largest producers said they would reduce sugar in their main brands below the 5 g threshold within a year. Small producers said they could not afford to change their recipes. Consumer groups warned that low-income families, who buy more soft drinks as a share of their spending, would pay most of the tax.",
+   "numbers": [
+    "60",
+    "900 million",
+    "400",
+    "10%",
+    "48 billion",
+    "5 g"
+   ],
+   "keyTerms": [
+    "indirect tax|excise|specific tax",
+    "demerit good|demerit goods",
+    "negative consumption externality|negative externality|externality",
+    "price elasticity of demand|PED|inelastic",
+    "incidence|burden",
+    "regressive",
+    "government revenue|tax revenue"
+   ],
+   "task": "Write a practice commentary of up to 800 words using the key concept **intervention**. Draw a specific-tax diagram (or a negative consumption externality diagram) with the article's numbers. Calculate the change in quantity and the tax revenue from the article's figures."
+  }
+ ]
+}

@@ -1,0 +1,1527 @@
+{
+ "id": "E-2.8",
+ "intro": "Why markets fail when production or consumption affects third parties, how common pool resources get overused, and what governments can do about it. HL adds welfare-loss calculations.",
+ "misconception": {
+  "wrong": "The optimal amount of pollution is zero, so a good policy stops all pollution.",
+  "right": "The optimum is where MSB = MSC. Cutting pollution has costs too, so the target is Qopt, not zero output."
+ },
+ "notes": [
+  {
+   "id": "intro",
+   "title": "Market failure and allocative efficiency",
+   "body": "**Market failure** is the failure of the market to allocate resources efficiently. The market is **allocatively efficient** when it produces the quantity at which **marginal social benefit (MSB) = marginal social cost (MSC)**: the benefit to society of the last unit equals its cost to society.\n\nSymbols used in this topic:\n\n- **MPB** (marginal private benefit): the benefit to the consumer of one more unit. The demand curve.\n- **MPC** (marginal private cost): the cost to the producer of one more unit. The supply curve.\n- **MSB** = MPB + any external benefit; **MSC** = MPC + any external cost.\n- **Qm**: the quantity the market produces (MPB = MPC). **Qopt**: the socially optimal quantity (MSB = MSC).\n\nAn **externality** is a cost or benefit that falls on a **third party**, someone outside the transaction, and is not reflected in the price. When there is an externality, MPB ≠ MSB or MPC ≠ MSC, so Qm ≠ Qopt and there is a **welfare loss**."
+  },
+  {
+   "id": "negprod",
+   "title": "Negative production externalities",
+   "body": "Production imposes external costs on third parties: a factory polluting a river harms fishers downstream; a coal power station harms the health of nearby residents. Because the firm does not pay these costs, **MSC lies above MPC** by the external cost per unit.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity",
+     "yLabel": "Costs, benefits",
+     "title": "Negative production externality",
+     "lines": [
+      {
+       "id": "D",
+       "label": "MPB = MSB",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "S",
+       "label": "MPC",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      },
+      {
+       "id": "MSC",
+       "label": "MSC",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         3
+        ],
+        [
+         9,
+         10.2
+        ]
+       ],
+       "dash": true
+      }
+     ],
+     "points": [
+      {
+       "x": 5,
+       "y": 5,
+       "xTick": "Qm",
+       "yTick": "Pm"
+      },
+      {
+       "x": 3.75,
+       "y": 6,
+       "xTick": "Qopt",
+       "yTick": "Popt"
+      }
+     ],
+     "regions": [
+      {
+       "id": "WL",
+       "pts": [
+        [
+         3.75,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         5
+        ]
+       ],
+       "tag": "WL",
+       "shade": true,
+       "fill": "b"
+      }
+     ],
+     "alt": "MSC above MPC; market output Qm greater than optimum Qopt; welfare loss triangle W"
+    }
+   ],
+   "after": "The market produces Qm where MPB = MPC. The optimum is Qopt where MSB = MSC. Between Qopt and Qm, each unit costs society more (MSC) than it is worth (MSB): there is an **overallocation of resources** and the shaded triangle is the **welfare loss**. The market price Pm is too low because it ignores the external cost."
+  },
+  {
+   "id": "negcons",
+   "title": "Negative consumption externalities and demerit goods",
+   "body": "Consumption imposes external costs: smoking harms people nearby; driving adds to congestion and pollution; excessive alcohol consumption leads to accidents and health-care costs. **MSB lies below MPB** by the external cost.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity",
+     "yLabel": "Costs, benefits",
+     "title": "Negative consumption externality (demerit good)",
+     "lines": [
+      {
+       "id": "D",
+       "label": "MPB",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "MSB",
+       "label": "MSB",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         7
+        ],
+        [
+         8.75,
+         0
+        ]
+       ],
+       "dash": true
+      },
+      {
+       "id": "S",
+       "label": "MPC = MSC",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 5,
+       "y": 5,
+       "xTick": "Qm"
+      },
+      {
+       "x": 3.75,
+       "y": 4,
+       "xTick": "Qopt"
+      }
+     ],
+     "regions": [
+      {
+       "id": "WL",
+       "pts": [
+        [
+         3.75,
+         4
+        ],
+        [
+         5,
+         5
+        ],
+        [
+         5,
+         3
+        ]
+       ],
+       "tag": "WL",
+       "shade": true,
+       "fill": "b"
+      }
+     ],
+     "alt": "MSB below MPB; market output Qm greater than Qopt; welfare loss W"
+    }
+   ],
+   "after": "The market overconsumes: Qm > Qopt, with a welfare loss. **Demerit goods** are goods that are harmful to consumers and are overconsumed when left to the market, often because consumers lack information or underestimate long-run harm (cigarettes, alcohol, sugary drinks). They usually also create negative consumption externalities."
+  },
+  {
+   "id": "pos",
+   "title": "Positive externalities and merit goods",
+   "body": "**Positive production externality**: production creates benefits for third parties (a firm trains workers who later join other firms; research spills over). **MSC lies below MPC**. **Positive consumption externality**: consumption benefits others (vaccination protects others; education raises productivity and civic life). **MSB lies above MPB**.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity",
+     "yLabel": "Costs, benefits",
+     "title": "Positive consumption externality (merit good)",
+     "lines": [
+      {
+       "id": "D",
+       "label": "MPB",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "MSB",
+       "label": "MSB",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         11
+        ],
+        [
+         13.75,
+         0
+        ]
+       ],
+       "dash": true
+      },
+      {
+       "id": "S",
+       "label": "MPC = MSC",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 5,
+       "y": 5,
+       "xTick": "Qm"
+      },
+      {
+       "x": 6.25,
+       "y": 6,
+       "xTick": "Qopt"
+      }
+     ],
+     "regions": [
+      {
+       "id": "WL",
+       "pts": [
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         5
+        ],
+        [
+         6.25,
+         6
+        ]
+       ],
+       "tag": "WL",
+       "shade": true,
+       "fill": "b"
+      }
+     ],
+     "alt": "MSB above MPB; market output Qm less than Qopt; welfare loss W"
+    },
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity",
+     "yLabel": "Costs, benefits",
+     "title": "Positive production externality",
+     "lines": [
+      {
+       "id": "D",
+       "label": "MPB = MSB",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "S",
+       "label": "MPC",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      },
+      {
+       "id": "MSC",
+       "label": "MSC",
+       "color": "s",
+       "pts": [
+        [
+         1.25,
+         0
+        ],
+        [
+         12,
+         8.6
+        ]
+       ],
+       "dash": true
+      }
+     ],
+     "points": [
+      {
+       "x": 5,
+       "y": 5,
+       "xTick": "Qm"
+      },
+      {
+       "x": 6.25,
+       "y": 4,
+       "xTick": "Qopt"
+      }
+     ],
+     "regions": [
+      {
+       "id": "WL",
+       "pts": [
+        [
+         5,
+         5
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         6.25,
+         4
+        ]
+       ],
+       "shade": true,
+       "fill": "b",
+       "tag": "WL"
+      }
+     ],
+     "alt": "MSC below MPC; market output Qm less than Qopt; welfare loss"
+    }
+   ],
+   "after": "In both cases the market **underproduces**: Qm < Qopt, an **underallocation of resources**, with a welfare loss. **Merit goods** (education, health care, vaccinations) are goods that benefit the consumer and society but are underconsumed when left to the market, often because of low incomes or a lack of information about their benefits."
+  },
+  {
+   "id": "policy-neg",
+   "title": "Policies to correct negative externalities",
+   "body": "- **Pigouvian (indirect) tax**: a tax equal to the external cost shifts MPC up to MSC, so output falls to Qopt. A **carbon tax** is a Pigouvian tax per tonne of carbon dioxide emitted. Strengths: market-based, raises revenue, gives firms an incentive to cut pollution. Limits: hard to measure the external cost in money; inelastic demand limits the fall in quantity; can be regressive; firms may relocate.\n- **Tradable permits (cap and trade)**: the government sets a total cap on emissions, issues permits, and lets firms trade them. Firms that can cut pollution cheaply sell permits; others buy. Strengths: the quantity of pollution is fixed by the cap; cuts happen where they are cheapest. Limits: setting the cap; permits given away free can be too many, so the price collapses; monitoring.\n- **Legislation and regulation**: bans, limits, standards (command and control). Simple and certain, but no incentive to do better than the limit, and costly to enforce.\n- **Education and awareness**: shifts MPB towards MSB for demerit goods. Cheap and lasting, but slow and uncertain.\n- **Nudges (HL)**: changing choice architecture.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity",
+     "yLabel": "Costs, benefits",
+     "title": "A Pigouvian tax equal to the external cost moves output to Qopt",
+     "lines": [
+      {
+       "id": "D",
+       "label": "MPB = MSB",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "S",
+       "label": "MPC",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      },
+      {
+       "id": "MSC",
+       "label": "MSC = MPC + tax",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         3
+        ],
+        [
+         9,
+         10.2
+        ]
+       ],
+       "dash": true
+      }
+     ],
+     "points": [
+      {
+       "x": 5,
+       "y": 5,
+       "xTick": "Qm"
+      },
+      {
+       "x": 3.75,
+       "y": 6,
+       "xTick": "Qopt",
+       "yTick": "P1"
+      }
+     ],
+     "marks": [
+      {
+       "x": 8.2,
+       "y": 6.2,
+       "text": "tax",
+       "anchor": "start"
+      }
+     ],
+     "alt": "Tax shifts MPC up to MSC"
+    }
+   ],
+   "example": {
+    "title": "Emissions trading: the EU and Kazakhstan",
+    "body": "The EU Emissions Trading System has operated since 2005 as the largest cap-and-trade scheme. Kazakhstan launched its own emissions trading system in 2013 for large emitters in energy and industry; it was suspended in 2016–2017 and resumed in 2018. In both, early over-allocation of free permits kept permit prices low, which weakened the incentive to cut emissions.",
+    "source": "International Carbon Action Partnership (ICAP), ETS factsheets for the EU and Kazakhstan"
+   }
+  },
+  {
+   "id": "policy-pos",
+   "title": "Policies for positive externalities and merit goods",
+   "body": "- **Subsidies**: to producers (shift MPC down) or consumers, raising output towards Qopt. Costly, with an opportunity cost.\n- **Direct government provision**: free state schools, public vaccination programmes, financed by taxes.\n- **Legislation**: compulsory schooling, compulsory vaccination.\n- **Advertising and information**: shifts MPB up towards MSB.\n\nEvaluation always asks: how big is the externality (hard to measure), what does the policy cost, who pays and who benefits, and what happens in the long run."
+  },
+  {
+   "id": "cpr",
+   "title": "Common pool resources and sustainability",
+   "body": "**Common pool resources** (common access resources) are **rivalrous** (one person's use reduces what is left for others) but **non-excludable** (it is hard to stop people using them): fishing grounds, forests, grazing land, groundwater, clean air.\n\nThe **tragedy of the commons**: each user gains the full benefit of using more of the resource but bears only a small share of the cost of its depletion, so the resource is overused and may be destroyed. This threatens **sustainability**: meeting present needs without compromising the ability of future generations to meet theirs. The use of fossil fuels is also a negative production externality that affects a global common resource, the atmosphere.\n\n**Responses**: legislation (quotas, fishing seasons, protected areas); Pigouvian and carbon taxes; tradable permits; **collective self-governance** (users agree and enforce their own rules, as Elinor Ostrom documented for many local commons); **international agreements**, needed because many common resources cross borders but are hard to enforce because each country is tempted to free ride; subsidies for clean technologies; education.",
+   "example": {
+    "title": "Kazakhstan: the North Aral Sea",
+    "body": "Diverting the Amu Darya and Syr Darya rivers for irrigation from the 1960s shrank the Aral Sea and destroyed its fisheries: a common pool resource overused for agriculture. In 2005 Kazakhstan completed the Kok-Aral dam, built as part of a World Bank-supported project, which raised the water level of the northern part of the sea and allowed fishing to recover. It shows both the tragedy of the commons and that targeted intervention can restore part of a resource.",
+    "source": "World Bank, Syr Darya Control and Northern Aral Sea Project (Phase 1) documents"
+   }
+  },
+  {
+   "id": "calc",
+   "hl": true,
+   "title": "HL: calculating welfare loss",
+   "body": "Welfare loss from an externality is the area of a **triangle**: ½ × base × height.\n\n- **Base** = the difference between the market quantity and the optimal quantity, |Qm − Qopt|.\n- **Height** = the vertical gap between the social and private curve at Qm (the external cost or benefit per unit there).\n\n**Worked example (Hypothetical data):** MPB: P = 90 − Q; MPC: P = 10 + Q; external cost of 20 per unit, so MSC: P = 30 + Q.\nQm: 90 − Q = 10 + Q → Qm = 40. Qopt: 90 − Q = 30 + Q → Qopt = 30.\nWelfare loss = ½ × (40 − 30) × 20 = **100**.\n\nRead values off the diagram carefully, and always state the units."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Market failure",
+   "def": "The failure of the market to allocate resources efficiently, so that the quantity produced is not where MSB = MSC."
+  },
+  {
+   "term": "Allocative efficiency",
+   "def": "Producing the combination of goods most wanted by society: the quantity at which marginal social benefit equals marginal social cost."
+  },
+  {
+   "term": "Externality",
+   "def": "A cost or benefit of production or consumption that falls on a third party and is not reflected in the market price."
+  },
+  {
+   "term": "Marginal social cost (MSC)",
+   "def": "The cost to society of producing one more unit: marginal private cost plus any external cost."
+  },
+  {
+   "term": "Marginal social benefit (MSB)",
+   "def": "The benefit to society of consuming one more unit: marginal private benefit plus any external benefit."
+  },
+  {
+   "term": "Welfare loss",
+   "def": "The loss of social surplus when output is not at the socially optimal quantity."
+  },
+  {
+   "term": "Demerit good",
+   "def": "A good that is harmful to consumers and is overconsumed when left to the market."
+  },
+  {
+   "term": "Merit good",
+   "def": "A good that benefits consumers and society but is underconsumed when left to the market."
+  },
+  {
+   "term": "Pigouvian tax",
+   "def": "A tax designed to correct a negative externality, ideally equal to the external cost per unit."
+  },
+  {
+   "term": "Tradable permits",
+   "def": "Permits to emit a set quantity of pollution, issued under a total cap, which firms may buy and sell."
+  },
+  {
+   "term": "Common pool resource",
+   "def": "A resource that is rivalrous but non-excludable, so it tends to be overused (e.g. fisheries, forests)."
+  },
+  {
+   "term": "Tragedy of the commons",
+   "def": "The overuse and depletion of a common pool resource because each user ignores the cost their use imposes on others."
+  },
+  {
+   "term": "Sustainability",
+   "def": "Using resources to meet present needs without compromising the ability of future generations to meet their own needs."
+  },
+  {
+   "term": "Collective self-governance",
+   "def": "Users of a common resource agree, monitor and enforce their own rules for its use."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-2.8-01",
+   "type": "classify",
+   "prompt": "Classify each externality.",
+   "categories": [
+    {
+     "id": "np",
+     "label": "Negative production"
+    },
+    {
+     "id": "nc",
+     "label": "Negative consumption"
+    },
+    {
+     "id": "pp",
+     "label": "Positive production"
+    },
+    {
+     "id": "pc",
+     "label": "Positive consumption"
+    }
+   ],
+   "statements": [
+    {
+     "text": "A cement plant releases dust onto nearby farms",
+     "cat": "np",
+     "why": "The cost arises from production and falls on farmers."
+    },
+    {
+     "text": "A neighbour plays loud music late at night",
+     "cat": "nc",
+     "why": "The cost arises from consumption and falls on neighbours."
+    },
+    {
+     "text": "A firm trains workers who later move to other firms",
+     "cat": "pp",
+     "why": "Production of training creates benefits for other firms."
+    },
+    {
+     "text": "A child is vaccinated against measles",
+     "cat": "pc",
+     "why": "Consumption protects others from infection."
+    },
+    {
+     "text": "Beekeepers' bees pollinate a nearby orchard",
+     "cat": "pp",
+     "why": "The beekeeper's production benefits the orchard owner."
+    },
+    {
+     "text": "Drivers add to congestion at rush hour",
+     "cat": "nc",
+     "why": "Each extra car slows others down."
+    }
+   ]
+  },
+  {
+   "id": "E-2.8-02",
+   "type": "mcq",
+   "prompt": "With a negative production externality, which is true?",
+   "options": [
+    {
+     "text": "MSC > MPC, and the market overproduces",
+     "correct": true,
+     "why": "Firms ignore the external cost, so they produce beyond Qopt."
+    },
+    {
+     "text": "MSB > MPB, and the market underproduces",
+     "correct": false,
+     "why": "That describes a positive consumption externality."
+    },
+    {
+     "text": "MSC < MPC, and the market overproduces",
+     "correct": false,
+     "why": "MSC is above MPC when there are external costs."
+    },
+    {
+     "text": "The market is allocatively efficient",
+     "correct": false,
+     "why": "Qm ≠ Qopt, so it is not."
+    }
+   ]
+  },
+  {
+   "id": "E-2.8-03",
+   "type": "area",
+   "prompt": "Click the **welfare loss** caused by this negative production externality.",
+   "diagram": {
+    "w": 10,
+    "h": 10,
+    "xLabel": "Quantity",
+    "yLabel": "Costs, benefits",
+    "title": "Negative production externality",
+    "lines": [
+     {
+      "id": "D",
+      "label": "MPB = MSB",
+      "color": "d",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        11.25,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "S",
+      "label": "MPC",
+      "color": "s",
+      "pts": [
+       [
+        0,
+        1
+       ],
+       [
+        12,
+        10.6
+       ]
+      ]
+     },
+     {
+      "id": "MSC",
+      "label": "MSC",
+      "color": "s",
+      "pts": [
+       [
+        0,
+        3
+       ],
+       [
+        9,
+        10.2
+       ]
+      ],
+      "dash": true
+     }
+    ],
+    "points": [
+     {
+      "x": 5,
+      "y": 5,
+      "xTick": "Qm",
+      "yTick": "Pm"
+     },
+     {
+      "x": 3.75,
+      "y": 6,
+      "xTick": "Qopt",
+      "yTick": "Popt"
+     }
+    ],
+    "regions": [
+     {
+      "id": "WL",
+      "pts": [
+       [
+        3.75,
+        6
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        5,
+        5
+       ]
+      ],
+      "tag": "W"
+     },
+     {
+      "id": "X",
+      "pts": [
+       [
+        0,
+        3
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        3.75,
+        4
+       ],
+       [
+        3.75,
+        6
+       ]
+      ],
+      "tag": "X"
+     },
+     {
+      "id": "Y",
+      "pts": [
+       [
+        3.75,
+        6
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        3.75,
+        4
+       ]
+      ],
+      "tag": "Y"
+     }
+    ],
+    "alt": "MSC above MPC; market output Qm greater than optimum Qopt; welfare loss triangle W"
+   },
+   "answer": [
+    "WL"
+   ],
+   "explanation": "The welfare loss is the triangle between Qopt and Qm, bounded by MSC above and MSB (= MPB) below: these units cost society more than they are worth."
+  },
+  {
+   "id": "E-2.8-04",
+   "type": "area",
+   "prompt": "Click the **welfare loss** caused by this negative consumption externality.",
+   "diagram": {
+    "w": 10,
+    "h": 10,
+    "xLabel": "Quantity",
+    "yLabel": "Costs, benefits",
+    "title": "Negative consumption externality (demerit good)",
+    "lines": [
+     {
+      "id": "D",
+      "label": "MPB",
+      "color": "d",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        11.25,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "MSB",
+      "label": "MSB",
+      "color": "d",
+      "pts": [
+       [
+        0,
+        7
+       ],
+       [
+        8.75,
+        0
+       ]
+      ],
+      "dash": true
+     },
+     {
+      "id": "S",
+      "label": "MPC = MSC",
+      "color": "s",
+      "pts": [
+       [
+        0,
+        1
+       ],
+       [
+        12,
+        10.6
+       ]
+      ]
+     }
+    ],
+    "points": [
+     {
+      "x": 5,
+      "y": 5,
+      "xTick": "Qm"
+     },
+     {
+      "x": 3.75,
+      "y": 4,
+      "xTick": "Qopt"
+     }
+    ],
+    "regions": [
+     {
+      "id": "WL",
+      "pts": [
+       [
+        3.75,
+        4
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        5,
+        3
+       ]
+      ],
+      "tag": "W"
+     },
+     {
+      "id": "Y",
+      "pts": [
+       [
+        3.75,
+        4
+       ],
+       [
+        3.75,
+        6
+       ],
+       [
+        5,
+        5
+       ]
+      ],
+      "tag": "Y"
+     }
+    ],
+    "alt": "MSB below MPB; market output Qm greater than Qopt; welfare loss W"
+   },
+   "answer": [
+    "WL"
+   ],
+   "explanation": "Between Qopt and Qm, MSB is below MSC (= MPC), so each extra unit is worth less to society than it costs: the triangle bounded by MSC above and MSB below."
+  },
+  {
+   "id": "E-2.8-05",
+   "type": "area",
+   "prompt": "Click the **welfare loss** caused by this positive consumption externality.",
+   "diagram": {
+    "w": 10,
+    "h": 10,
+    "xLabel": "Quantity",
+    "yLabel": "Costs, benefits",
+    "title": "Positive consumption externality (merit good)",
+    "lines": [
+     {
+      "id": "D",
+      "label": "MPB",
+      "color": "d",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        11.25,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "MSB",
+      "label": "MSB",
+      "color": "d",
+      "pts": [
+       [
+        0,
+        11
+       ],
+       [
+        13.75,
+        0
+       ]
+      ],
+      "dash": true
+     },
+     {
+      "id": "S",
+      "label": "MPC = MSC",
+      "color": "s",
+      "pts": [
+       [
+        0,
+        1
+       ],
+       [
+        12,
+        10.6
+       ]
+      ]
+     }
+    ],
+    "points": [
+     {
+      "x": 5,
+      "y": 5,
+      "xTick": "Qm"
+     },
+     {
+      "x": 6.25,
+      "y": 6,
+      "xTick": "Qopt"
+     }
+    ],
+    "regions": [
+     {
+      "id": "WL",
+      "pts": [
+       [
+        5,
+        7
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        6.25,
+        6
+       ]
+      ],
+      "tag": "W"
+     },
+     {
+      "id": "Y",
+      "pts": [
+       [
+        5,
+        5
+       ],
+       [
+        6.25,
+        6
+       ],
+       [
+        6.25,
+        4
+       ]
+      ],
+      "tag": "Y"
+     }
+    ],
+    "alt": "MSB above MPB; market output Qm less than Qopt; welfare loss W"
+   },
+   "answer": [
+    "WL"
+   ],
+   "explanation": "Here the market under-produces: units between Qm and Qopt would be worth more to society (MSB) than they cost (MSC), but are not produced. The welfare loss is the triangle between Qm and Qopt, bounded by MSB above and MSC below."
+  },
+  {
+   "id": "E-2.8-06",
+   "type": "mcq",
+   "prompt": "A Pigouvian tax set equal to the external cost per unit of a negative production externality will:",
+   "options": [
+    {
+     "text": "Shift MPC up to MSC, so output falls to the socially optimal level",
+     "correct": true,
+     "why": "The firm now pays the full social cost of production."
+    },
+    {
+     "text": "Shift MPB down to MSB",
+     "correct": false,
+     "why": "A tax on producers acts on costs, not on benefits."
+    },
+    {
+     "text": "Eliminate the pollution completely",
+     "correct": false,
+     "why": "It cuts output to Qopt, where some pollution remains: the optimal amount is not zero."
+    },
+    {
+     "text": "Shift MSC down to MPC",
+     "correct": false,
+     "why": "MSC does not move: the tax raises private cost."
+    }
+   ]
+  },
+  {
+   "id": "E-2.8-07",
+   "type": "shift",
+   "prompt": "What happens in this market? Choose, then watch the diagram.",
+   "event": "The government runs a successful campaign showing the long-term health risks of vaping (a demerit good). Think of the demand (MPB) curve for vapes.",
+   "market": {
+    "a": 8,
+    "b": 0.8,
+    "c": 2,
+    "d": 0.8,
+    "w": 10,
+    "h": 10
+   },
+   "answer": {
+    "curve": "D",
+    "dir": "left"
+   },
+   "explanation": "Better information lowers consumers' perceived benefit, so demand (MPB) shifts left towards MSB, cutting consumption towards Qopt.",
+   "by": 1.6,
+   "labels": {
+    "D": "D = MPB",
+    "S": "S = MPC"
+   }
+  },
+  {
+   "id": "E-2.8-08",
+   "type": "multi",
+   "prompt": "Which are features of a common pool resource? Choose all that apply.",
+   "options": [
+    {
+     "text": "Rivalrous: one person's use reduces the amount left for others",
+     "correct": true,
+     "why": "Fish caught by one boat cannot be caught by another."
+    },
+    {
+     "text": "Non-excludable: it is hard to prevent people from using it",
+     "correct": true,
+     "why": "Anyone can fish in open waters."
+    },
+    {
+     "text": "Non-rivalrous",
+     "correct": false,
+     "why": "That is a feature of a public good (2.9), not a common pool resource."
+    },
+    {
+     "text": "Always owned by the government",
+     "correct": false,
+     "why": "Ownership is not the issue: the problem is open access."
+    },
+    {
+     "text": "Likely to be overused without rules",
+     "correct": true,
+     "why": "This is the tragedy of the commons."
+    }
+   ]
+  },
+  {
+   "id": "E-2.8-09",
+   "type": "match",
+   "prompt": "Match each policy to its main weakness.",
+   "pairs": [
+    {
+     "left": "Carbon tax",
+     "right": "Hard to put a money value on the external cost"
+    },
+    {
+     "left": "Tradable permits",
+     "right": "Too many free permits make the permit price collapse"
+    },
+    {
+     "left": "Ban or emission limit",
+     "right": "No incentive to cut pollution below the limit"
+    },
+    {
+     "left": "Education campaign",
+     "right": "Slow and uncertain effect on behaviour"
+    },
+    {
+     "left": "International agreement",
+     "right": "Countries are tempted to free ride on others' cuts"
+    }
+   ]
+  },
+  {
+   "id": "E-2.8-10",
+   "type": "mcq",
+   "prompt": "Why is a cap-and-trade scheme said to reduce pollution at the lowest total cost?",
+   "options": [
+    {
+     "text": "Firms that can cut emissions cheaply do so and sell permits to firms for which cutting is expensive",
+     "correct": true,
+     "why": "Cuts happen where they cost least, while the cap fixes total emissions."
+    },
+    {
+     "text": "Because permits are always free",
+     "correct": false,
+     "why": "Permits can be auctioned; free allocation does not lower the cost of cutting pollution."
+    },
+    {
+     "text": "Because the government sets each firm's emissions",
+     "correct": false,
+     "why": "That describes command and control."
+    },
+    {
+     "text": "Because it raises more revenue than a tax",
+     "correct": false,
+     "why": "Revenue does not determine the cost of cutting emissions."
+    }
+   ]
+  },
+  {
+   "id": "E-2.8-11",
+   "type": "mcq",
+   "prompt": "Education is a merit good with positive consumption externalities. Without intervention, the market will:",
+   "options": [
+    {
+     "text": "Underprovide it: Qm < Qopt",
+     "correct": true,
+     "why": "Consumers ignore the external benefits, so MPB < MSB."
+    },
+    {
+     "text": "Overprovide it: Qm > Qopt",
+     "correct": false,
+     "why": "Overprovision happens with external costs."
+    },
+    {
+     "text": "Provide exactly Qopt",
+     "correct": false,
+     "why": "Only if there are no externalities."
+    },
+    {
+     "text": "Provide none at all",
+     "correct": false,
+     "why": "Private schools exist: the market provides some, just too little."
+    }
+   ]
+  },
+  {
+   "id": "E-2.8-12",
+   "type": "classify",
+   "prompt": "Is each policy mainly market-based or government regulation (command and control)?",
+   "categories": [
+    {
+     "id": "mkt",
+     "label": "Market-based"
+    },
+    {
+     "id": "reg",
+     "label": "Regulation"
+    }
+   ],
+   "statements": [
+    {
+     "text": "A carbon tax of $50 per tonne",
+     "cat": "mkt",
+     "why": "It changes the price and leaves the choice to firms."
+    },
+    {
+     "text": "A ban on single-use plastic bags",
+     "cat": "reg",
+     "why": "It forbids the product."
+    },
+    {
+     "text": "Tradable emission permits",
+     "cat": "mkt",
+     "why": "Firms trade permits at a market price."
+    },
+    {
+     "text": "A legal limit on factory emissions",
+     "cat": "reg",
+     "why": "A rule enforced by inspection and fines."
+    },
+    {
+     "text": "A subsidy for electric cars",
+     "cat": "mkt",
+     "why": "It lowers the price."
+    }
+   ]
+  },
+  {
+   "id": "E-2.8-13",
+   "type": "numeric",
+   "prompt": "Marginal private benefit is **P = {a} − Q** and marginal private cost is **P = {c} + Q**. Production creates an external cost of **{e}** per unit, so MSC is P = {=c+e|0} + Q.",
+   "params": {
+    "a": [
+     80,
+     120,
+     10
+    ],
+    "c": [
+     10,
+     30,
+     10
+    ],
+    "e": [
+     6,
+     20,
+     2
+    ]
+   },
+   "solution": "Qm: {a} − Q = {c} + Q → Q = **{=qm}**. Qopt: {a} − Q = {=c+e|0} + Q → Q = **{=qo}**. Welfare loss = ½ × ({=qm} − {=qo}) × {e} = **{=0.5*(qm-qo)*e}**.",
+   "hypothetical": true,
+   "derive": {
+    "qm": "(a - c)/2",
+    "qo": "(a - c - e)/2"
+   },
+   "parts": [
+    {
+     "label": "Market quantity, Qm",
+     "answer": "qm"
+    },
+    {
+     "label": "Socially optimal quantity, Qopt",
+     "answer": "qo"
+    },
+    {
+     "label": "Welfare loss",
+     "answer": "0.5*(qm - qo)*e"
+    }
+   ],
+   "hl": true
+  },
+  {
+   "id": "E-2.8-14",
+   "type": "numeric",
+   "prompt": "In a market with a positive consumption externality, the market quantity is {qm} thousand units and the optimal quantity is {qo} thousand units. The external benefit per unit at the market quantity is ${e}. Calculate the welfare loss in $ thousand.",
+   "params": {
+    "qm": [
+     20,
+     60,
+     5
+    ],
+    "gap": [
+     5,
+     20,
+     5
+    ],
+    "e": [
+     2,
+     10,
+     1
+    ]
+   },
+   "solution": "Welfare loss = ½ × (Qopt − Qm) × external benefit per unit = ½ × {gap} × {e} = **{=0.5*gap*e}** ($ thousand).",
+   "hypothetical": true,
+   "derive": {
+    "qo": "qm + gap"
+   },
+   "answer": "0.5*gap*e",
+   "dp": 2,
+   "hl": true
+  },
+  {
+   "id": "E-2.8-15",
+   "type": "mcq",
+   "prompt": "Why are international agreements on climate change difficult to make work?",
+   "options": [
+    {
+     "text": "Each country gains from others' cuts whether or not it cuts its own emissions, so countries are tempted to free ride",
+     "correct": true,
+     "why": "The atmosphere is a global common resource: benefits of cuts are shared, costs are national."
+    },
+    {
+     "text": "Because carbon emissions have no external costs",
+     "correct": false,
+     "why": "Emissions are a major negative externality."
+    },
+    {
+     "text": "Because the market already produces the optimal level of emissions",
+     "correct": false,
+     "why": "It does not: the external cost is ignored."
+    },
+    {
+     "text": "Because only one country emits carbon",
+     "correct": false,
+     "why": "Emissions come from every country."
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-2.8-P1a",
+   "paper": "P1",
+   "kind": "p1a",
+   "marks": 10,
+   "minutes": 20,
+   "minWords": 250,
+   "diagram": true,
+   "title": "Paper 1 (a): demerit goods and market failure",
+   "prompt": "Explain why the consumption of demerit goods leads to market failure. [10]",
+   "keyTerms": [
+    "demerit good",
+    "negative consumption externality|negative externality|external cost",
+    "marginal private benefit|MPB",
+    "marginal social benefit|MSB",
+    "marginal social cost|MSC|MPC",
+    "overconsumption|overallocation|overconsumed",
+    "allocative efficiency|allocatively efficient",
+    "welfare loss"
+   ],
+   "defineTerm": "demerit good",
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define demerit goods and market failure."
+    },
+    {
+     "id": "diag",
+     "text": "My diagram shows MPB above MSB, MPC = MSC, Qm > Qopt and the welfare loss."
+    },
+    {
+     "id": "why",
+     "text": "I explain why consumers overconsume: they ignore external costs and/or lack information about harm to themselves."
+    },
+    {
+     "id": "ae",
+     "text": "I explain why Qm is not allocatively efficient (MSB < MSC for units between Qopt and Qm)."
+    }
+   ],
+   "model": "**Market failure** occurs when the market fails to allocate resources efficiently. **Demerit goods**, such as cigarettes or alcohol, are goods that are harmful to the people who consume them and are overconsumed when left to the free market.\n\nDemerit goods are often overconsumed for two reasons. First, consumers may lack information or underestimate the long-term damage to their own health, so the benefit they expect from consumption (marginal private benefit, MPB) is higher than the real benefit. Second, consumption usually creates a **negative consumption externality**: second-hand smoke harms people nearby, and alcohol-related accidents and illnesses impose costs on third parties and on the public health system.\n\nIn the diagram, demand reflects MPB. Because of the external costs, the marginal social benefit (MSB) curve lies below MPB. Supply reflects the marginal private cost of production, which here equals the marginal social cost (MPC = MSC). The free market settles at Qm, where MPB = MPC. The socially optimal quantity is Qopt, where MSB = MSC.\n\nSince Qm is greater than Qopt, too much of the good is consumed: there is an **overallocation of resources**. For each unit between Qopt and Qm, the cost to society (MSC) is greater than the benefit to society (MSB), so society would be better off if those units were not produced. The shaded triangle between Qopt and Qm represents the **welfare loss**. The market therefore fails to achieve allocative efficiency, where MSB = MSC, which is why the consumption of demerit goods is a form of market failure."
+  },
+  {
+   "id": "E-2.8-P1b",
+   "paper": "P1",
+   "kind": "p1b",
+   "marks": 15,
+   "minutes": 30,
+   "minWords": 450,
+   "diagram": true,
+   "title": "Paper 1 (b): evaluate policies for common pool resources",
+   "prompt": "Using real-world examples, evaluate the effectiveness of government policies in preventing the overuse of common pool resources. [15]",
+   "keyTerms": [
+    "common pool resource|common access resource|common resource",
+    "tragedy of the commons",
+    "sustainability|sustainable",
+    "rivalrous|rival",
+    "non-excludable",
+    "legislation|regulation|quota",
+    "tradable permits|cap and trade",
+    "international agreement|cooperation|collective self-governance"
+   ],
+   "defineTerm": "common pool resource",
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define common pool resources and the tragedy of the commons."
+    },
+    {
+     "id": "diag",
+     "text": "I include and explain a relevant diagram (e.g. a negative production externality from overuse, or a Pigouvian tax)."
+    },
+    {
+     "id": "ex",
+     "text": "I develop at least one real example (e.g. the North Aral Sea, a fishery quota, an emissions trading system)."
+    },
+    {
+     "id": "pol",
+     "text": "I explain at least two different policies."
+    },
+    {
+     "id": "eval",
+     "text": "I weigh their strengths and limits: measurement, enforcement, free riding, cost, equity, long run."
+    },
+    {
+     "id": "judge",
+     "text": "I end with a supported judgement on effectiveness."
+    }
+   ],
+   "model": "**Common pool resources** are rivalrous but non-excludable: fish stocks, forests, groundwater and the atmosphere. Because no one can easily be excluded, each user gains the full benefit of extra use but bears only a small share of the cost of depletion. The result is the **tragedy of the commons**: overuse that threatens **sustainability**.\n\nOveruse can be shown as a negative production externality: users' marginal private cost ignores the cost of depleting the resource for others and for future generations, so MSC lies above MPC and output Qm exceeds the optimum Qopt, with a welfare loss.\n\n**Legislation** such as fishing quotas, seasons and protected zones directly limits use. It is simple and gives certainty about the quantity taken. Its effectiveness depends on enforcement: monitoring large areas is costly, and illegal fishing can undermine quotas. It also gives users no reward for doing better than the rule.\n\n**Market-based policies** put a price on use. A carbon tax raises the private cost of burning fossil fuels; a **tradable permit** scheme caps total use and lets permits be traded, so cuts happen where they are cheapest. Kazakhstan has operated an emissions trading system for large emitters since 2013 (suspended in 2016–17), and the EU has done so since 2005. Both show the main weakness: when too many free permits were issued, permit prices stayed low and the incentive to cut emissions was weak. Setting the right cap or tax is difficult because the external cost is hard to measure.\n\n**Direct intervention and investment** can restore a damaged resource. The North Aral Sea had been destroyed by the diversion of rivers for irrigation; after Kazakhstan completed the Kok-Aral dam in 2005, within a World Bank-supported project, the water level of the northern sea rose and fishing recovered. This was effective because the problem was local and under one government's control. It was also costly, and it saved only part of the sea.\n\nFor resources that cross borders, such as the atmosphere or migratory fish, **international agreements** are needed, but each country benefits from others' cuts whether or not it cuts its own, so free riding weakens them. **Collective self-governance**, where local users agree and enforce their own rules, can work well for small, local commons where users know each other, but not for global ones.\n\nOn balance, government policies can be effective when the resource is local, the rules can be monitored and the cap or tax is set strictly enough, as the North Aral Sea shows. For global commons, effectiveness is limited by measurement problems and free riding, so the most effective approach combines a clear price or cap with international cooperation and credible enforcement."
+  },
+  {
+   "id": "E-2.8-P2",
+   "paper": "P2",
+   "marks": 12,
+   "marksLabel": "Paper 2 style · parts (a)–(d) · 12 marks",
+   "minutes": 25,
+   "title": "Paper 2: river pollution from a fertilizer plant",
+   "data": {
+    "hypothetical": true,
+    "note": "Hypothetical data written for practice.",
+    "texts": [
+     {
+      "id": "Text C",
+      "body": "1. A fertilizer plant on the banks of a river in Region R produces 80,000 tonnes a year. Fishers downstream say that their catch has fallen by 30% since the plant expanded, and residents report polluted drinking water.\n\n2. An environmental agency estimates the **external cost** of the plant's pollution at $25 per tonne of fertilizer. The regional government is considering a tax of $25 per tonne, which it expects to reduce output to 70,000 tonnes a year."
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "marks": 2,
+     "kind": "p2def",
+     "prompt": "Define the term **external cost** indicated in bold (Text C, paragraph 2).",
+     "keyTerms": [
+      "cost",
+      "third party|third parties|others",
+      "not paid|not reflected|outside|ignored"
+     ],
+     "checklist": [
+      {
+       "id": "c1",
+       "text": "I say it is a cost that falls on third parties (people outside the transaction)."
+      },
+      {
+       "id": "c2",
+       "text": "I say it is not paid by the producer/consumer, not reflected in the price."
+      }
+     ],
+     "model": "A cost of production or consumption that falls on third parties, people outside the transaction, and is not paid by the producer or consumer, so it is not reflected in the market price."
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 2,
+     "kind": "numeric",
+     "unit": "$ million",
+     "prompt": "Calculate the tax revenue the government would receive per year if the tax is introduced.",
+     "answer": 1.75,
+     "working": "Revenue = $25 × 70,000 tonnes = $1,750,000 = **$1.75 million**."
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "marks": 4,
+     "kind": "p2diag",
+     "diagram": true,
+     "minWords": 60,
+     "prompt": "Using an appropriate diagram, explain why the fertilizer market is an example of market failure (Text C).",
+     "keyTerms": [
+      "negative production externality|negative externality|external cost",
+      "MSC",
+      "MPC",
+      "overallocation|overproduction|over-produce",
+      "welfare loss"
+     ],
+     "checklist": [
+      {
+       "id": "c1",
+       "text": "My diagram shows MSC above MPC (gap = $25), Qm = 80,000 above Qopt, and the welfare loss."
+      },
+      {
+       "id": "c2",
+       "text": "I explain that the plant ignores the cost to fishers and residents, so output is above the optimum."
+      }
+     ],
+     "model": "The plant's pollution harms fishers and residents downstream, a negative production externality. The plant ignores this $25-per-tonne external cost, so MSC lies above MPC. The market produces 80,000 tonnes, where MPB = MPC, but the optimum is lower, where MSB = MSC. Resources are overallocated to fertilizer production, and the triangle between Qopt and Qm is the welfare loss."
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "marks": 4,
+     "kind": "p2diag",
+     "diagram": true,
+     "minWords": 60,
+     "prompt": "Using an appropriate diagram, explain how the proposed tax could correct the market failure.",
+     "keyTerms": [
+      "Pigouvian tax|tax",
+      "MPC",
+      "MSC",
+      "internalise|internalize|internalises",
+      "optimal|optimum|Qopt"
+     ],
+     "checklist": [
+      {
+       "id": "c1",
+       "text": "My diagram shows MPC shifting up by $25 to MPC + tax = MSC, output falling to 70,000 = Qopt."
+      },
+      {
+       "id": "c2",
+       "text": "I explain that the tax makes the plant pay the external cost (internalises it), removing the welfare loss."
+      }
+     ],
+     "model": "A $25 tax per tonne raises the plant's marginal private cost by the full external cost, shifting MPC up to MPC + tax, which coincides with MSC. The plant now pays for the damage it causes: the externality is internalised. Output falls from 80,000 to 70,000 tonnes, where MSB = MSC, so the welfare loss is removed (if the $25 estimate is accurate)."
+    }
+   ]
+  }
+ ]
+}

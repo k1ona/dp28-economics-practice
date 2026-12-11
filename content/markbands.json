@@ -1,0 +1,137 @@
+{
+ "p1a": {
+  "bands": [
+   {
+    "marks": "9–10",
+    "text": "Answers exactly what was asked. The theory is fully explained step by step, economic terms are used accurately all the way through, and any diagram is correct, labelled and fully explained in the text."
+   },
+   {
+    "marks": "7–8",
+    "text": "Answers what was asked. The theory is explained, terms are mostly used well, and the diagram is included and explained, with small gaps."
+   },
+   {
+    "marks": "5–6",
+    "text": "Understands the question but answers only part of it. The theory is partly explained; some terms are used correctly; a diagram may be there but is not really explained."
+   },
+   {
+    "marks": "3–4",
+    "text": "Some understanding. Relevant theory is described rather than explained; a few relevant terms appear."
+   },
+   {
+    "marks": "1–2",
+    "text": "Little understanding. Theory and terms are stated but are not relevant to the question."
+   }
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class. Examiners choose the level that fits best overall."
+ },
+ "p1b": {
+  "bands": [
+   {
+    "marks": "13–15",
+    "text": "Everything in 9–10 of part (a), plus effective and balanced evaluation (both sides weighed, ending in a supported judgement) and a real-world example that is fully developed to support the argument."
+   },
+   {
+    "marks": "10–12",
+    "text": "Theory explained, terms mostly accurate, diagram included and explained. Evaluation is appropriate and mostly balanced. The real-world example is developed in the context of the question."
+   },
+   {
+    "marks": "7–9",
+    "text": "Only part of the question is addressed. Theory partly explained. Evaluation is there but one-sided. The example is identified and only partly developed."
+   },
+   {
+    "marks": "4–6",
+    "text": "Some understanding. Theory described, not explained. Evaluation is superficial. A relevant example is only named."
+   },
+   {
+    "marks": "1–3",
+    "text": "Little understanding. No evaluation. Any example is irrelevant."
+   }
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class. Examiners choose the level that fits best overall."
+ },
+ "p2def": {
+  "bands": [
+   {
+    "marks": "2",
+    "text": "An accurate definition: the precise meaning, using the right economic terms."
+   },
+   {
+    "marks": "1",
+    "text": "A vague or partly correct definition, or an example in place of a definition."
+   }
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class. Examiners choose the level that fits best overall."
+ },
+ "p2diag": {
+  "bands": [
+   {
+    "marks": "3–4",
+    "text": "A correct, fully labelled diagram AND a written explanation that uses the information in the text."
+   },
+   {
+    "marks": "1–2",
+    "text": "A correct diagram OR an accurate written explanation, but not both. A wrongly labelled diagram caps the answer at 3."
+   }
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class. Examiners choose the level that fits best overall."
+ },
+ "p2eval": {
+  "bands": [
+   {
+    "marks": "13–15",
+    "text": "Theory fully explained, terms accurate throughout, diagrams correct and fully explained, evaluation effective and balanced, and the text/data used to build a reasoned argument."
+   },
+   {
+    "marks": "10–12",
+    "text": "Theory explained, diagrams explained, evaluation mostly balanced, and the text/data used appropriately and correctly."
+   },
+   {
+    "marks": "7–9",
+    "text": "Theory partly explained, evaluation present but one-sided, some relevant information from the text/data."
+   },
+   {
+    "marks": "4–6",
+    "text": "Theory described, superficial evaluation, limited use of the text/data."
+   },
+   {
+    "marks": "1–3",
+    "text": "Theory not relevant, no evaluation, no use of the text/data."
+   }
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class. Examiners choose the level that fits best overall."
+ },
+ "p3rec": {
+  "bands": [
+   {
+    "marks": "9–10",
+    "text": "Names an appropriate policy and fully explains it, uses theory effectively to support the recommendation, uses the text/data well, and weighs it in a balanced way (costs, risks, alternatives, stakeholders)."
+   },
+   {
+    "marks": "7–8",
+    "text": "Appropriate policy fully explained, theory supports it, data used correctly, evaluation mostly balanced."
+   },
+   {
+    "marks": "5–6",
+    "text": "Policy explained, theory partly supports it, some data used, evaluation one-sided."
+   },
+   {
+    "marks": "3–4",
+    "text": "An appropriate policy named with superficial theory and no use of the data."
+   },
+   {
+    "marks": "1–2",
+    "text": "A policy named with no theory, data or evaluation."
+   }
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class. Examiners choose the level that fits best overall."
+ },
+ "short": {
+  "bands": [
+   {
+    "marks": "—",
+    "text": "Short answers are marked point by point: each correct, relevant point or step earns credit."
+   }
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class. Examiners choose the level that fits best overall."
+ }
+}

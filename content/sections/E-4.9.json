@@ -1,0 +1,241 @@
+{
+ "id": "E-4.9",
+ "intro": "Economic, institutional, social and geographic barriers to growth and development, including the resource curse.",
+ "misconception": {
+  "wrong": "Natural resources always make a country richer and more developed.",
+  "right": "Without good institutions, resource wealth can lead to Dutch disease, volatility and corruption: the resource curse."
+ },
+ "notes": [
+  {
+   "id": "barriers",
+   "title": "Barriers to economic growth and development",
+   "body": "- **Poverty traps (cycles)**: low income → low saving and investment → low productivity → low income. Poor health and education keep the cycle going.\n- **Lack of human capital**: low levels of education and health.\n- **Lack of physical capital and infrastructure**: roads, power, water, internet.\n- **Weak institutions**: corruption, poor rule of law, insecure **property rights**, weak tax systems, political instability.\n- **Lack of access to credit** and banking (financial exclusion).\n- **Dependence on primary commodities**: volatile prices and export earnings; the **'resource curse'** (Dutch disease, corruption, conflict) can hold back other sectors.\n- **Geography**: landlocked countries face high transport costs (Kazakhstan is the world's largest landlocked country); climate and disease.\n- **High indebtedness**: debt service payments use up revenue needed for health and education.\n- **Inequality**, including **gender inequality**: excluding women from education and work wastes human capital.\n- **Informal economy**: low productivity, no social protection, little tax revenue.\n- **Unfair trade rules** and protection in rich countries; **capital flight**; **brain drain**."
+  },
+  {
+   "id": "dutch",
+   "title": "Commodity dependence and the 'resource curse'",
+   "body": "Countries rich in oil or minerals can grow slower than expected. **Dutch disease**: a resource boom raises the exchange rate, making manufacturing and agriculture less competitive. Volatile commodity prices make government revenue and growth unstable. Resource wealth may also encourage corruption and rent-seeking.\n\nKazakhstan's responses include saving oil revenue in the **National Fund** (to smooth spending and avoid Dutch disease) and programmes to diversify the economy. Whether these have succeeded is a good topic for evaluation."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Poverty trap (cycle)",
+   "def": "A self-reinforcing situation in which low income leads to low saving, investment and productivity, keeping income low."
+  },
+  {
+   "term": "Institutions",
+   "def": "The formal and informal rules and organisations of a society, such as legal systems, property rights and government."
+  },
+  {
+   "term": "Property rights",
+   "def": "Legally enforceable rights to own, use and sell assets."
+  },
+  {
+   "term": "Resource curse",
+   "def": "The tendency of some countries rich in natural resources to have slower growth and development than expected."
+  },
+  {
+   "term": "Dutch disease",
+   "def": "The decline of other export industries when a resource boom causes the currency to appreciate."
+  },
+  {
+   "term": "Capital flight",
+   "def": "The large-scale movement of money out of a country, often because of instability."
+  },
+  {
+   "term": "Brain drain",
+   "def": "The emigration of highly educated and skilled people."
+  },
+  {
+   "term": "Informal economy",
+   "def": "Economic activity that is not registered with or taxed by the government."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-4.9-01",
+   "type": "classify",
+   "prompt": "Which kind of barrier is each?",
+   "categories": [
+    {
+     "id": "ec",
+     "label": "Economic"
+    },
+    {
+     "id": "in",
+     "label": "Institutional"
+    },
+    {
+     "id": "so",
+     "label": "Social / geographic"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Widespread corruption in public procurement",
+     "cat": "in",
+     "why": ""
+    },
+    {
+     "text": "Over-dependence on oil exports",
+     "cat": "ec",
+     "why": ""
+    },
+    {
+     "text": "Being landlocked, far from sea ports",
+     "cat": "so",
+     "why": ""
+    },
+    {
+     "text": "Insecure property rights for farmers",
+     "cat": "in",
+     "why": ""
+    },
+    {
+     "text": "High debt service payments",
+     "cat": "ec",
+     "why": ""
+    },
+    {
+     "text": "Girls leaving school early",
+     "cat": "so",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.9-02",
+   "type": "mcq",
+   "prompt": "Which describes a poverty trap?",
+   "options": [
+    {
+     "text": "Low income → low saving → low investment → low productivity → low income",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "High income → more saving → growth",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "A tax on the poor",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "A fall in commodity prices",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.9-03",
+   "type": "mcq",
+   "prompt": "How can a resource boom harm other export industries (Dutch disease)?",
+   "options": [
+    {
+     "text": "Resource exports cause the currency to appreciate, making other exports less competitive",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Resource booms lower wages everywhere",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Resource exports reduce the exchange rate",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "They do not affect other industries",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.9-04",
+   "type": "multi",
+   "prompt": "Why is dependence on primary commodities a barrier to development? Choose all that apply.",
+   "options": [
+    {
+     "text": "Volatile prices make export earnings and government revenue unstable",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Low income elasticity of demand for many commodities limits demand growth",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Commodities always have rising prices",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Risk of Dutch disease and corruption",
+     "correct": true,
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-4.9-P1b",
+   "paper": "P1",
+   "kind": "p1b",
+   "marks": 15,
+   "minutes": 30,
+   "minWords": 450,
+   "diagram": false,
+   "title": "Paper 1 (b): barriers to development",
+   "prompt": "Using real-world examples, evaluate the view that weak institutions are the most important barrier to economic development. [15]",
+   "keyTerms": [
+    "institutions",
+    "corruption",
+    "property rights",
+    "rule of law",
+    "human capital",
+    "poverty trap",
+    "commodit|resource curse",
+    "infrastructure",
+    "however|on the other hand",
+    "in conclusion|overall"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define economic development and institutions."
+    },
+    {
+     "id": "inst",
+     "text": "I explain how weak institutions hold back investment, tax revenue and human capital."
+    },
+    {
+     "id": "other",
+     "text": "I explain at least two other barriers (poverty traps, commodity dependence, geography, debt, gender)."
+    },
+    {
+     "id": "ex",
+     "text": "I use real examples."
+    },
+    {
+     "id": "eval",
+     "text": "I weigh which barrier is most important and how they interact."
+    },
+    {
+     "id": "judge",
+     "text": "I reach a justified conclusion."
+    }
+   ],
+   "model": "**Economic development** is a broad improvement in living standards, including income, health, education and freedom. **Institutions** are the rules and organisations that shape economic activity, such as the legal system, property rights and the quality of government.\n\n**Why institutions matter.** Where property rights are insecure and corruption is common, entrepreneurs and foreign investors fear that their assets or profits will be taken, so investment falls. Corruption diverts public money from schools, hospitals and infrastructure, and weak tax systems mean the state cannot fund them. Political instability raises risk further. Many economists argue that the large gaps in income between countries with similar geography (for example, North and South Korea) are explained mainly by institutions.\n\n**Other barriers.** First, **poverty traps**: low incomes mean low saving and investment, and poor health and education keep productivity low. Second, **dependence on primary commodities** exposes countries to volatile prices and can lead to Dutch disease; oil-exporting countries such as Kazakhstan have tried to manage this with sovereign wealth funds and diversification programmes. Third, **geography**: landlocked countries face high transport costs, and tropical diseases and droughts damage health and farming. Fourth, high **debt** and **gender inequality** waste resources and human capital.\n\n**Evaluation.** The barriers interact: commodity wealth can weaken institutions (the resource curse), and weak institutions make poverty traps harder to escape. However, institutions appear especially important because good institutions make it possible to overcome other barriers: well-governed resource-rich countries have turned resource wealth into development, while poorly governed ones have not. On the other hand, institutions change slowly and are partly a result of development, so for the poorest countries breaking the poverty trap through health, education and infrastructure may be the more urgent priority.\n\n**In conclusion**, weak institutions are arguably the most fundamental barrier, because they determine whether other resources are used productively, but their importance relative to other barriers differs from country to country.",
+   "defineTerm": "institutions"
+  }
+ ]
+}

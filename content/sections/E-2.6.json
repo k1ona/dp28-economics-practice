@@ -1,0 +1,251 @@
+{
+ "id": "E-2.6",
+ "intro": "How strongly quantity supplied responds to a change in price, and why it depends so much on time.",
+ "misconception": {
+  "wrong": "PES is negative, like PED.",
+  "right": "PES is positive: a higher price leads to a higher quantity supplied."
+ },
+ "notes": [
+  {
+   "id": "pes",
+   "title": "Price elasticity of supply (PES)",
+   "body": "**PES** measures how responsive quantity supplied is to a change in the good's price.\n\n**PES = %Δ quantity supplied ÷ %Δ price.** PES is positive.\n\n- PES > 1: **elastic**; PES < 1: **inelastic**; PES = 1: **unit elastic** (any straight line through the origin).\n- PES = 0: **perfectly inelastic** (vertical supply: a fixed quantity, such as seats in a stadium on match day). PES = ∞: **perfectly elastic** (horizontal supply).",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity",
+     "yLabel": "Price",
+     "title": "Supply curves through the origin are unit elastic; steep is inelastic; flat is elastic",
+     "lines": [
+      {
+       "id": "u",
+       "label": "PES = 1",
+       "color": "x",
+       "pts": [
+        [
+         0,
+         0
+        ],
+        [
+         9,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "i",
+       "label": "PES < 1",
+       "color": "s",
+       "pts": [
+        [
+         1,
+         0
+        ],
+        [
+         5,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "e",
+       "label": "PES > 1",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         2
+        ],
+        [
+         10,
+         5
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "det",
+   "title": "Determinants of PES",
+   "body": "- **Time**: supply is more elastic in the **long run**, when firms can build factories and train workers. In the very short run, supply may be perfectly inelastic.\n- **Mobility of factors of production**: if resources can easily move between uses, supply is elastic.\n- **Spare capacity**: firms with unused machinery and workers can raise output quickly.\n- **Ability to store stock**: storable goods (tinned food) have more elastic supply than perishable goods (fresh flowers).\n- **Rate at which costs rise** as output increases."
+  },
+  {
+   "id": "hl",
+   "hl": true,
+   "title": "HL: why primary commodities have low PES",
+   "body": "Agricultural products take a long time to grow (a season, or years for orchards), and mines and oil fields take years to develop, so primary-commodity supply is **inelastic**, especially in the short run. Manufactured goods can usually be produced faster by adding shifts or using spare capacity, so their supply is more elastic. Combined with low PED, this explains the volatility of commodity prices."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Price elasticity of supply (PES)",
+   "def": "The responsiveness of quantity supplied to a change in price: %ΔQs ÷ %ΔP."
+  },
+  {
+   "term": "Elastic supply",
+   "def": "Quantity supplied changes by a larger percentage than price (PES > 1)."
+  },
+  {
+   "term": "Inelastic supply",
+   "def": "Quantity supplied changes by a smaller percentage than price (PES < 1)."
+  },
+  {
+   "term": "Spare capacity",
+   "def": "Unused factors of production that allow a firm to increase output quickly."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-2.6-01",
+   "type": "numeric",
+   "prompt": "The price of a good rises by {p}%. Quantity supplied rises by {q}%. Calculate PES.",
+   "params": {
+    "p": [
+     5,
+     25,
+     5
+    ],
+    "q": [
+     2,
+     40,
+     2
+    ]
+   },
+   "solution": "PES = %ΔQs ÷ %ΔP = {q} ÷ {p} = **{=q/p}**. Above 1 = elastic; below 1 = inelastic.",
+   "hypothetical": true,
+   "answer": "q/p",
+   "dp": 2,
+   "tol": {
+    "abs": 0.011
+   }
+  },
+  {
+   "id": "E-2.6-02",
+   "type": "classify",
+   "prompt": "Is supply likely to be elastic or inelastic?",
+   "categories": [
+    {
+     "id": "el",
+     "label": "Elastic"
+    },
+    {
+     "id": "in",
+     "label": "Inelastic"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Fresh strawberries in the week before a holiday",
+     "cat": "in",
+     "why": "Cannot be grown faster; perishable."
+    },
+    {
+     "text": "T-shirts from a factory with spare capacity",
+     "cat": "el",
+     "why": "Output can be raised quickly."
+    },
+    {
+     "text": "Apartments in Astana over the next month",
+     "cat": "in",
+     "why": "Building takes years."
+    },
+    {
+     "text": "Apartments in Astana over the next ten years",
+     "cat": "el",
+     "why": "In the long run new buildings can be built."
+    },
+    {
+     "text": "Tinned food that can be stored",
+     "cat": "el",
+     "why": "Stocks can be released when price rises."
+    }
+   ]
+  },
+  {
+   "id": "E-2.6-03",
+   "type": "mcq",
+   "prompt": "Supply of most goods is more elastic in the long run because:",
+   "options": [
+    {
+     "text": "Firms have time to change all their factors of production, such as building new factories",
+     "correct": true,
+     "why": "All factors are variable in the long run."
+    },
+    {
+     "text": "Consumers have more time to find substitutes",
+     "correct": false,
+     "why": "That is about PED."
+    },
+    {
+     "text": "Prices are fixed in the long run",
+     "correct": false,
+     "why": "No."
+    },
+    {
+     "text": "Costs always fall in the long run",
+     "correct": false,
+     "why": "Not necessarily."
+    }
+   ]
+  },
+  {
+   "id": "E-2.6-04",
+   "type": "mcq",
+   "prompt": "A straight-line supply curve that starts from the origin has a PES of:",
+   "options": [
+    {
+     "text": "1 at every point",
+     "correct": true,
+     "why": "Percentage changes in P and Q are always equal along a line through the origin."
+    },
+    {
+     "text": "0",
+     "correct": false,
+     "why": "That is a vertical line."
+    },
+    {
+     "text": "Infinity",
+     "correct": false,
+     "why": "That is horizontal."
+    },
+    {
+     "text": "It depends on the slope",
+     "correct": false,
+     "why": "Any line through the origin is unit elastic."
+    }
+   ]
+  },
+  {
+   "id": "E-2.6-05",
+   "type": "mcq",
+   "prompt": "Why is the supply of coffee beans price inelastic in the short run?",
+   "options": [
+    {
+     "text": "Coffee plants take several years to start producing",
+     "correct": true,
+     "why": "Growers cannot respond quickly to a higher price."
+    },
+    {
+     "text": "Coffee has many substitutes",
+     "correct": false,
+     "why": "That is about demand."
+    },
+    {
+     "text": "Coffee is a luxury good",
+     "correct": false,
+     "why": "YED, not PES."
+    },
+    {
+     "text": "Farmers have large spare capacity",
+     "correct": false,
+     "why": "That would make supply elastic."
+    }
+   ],
+   "hl": true
+  }
+ ],
+ "exam": []
+}

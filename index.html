@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DP Economics Practice</title>
+<meta name="description" content="Practice for IB DP Economics HL and SL, Grade 11 G2, following the class schedule.">
+<meta name="author" content="Ali Dukayev">
+<meta name="theme-color" content="#1d4e47">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DP Econ">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="#/">DP Economics</a>
+  <nav aria-label="Main">
+    <a href="#/">Home</a>
+    <a href="#/mixed">Mixed practice</a>
+    <a href="#/review">Key terms</a>
+    <a href="#/ia">IA</a>
+    <a href="#/settings">Settings</a>
+  </nav>
+  <span id="net" class="pill" aria-live="polite"></span>
+</header>
+<main id="main" tabindex="-1"><p class="muted">Loading…</p></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+  // Online/offline pill: the app works either way.
+  (function () {
+    function upd() { var p = document.getElementById("net"); if (p) p.textContent = navigator.onLine ? "Online" : "Offline: everything still works"; }
+    addEventListener("online", upd); addEventListener("offline", upd); upd();
+  })();
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

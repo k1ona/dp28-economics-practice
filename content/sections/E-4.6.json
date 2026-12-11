@@ -1,0 +1,566 @@
+{
+ "id": "E-4.6",
+ "intro": "The balance of payments accounts, current account deficits and surpluses, policies to correct them, and (HL) Marshall–Lerner and the J-curve.",
+ "misconception": {
+  "wrong": "A current account deficit means the balance of payments is in deficit.",
+  "right": "The BOP always balances: a current account deficit is matched by a surplus on the capital and financial accounts."
+ },
+ "notes": [
+  {
+   "id": "acc",
+   "title": "The structure of the balance of payments",
+   "body": "The **balance of payments (BOP)** is a record of all transactions between a country's residents and the rest of the world over a period. Inflows (credits) are +, outflows (debits) are −.\n\n**Current account**:\n\n- **Balance of trade in goods** (visible trade): exports − imports of goods.\n- **Balance of trade in services**: tourism, transport, banking, education.\n- **Income** (primary income): profits, interest and dividends on investments, and wages, received from and paid abroad. For Kazakhstan, large profit payments to foreign oil and mining investors are a big outflow.\n- **Current transfers** (secondary income): remittances, foreign aid, pensions.\n\n**Capital account**: capital transfers (debt forgiveness, migrants' transfers) and purchase/sale of non-produced, non-financial assets (patents, land for embassies). Usually small.\n\n**Financial account**: **direct investment** (FDI), **portfolio investment** (shares, bonds), other investment (loans, bank deposits) and **reserve assets** of the central bank.\n\n**Current account + capital account + financial account + errors and omissions = 0.** A current account deficit is therefore financed by a surplus on the capital and financial accounts (foreign investment or borrowing, or the use of reserves)."
+  },
+  {
+   "id": "deficit",
+   "title": "Current account deficits and surpluses",
+   "body": "A **current account deficit** means the country spends more abroad on goods, services and income than it earns. It may be caused by strong domestic demand, an overvalued currency, low competitiveness, or falling export prices.\n\n**Consequences of a persistent deficit**: downward pressure on the exchange rate; growing foreign debt or sales of domestic assets to foreigners; higher interest rates to attract capital; possible loss of confidence. But a deficit financed by FDI that raises future productive capacity may be harmless.\n\n**Consequences of a large surplus**: appreciation pressure; accumulation of reserves (or a sovereign wealth fund, such as Kazakhstan's National Fund, which keeps much of its oil revenue in foreign assets); possible inflationary pressure; trade tensions with deficit countries."
+  },
+  {
+   "id": "fix",
+   "title": "Correcting a current account deficit",
+   "body": "- **Expenditure-switching policies**: switch spending from imports to domestic goods: depreciation/devaluation, trade protection.\n- **Expenditure-reducing policies**: cut overall spending (and so imports) with contractionary fiscal or monetary policy; costly in output and jobs.\n- **Supply-side policies**: raise productivity and competitiveness of exports over the long run.\n\nEach has trade-offs: protection risks retaliation; depreciation brings imported inflation; deflationary policy raises unemployment."
+  },
+  {
+   "id": "hl",
+   "hl": true,
+   "title": "HL: Marshall–Lerner condition and the J-curve",
+   "body": "**Marshall–Lerner condition**: a depreciation improves the current account only if **PEDx + PEDm > 1** (the sum of the price elasticities of demand for exports and imports, in absolute value).\n\n**J-curve**: in the short run, export and import volumes respond slowly (contracts, habits), so demand is inelastic: the current account first **worsens** after a depreciation (each import costs more in domestic currency) before improving as volumes adjust.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Time",
+     "yLabel": "Current account",
+     "title": "HL: the J-curve: after a depreciation the current account first worsens, then improves",
+     "lines": [
+      {
+       "id": "J",
+       "label": "Current account balance",
+       "color": "d",
+       "pts": [
+        [
+         0.0,
+         4.0
+        ],
+        [
+         0.185,
+         3.18
+        ],
+        [
+         0.37,
+         2.51
+        ],
+        [
+         0.555,
+         1.991
+        ],
+        [
+         0.74,
+         1.623
+        ],
+        [
+         0.925,
+         1.405
+        ],
+        [
+         1.11,
+         1.338
+        ],
+        [
+         1.295,
+         1.422
+        ],
+        [
+         1.48,
+         1.656
+        ],
+        [
+         1.665,
+         2.04
+        ],
+        [
+         1.85,
+         2.575
+        ],
+        [
+         2.035,
+         3.261
+        ],
+        [
+         2.22,
+         4.026
+        ],
+        [
+         2.405,
+         4.267
+        ],
+        [
+         2.59,
+         4.507
+        ],
+        [
+         2.775,
+         4.747
+        ],
+        [
+         2.96,
+         4.988
+        ],
+        [
+         3.145,
+         5.229
+        ],
+        [
+         3.33,
+         5.469
+        ],
+        [
+         3.515,
+         5.709
+        ],
+        [
+         3.7,
+         5.95
+        ],
+        [
+         3.885,
+         6.191
+        ],
+        [
+         4.07,
+         6.431
+        ],
+        [
+         4.255,
+         6.672
+        ],
+        [
+         4.44,
+         6.912
+        ],
+        [
+         4.625,
+         7.152
+        ],
+        [
+         4.81,
+         7.393
+        ],
+        [
+         4.995,
+         7.634
+        ],
+        [
+         5.18,
+         7.874
+        ],
+        [
+         5.365,
+         8.115
+        ],
+        [
+         5.55,
+         8.355
+        ],
+        [
+         5.735,
+         8.596
+        ],
+        [
+         5.92,
+         8.836
+        ],
+        [
+         6.105,
+         9.077
+        ],
+        [
+         6.29,
+         9.317
+        ],
+        [
+         6.475,
+         9.557
+        ],
+        [
+         6.66,
+         9.798
+        ],
+        [
+         6.845,
+         10.039
+        ],
+        [
+         7.03,
+         10.279
+        ],
+        [
+         7.215,
+         10.52
+        ],
+        [
+         7.4,
+         10.76
+        ]
+       ],
+       "labelAt": [
+        5.6,
+        9.0
+       ]
+      },
+      {
+       "id": "z",
+       "label": "",
+       "color": "x",
+       "pts": [
+        [
+         0,
+         4
+        ],
+        [
+         9.6,
+         4
+        ]
+       ]
+      }
+     ],
+     "marks": [
+      {
+       "x": 0.2,
+       "y": 4.4,
+       "text": "balance = 0",
+       "anchor": "start"
+      },
+      {
+       "x": 5.6,
+       "y": 1.2,
+       "text": "depreciation happens at time 0",
+       "anchor": "middle"
+      }
+     ],
+     "alt": "HL: the J-curve: after a depreciation the current account first worsens, then improves"
+    }
+   ]
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Balance of payments",
+   "def": "A record of all economic transactions between a country's residents and the rest of the world over a period."
+  },
+  {
+   "term": "Current account",
+   "def": "The part of the BOP recording trade in goods and services, income flows and current transfers."
+  },
+  {
+   "term": "Balance of trade in goods",
+   "def": "The value of exports of goods minus imports of goods."
+  },
+  {
+   "term": "Capital account",
+   "def": "The part of the BOP recording capital transfers and transactions in non-produced, non-financial assets."
+  },
+  {
+   "term": "Financial account",
+   "def": "The part of the BOP recording flows of direct investment, portfolio investment, other investment and reserve assets."
+  },
+  {
+   "term": "Foreign direct investment (FDI)",
+   "def": "Long-term investment by a firm in another country in which it gains a controlling interest, such as building a factory."
+  },
+  {
+   "term": "Portfolio investment",
+   "def": "Purchases of shares and bonds without gaining control of the firm."
+  },
+  {
+   "term": "Current account deficit",
+   "def": "When payments out of the country on the current account exceed receipts."
+  },
+  {
+   "term": "Expenditure-switching policies",
+   "def": "Policies that shift spending from imports to domestically produced goods."
+  },
+  {
+   "term": "Expenditure-reducing policies",
+   "def": "Policies that reduce total spending in the economy, including spending on imports."
+  },
+  {
+   "term": "Marshall–Lerner condition",
+   "def": "A depreciation improves the current account only if the sum of the price elasticities of demand for exports and imports is greater than 1.",
+   "hl": true
+  },
+  {
+   "term": "J-curve",
+   "def": "The pattern in which a current account first worsens and then improves after a depreciation.",
+   "hl": true
+  }
+ ],
+ "items": [
+  {
+   "id": "E-4.6-01",
+   "type": "classify",
+   "prompt": "Which account of Kazakhstan's balance of payments?",
+   "categories": [
+    {
+     "id": "cu",
+     "label": "Current account"
+    },
+    {
+     "id": "ca",
+     "label": "Capital account"
+    },
+    {
+     "id": "fi",
+     "label": "Financial account"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Kazakhstan exports crude oil",
+     "cat": "cu",
+     "why": "Trade in goods."
+    },
+    {
+     "text": "A foreign company builds a factory in Kazakhstan",
+     "cat": "fi",
+     "why": "FDI."
+    },
+    {
+     "text": "Profits paid to the foreign owners of an oil field",
+     "cat": "cu",
+     "why": "Primary income."
+    },
+    {
+     "text": "A foreign investor buys Kazakh government bonds",
+     "cat": "fi",
+     "why": "Portfolio investment."
+    },
+    {
+     "text": "Remittances sent home by migrant workers in Kazakhstan",
+     "cat": "cu",
+     "why": "Current transfers."
+    },
+    {
+     "text": "A foreign government forgives a debt",
+     "cat": "ca",
+     "why": "Capital transfer."
+    },
+    {
+     "text": "Foreign students pay university fees in Almaty",
+     "cat": "cu",
+     "why": "Trade in services."
+    }
+   ]
+  },
+  {
+   "id": "E-4.6-02",
+   "type": "numeric",
+   "prompt": "Exports of goods ${xg}bn, imports of goods ${mg}bn, exports of services ${xs}bn, imports of services ${ms}bn, net income {ni} and net current transfers {nt} ($bn). Calculate the current account balance.",
+   "params": {
+    "xg": [
+     40,
+     80,
+     5
+    ],
+    "mg": [
+     30,
+     60,
+     5
+    ],
+    "xs": [
+     5,
+     15,
+     1
+    ],
+    "ms": [
+     8,
+     20,
+     1
+    ],
+    "ni": [
+     -20,
+     -5,
+     1
+    ],
+    "nt": [
+     -3,
+     3,
+     1
+    ]
+   },
+   "solution": "Current account = ({xg} − {mg}) + ({xs} − {ms}) + ({ni}) + ({nt}) = **${=xg-mg+xs-ms+ni+nt}bn**.",
+   "hypothetical": true,
+   "answer": "xg-mg+xs-ms+ni+nt",
+   "dp": 2,
+   "unit": "$bn",
+   "tol": {
+    "abs": 0.01
+   }
+  },
+  {
+   "id": "E-4.6-03",
+   "type": "mcq",
+   "prompt": "If a country has a current account deficit, the BOP still balances because:",
+   "options": [
+    {
+     "text": "There is a matching surplus on the capital and financial accounts (or a fall in reserves)",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Exports always equal imports",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "The deficit is ignored",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "The government prints money",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.6-04",
+   "type": "classify",
+   "prompt": "Expenditure-switching or expenditure-reducing?",
+   "categories": [
+    {
+     "id": "sw",
+     "label": "Switching"
+    },
+    {
+     "id": "re",
+     "label": "Reducing"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Devaluing the currency",
+     "cat": "sw",
+     "why": ""
+    },
+    {
+     "text": "Raising income taxes",
+     "cat": "re",
+     "why": ""
+    },
+    {
+     "text": "Imposing tariffs on imports",
+     "cat": "sw",
+     "why": ""
+    },
+    {
+     "text": "Raising interest rates",
+     "cat": "re",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.6-05",
+   "type": "mcq",
+   "prompt": "According to the Marshall–Lerner condition, a depreciation improves the current account if:",
+   "options": [
+    {
+     "text": "PED for exports + PED for imports > 1",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Both PEDs are zero",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "PED for exports < PED for imports",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Demand for imports is perfectly inelastic",
+     "correct": false,
+     "why": ""
+    }
+   ],
+   "hl": true
+  },
+  {
+   "id": "E-4.6-06",
+   "type": "mcq",
+   "prompt": "Why does the current account often worsen just after a depreciation (the J-curve)?",
+   "options": [
+    {
+     "text": "Import and export volumes respond slowly, but each import immediately costs more in domestic currency",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Because exports become more expensive",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Because depreciation lowers inflation",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Because FDI falls",
+     "correct": false,
+     "why": ""
+    }
+   ],
+   "hl": true
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-4.6-P1a",
+   "paper": "P1",
+   "kind": "p1a",
+   "marks": 10,
+   "minutes": 20,
+   "minWords": 250,
+   "diagram": true,
+   "title": "Paper 1 (a): correcting a current account deficit",
+   "prompt": "Explain two policies a government could use to reduce a current account deficit. [10]",
+   "keyTerms": [
+    "current account",
+    "deficit",
+    "expenditure-switching",
+    "expenditure-reducing",
+    "depreciation|devaluation",
+    "tariff|protection",
+    "aggregate demand|AD",
+    "imports",
+    "exports"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define the current account and a deficit."
+    },
+    {
+     "id": "p1",
+     "text": "I explain an expenditure-switching policy with its chain."
+    },
+    {
+     "id": "p2",
+     "text": "I explain an expenditure-reducing (or supply-side) policy with its chain."
+    },
+    {
+     "id": "diag",
+     "text": "I include a relevant diagram (currency market, AD/AS or tariff)."
+    }
+   ],
+   "model": "The **current account** records a country's trade in goods and services, income flows and current transfers with the rest of the world. A **deficit** means payments abroad exceed receipts.\n\n**1. Expenditure-switching: a depreciation or devaluation.** If the central bank lowers the value of the currency, for example by cutting interest rates or selling its currency, exports become cheaper in foreign currency and imports dearer at home. In the currency market diagram, a rise in the supply of the currency lowers its exchange rate. Foreign demand for exports rises and domestic consumers switch from imports to domestic goods, so export revenue rises and import spending falls, reducing the deficit, provided demand for exports and imports is sufficiently price elastic.\n\n**2. Expenditure-reducing: contractionary fiscal policy.** The government raises income taxes or cuts its spending. Households' disposable income falls, so they spend less on all goods, including imports. AD shifts left; with lower spending on imports, the current account deficit narrows. The cost is lower real GDP and higher unemployment, so this policy is usually used when the deficit comes from excessive domestic demand.\n\nIn the long run, **supply-side policies** that raise productivity and the quality of exports are the most lasting way to improve competitiveness, but they take years to work.",
+   "defineTerm": "current account"
+  }
+ ]
+}

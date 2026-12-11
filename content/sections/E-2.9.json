@@ -1,0 +1,290 @@
+{
+ "id": "E-2.9",
+ "intro": "Why the free market does not provide goods that are non-rivalrous and non-excludable, and how governments respond.",
+ "misconception": {
+  "wrong": "A public good is anything the government provides, such as schools or hospitals.",
+  "right": "A public good is defined by two features: non-rivalrous and non-excludable. Education is provided by governments but is excludable and rivalrous: it is a merit good."
+ },
+ "notes": [
+  {
+   "id": "what",
+   "title": "What are public goods?",
+   "body": "Goods can be classified by two features:\n\n- **Rivalry**: one person's consumption reduces the amount available to others.\n- **Excludability**: it is possible to prevent people who do not pay from consuming it.\n\n**Private goods** (a sandwich, a phone) are rivalrous and excludable. **Public goods** are **non-rivalrous** and **non-excludable**: street lighting, national defence, lighthouses, flood barriers, public fireworks. **Common pool resources** (2.8) are rivalrous but non-excludable."
+  },
+  {
+   "id": "free",
+   "title": "The free rider problem",
+   "body": "Because no one can be excluded from a public good, people can benefit without paying: they **free ride**. Private firms cannot charge enough to cover their costs, so they do not produce the good at all, even though society values it highly. This is the most extreme form of market failure: a **missing market**, with zero output where the optimum is positive.\n\nNote the difference from merit goods: a merit good (education) is underprovided by the market; a pure public good is not provided at all."
+  },
+  {
+   "id": "gov",
+   "title": "Government responses",
+   "body": "- **Direct provision** financed by taxes: governments provide defence, street lighting and flood defences themselves.\n- **Contracting out**: the government pays private firms to provide the good (for example a private company builds and maintains street lights under a government contract), keeping the finance public but using private efficiency.\n\n**Evaluation**: tax financing has an opportunity cost; it is hard to know how much people value a public good, because they have no reason to reveal their true preferences; contracting out can lower costs but needs careful contracts and monitoring of quality."
+  },
+  {
+   "id": "quasi",
+   "title": "Quasi-public goods and technology",
+   "body": "Many goods are only partly public. A road is non-excludable when empty but becomes rivalrous when congested, and tolls can make it excludable. Technology changes classifications: encrypted TV signals made broadcasts excludable. Classifying a good is often a matter of degree, which is a good evaluation point."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Public good",
+   "def": "A good that is non-rivalrous and non-excludable, such as national defence or street lighting."
+  },
+  {
+   "term": "Non-rivalrous",
+   "def": "One person's consumption does not reduce the amount available to others."
+  },
+  {
+   "term": "Non-excludable",
+   "def": "It is not possible to prevent people who do not pay from consuming the good."
+  },
+  {
+   "term": "Free rider problem",
+   "def": "People benefit from a good without paying for it, so private firms cannot cover their costs and do not provide it."
+  },
+  {
+   "term": "Private good",
+   "def": "A good that is rivalrous and excludable."
+  },
+  {
+   "term": "Contracting out",
+   "def": "The government pays private firms to provide a good or service that it finances."
+  },
+  {
+   "term": "Quasi-public good",
+   "def": "A good with some but not all features of a public good, such as a road that becomes congested."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-2.9-01",
+   "type": "classify",
+   "prompt": "Classify each good.",
+   "categories": [
+    {
+     "id": "pub",
+     "label": "Public good"
+    },
+    {
+     "id": "priv",
+     "label": "Private good"
+    },
+    {
+     "id": "cpr",
+     "label": "Common pool resource"
+    }
+   ],
+   "statements": [
+    {
+     "text": "National defence",
+     "cat": "pub",
+     "why": "Non-rivalrous and non-excludable."
+    },
+    {
+     "text": "A bag of rice",
+     "cat": "priv",
+     "why": "Rivalrous and excludable."
+    },
+    {
+     "text": "Fish in the open sea",
+     "cat": "cpr",
+     "why": "Rivalrous but non-excludable."
+    },
+    {
+     "text": "A lighthouse",
+     "cat": "pub",
+     "why": "Every ship benefits; no ship can be excluded."
+    },
+    {
+     "text": "A concert ticket",
+     "cat": "priv",
+     "why": "Excludable (no ticket, no entry) and rivalrous (seats are limited)."
+    },
+    {
+     "text": "Groundwater pumped by farmers",
+     "cat": "cpr",
+     "why": "Rivalrous and hard to exclude."
+    }
+   ]
+  },
+  {
+   "id": "E-2.9-02",
+   "type": "mcq",
+   "prompt": "Why will a free market not provide street lighting?",
+   "options": [
+    {
+     "text": "Because people can benefit without paying, firms cannot collect enough revenue to cover costs",
+     "correct": true,
+     "why": "Non-excludability creates the free rider problem."
+    },
+    {
+     "text": "Because street lighting has no benefits",
+     "correct": false,
+     "why": "It has large benefits: safety, longer use of streets."
+    },
+    {
+     "text": "Because it is rivalrous",
+     "correct": false,
+     "why": "It is non-rivalrous: one person's use does not reduce another's."
+    },
+    {
+     "text": "Because demand is price elastic",
+     "correct": false,
+     "why": "Elasticity is not the problem."
+    }
+   ]
+  },
+  {
+   "id": "E-2.9-03",
+   "type": "mcq",
+   "prompt": "Which is the best description of 'non-rivalrous'?",
+   "options": [
+    {
+     "text": "One more consumer does not reduce the amount available to others",
+     "correct": true,
+     "why": "The marginal cost of one more user is zero."
+    },
+    {
+     "text": "No one can be stopped from consuming it",
+     "correct": false,
+     "why": "That is non-excludable."
+    },
+    {
+     "text": "It is provided free by the government",
+     "correct": false,
+     "why": "Provision is not the definition."
+    },
+    {
+     "text": "It has no close substitutes",
+     "correct": false,
+     "why": "That relates to elasticity."
+    }
+   ]
+  },
+  {
+   "id": "E-2.9-04",
+   "type": "mcq",
+   "prompt": "A government pays a private company to build and run a flood barrier. This is an example of:",
+   "options": [
+    {
+     "text": "Contracting out",
+     "correct": true,
+     "why": "The government finances; a private firm provides."
+    },
+    {
+     "text": "Privatisation of a public good",
+     "correct": false,
+     "why": "The government still pays and owns the decision."
+    },
+    {
+     "text": "A Pigouvian tax",
+     "correct": false,
+     "why": "No tax is involved."
+    },
+    {
+     "text": "Market provision",
+     "correct": false,
+     "why": "The market alone would not provide it."
+    }
+   ]
+  },
+  {
+   "id": "E-2.9-05",
+   "type": "multi",
+   "prompt": "Which are problems with government provision of public goods? Choose all that apply.",
+   "options": [
+    {
+     "text": "It is hard to know how much people value the good",
+     "correct": true,
+     "why": "People have no reason to reveal their true willingness to pay."
+    },
+    {
+     "text": "Tax finance has an opportunity cost",
+     "correct": true,
+     "why": "Money spent here cannot be spent on schools or hospitals."
+    },
+    {
+     "text": "Firms will over-provide the good",
+     "correct": false,
+     "why": "The problem is that the market provides none."
+    },
+    {
+     "text": "Government provision may be inefficient without competition",
+     "correct": true,
+     "why": "One reason governments contract out."
+    }
+   ]
+  },
+  {
+   "id": "E-2.9-06",
+   "type": "mcq",
+   "prompt": "A toll road that is rarely congested is best described as:",
+   "options": [
+    {
+     "text": "A quasi-public good made excludable by the toll",
+     "correct": true,
+     "why": "Tolls allow exclusion; with little congestion it is close to non-rivalrous."
+    },
+    {
+     "text": "A pure public good",
+     "correct": false,
+     "why": "The toll makes it excludable."
+    },
+    {
+     "text": "A common pool resource",
+     "correct": false,
+     "why": "It is not rivalrous when uncongested and it is excludable."
+    },
+    {
+     "text": "A merit good",
+     "correct": false,
+     "why": "Merit goods are defined by underconsumption, not by these features."
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-2.9-P1a",
+   "paper": "P1",
+   "kind": "p1a",
+   "marks": 10,
+   "minutes": 20,
+   "minWords": 230,
+   "diagram": false,
+   "title": "Paper 1 (a): public goods",
+   "prompt": "Explain why public goods are not provided by the free market. [10]",
+   "keyTerms": [
+    "public good",
+    "non-rivalrous|non-rival",
+    "non-excludable",
+    "free rider|free-rider|free riding",
+    "market failure",
+    "missing market",
+    "direct provision|government provision|contracting out"
+   ],
+   "defineTerm": "public good",
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define public goods using both characteristics."
+    },
+    {
+     "id": "nr",
+     "text": "I explain non-rivalry with an example."
+    },
+    {
+     "id": "ne",
+     "text": "I explain non-excludability and the free rider problem."
+    },
+    {
+     "id": "mf",
+     "text": "I explain why firms cannot make a profit, so the market is missing (market failure)."
+    }
+   ],
+   "model": "A **public good** is a good that is both **non-rivalrous** and **non-excludable**. Examples include national defence, street lighting and flood defences.\n\nA good is non-rivalrous when one person's consumption does not reduce the amount available to others: when one more person walks down a lit street, the light available to everyone else is unchanged. A good is non-excludable when it is impossible, or too costly, to stop people who have not paid from benefiting: a flood barrier protects every house behind it, whether or not the owner has paid.\n\nNon-excludability creates the **free rider problem**. Because people know they will benefit whether or not they pay, each has an incentive to let others pay and to enjoy the good for free. If a private firm tried to sell flood protection, few households would pay, so the firm could not raise enough revenue to cover its costs. Since firms in a free market produce only what they can sell at a profit, they will not supply the good at all.\n\nNon-rivalry adds to the problem: since an extra user costs nothing, there is no efficient reason to exclude anyone, so charging would not be desirable even if it were possible.\n\nThe result is a **missing market**: zero output, even though the good has a large social benefit and the socially optimal quantity is well above zero. This is an extreme case of **market failure**, which is why governments usually provide public goods directly, financed by taxation, or contract out their provision to private firms."
+  }
+ ]
+}

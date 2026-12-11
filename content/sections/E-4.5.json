@@ -1,0 +1,387 @@
+{
+ "id": "E-4.5",
+ "intro": "How exchange rates are determined, fixed vs floating systems, the tenge since 2015, and the effects of exchange-rate changes.",
+ "misconception": {
+  "wrong": "If ₸ per $ goes up from 450 to 500, the tenge has appreciated.",
+  "right": "It now takes more tenge to buy a dollar, so the tenge has depreciated."
+ },
+ "notes": [
+  {
+   "id": "what",
+   "title": "Exchange rates and how they are determined",
+   "body": "An **exchange rate** is the price of one currency in terms of another (e.g. 1 US dollar = ₸ X).\n\nIn a **floating** exchange-rate system, the rate is set by **demand and supply** of the currency in the foreign exchange market:\n\n- **Demand for tenge** comes from foreigners buying Kazakh exports (oil, metals, grain), foreign tourists in Kazakhstan, foreign direct and portfolio investment into Kazakhstan, and speculators.\n- **Supply of tenge** comes from Kazakh residents buying imports, travelling abroad, and investing abroad.\n\n**Appreciation**: the currency buys more foreign currency (rises in value). **Depreciation**: it falls in value. (Under fixed systems: **revaluation** and **devaluation**.)",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity of tenge",
+     "yLabel": "$ per ₸",
+     "title": "The market for tenge (against the US dollar): an increase in demand for tenge causes appreciation",
+     "lines": [
+      {
+       "id": "D",
+       "label": "D for ₸",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "D2",
+       "label": "D2",
+       "color": "d",
+       "pts": [
+        [
+         2,
+         9
+        ],
+        [
+         11.25,
+         1.6
+        ]
+       ],
+       "dash": true
+      },
+      {
+       "id": "S",
+       "label": "S of ₸",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 5,
+       "y": 5,
+       "xTick": "Q1",
+       "yTick": "ER1"
+      },
+      {
+       "x": 5.889,
+       "y": 5.711,
+       "xTick": "Q2",
+       "yTick": "ER2"
+      }
+     ],
+     "alt": "The market for tenge (against the US dollar): an increase in demand for tenge causes appreciation"
+    }
+   ]
+  },
+  {
+   "id": "causes",
+   "title": "Causes of changes in a floating exchange rate",
+   "body": "- **Foreign demand for exports**: higher world oil prices raise demand for tenge.\n- **Relative interest rates**: higher interest rates attract financial capital (\"hot money\"), raising demand for the currency.\n- **Relative inflation rates**: higher inflation makes exports less competitive, lowering demand.\n- **Investment flows**: FDI and portfolio investment.\n- **Speculation** and expectations.\n- **Remittances**, and central bank intervention (buying or selling its currency using reserves)."
+  },
+  {
+   "id": "systems",
+   "title": "Fixed, floating and managed systems",
+   "body": "- **Floating**: set by the market. Advantages: automatic adjustment of current account imbalances, monetary policy is free to target inflation, no need for large reserves. Disadvantages: volatility and uncertainty for traders and investors.\n- **Fixed**: the central bank keeps the rate at a set level, buying or selling its currency with foreign reserves and adjusting interest rates. Advantages: certainty for trade and investment, discipline against inflation. Disadvantages: needs large reserves; monetary policy is tied to defending the rate; risk of speculative attacks.\n- **Managed float**: mostly market-determined, with occasional intervention to smooth large swings.\n\n**Kazakhstan**: the tenge moved to a free float in **August 2015**, when the National Bank adopted inflation targeting; the National Bank can still intervene to smooth sharp movements."
+  },
+  {
+   "id": "cons",
+   "title": "Consequences of exchange-rate changes",
+   "body": "A **depreciation** of the tenge:\n\n- makes **exports cheaper** for foreigners → exports rise (good for exporters, AD);\n- makes **imports dearer** → imports fall; but **imported inflation** rises (consumer goods, inputs) → cost-push inflation;\n- may improve the **current account** (over time);\n- raises the burden of **foreign-currency debt**;\n- may raise growth and employment in export industries.\n\nAn **appreciation** has the opposite effects: cheaper imports and lower inflation, but less competitive exporters and possibly a weaker current account."
+  },
+  {
+   "id": "hl",
+   "hl": true,
+   "title": "HL: exchange-rate calculations",
+   "body": "- **Converting**: if $1 = ₸500, then ₸1 = $1/500 = $0.002. A $40 book costs 40 × 500 = ₸20,000.\n- **Price of exports abroad**: a Kazakh good priced ₸10,000 costs 10,000 ÷ 500 = $20 in the USA. If the tenge depreciates to ₸550 = $1, it costs $18.18.\n- **% change**: from ₸500 to ₸550 per dollar, the dollar appreciated by 10% and the tenge depreciated by (1/550 − 1/500) ÷ (1/500) = −9.1%."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Exchange rate",
+   "def": "The value of one currency expressed in terms of another currency."
+  },
+  {
+   "term": "Floating exchange rate",
+   "def": "An exchange rate determined by the demand for and supply of the currency, without government intervention."
+  },
+  {
+   "term": "Fixed exchange rate",
+   "def": "An exchange rate kept at a set level by the central bank, using reserves and interest rates."
+  },
+  {
+   "term": "Managed exchange rate",
+   "def": "A floating exchange rate with occasional central bank intervention to limit large movements."
+  },
+  {
+   "term": "Appreciation",
+   "def": "A rise in the value of a currency in a floating exchange-rate system."
+  },
+  {
+   "term": "Depreciation",
+   "def": "A fall in the value of a currency in a floating exchange-rate system."
+  },
+  {
+   "term": "Devaluation",
+   "def": "A deliberate reduction in the value of a currency under a fixed exchange-rate system."
+  },
+  {
+   "term": "Revaluation",
+   "def": "A deliberate increase in the value of a currency under a fixed exchange-rate system."
+  },
+  {
+   "term": "Speculation",
+   "def": "Buying or selling currencies to profit from expected changes in exchange rates."
+  },
+  {
+   "term": "Foreign exchange reserves",
+   "def": "Foreign currencies held by the central bank, used to intervene in the currency market."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-4.5-01",
+   "type": "classify",
+   "prompt": "Does each event raise demand for tenge or supply of tenge?",
+   "categories": [
+    {
+     "id": "d",
+     "label": "Demand for ₸ rises"
+    },
+    {
+     "id": "s",
+     "label": "Supply of ₸ rises"
+    }
+   ],
+   "statements": [
+    {
+     "text": "World oil prices rise and Kazakhstan exports more oil revenue",
+     "cat": "d",
+     "why": ""
+    },
+    {
+     "text": "Kazakh households buy more imported cars",
+     "cat": "s",
+     "why": "They sell ₸ to buy foreign currency."
+    },
+    {
+     "text": "The National Bank raises interest rates above foreign rates",
+     "cat": "d",
+     "why": "Inflows of financial capital."
+    },
+    {
+     "text": "Kazakh firms invest abroad",
+     "cat": "s",
+     "why": ""
+    },
+    {
+     "text": "More foreign tourists visit Almaty",
+     "cat": "d",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.5-02",
+   "type": "shift",
+   "prompt": "Which curve moves in the market for tenge, and which way?",
+   "event": "Foreign investors pour money into Kazakh government bonds after interest rates rise. (Think of the market for tenge.)",
+   "market": {
+    "a": 8,
+    "b": 0.8,
+    "c": 2,
+    "d": 0.8,
+    "w": 10,
+    "h": 10
+   },
+   "answer": {
+    "curve": "D",
+    "dir": "right"
+   },
+   "explanation": "Investors must buy tenge to buy Kazakh bonds, so demand for tenge rises: the tenge appreciates.",
+   "by": 1.6,
+   "labels": {
+    "D": "D for ₸",
+    "S": "S of ₸"
+   }
+  },
+  {
+   "id": "E-4.5-03",
+   "type": "mcq",
+   "prompt": "A depreciation of the tenge is likely to:",
+   "options": [
+    {
+     "text": "Make Kazakh exports cheaper abroad and imports dearer in Kazakhstan",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Lower inflation in Kazakhstan",
+     "correct": false,
+     "why": "It usually raises imported inflation."
+    },
+    {
+     "text": "Make foreign holidays cheaper for Kazakhs",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Reduce the tenge cost of foreign-currency debts",
+     "correct": false,
+     "why": "It raises them."
+    }
+   ]
+  },
+  {
+   "id": "E-4.5-04",
+   "type": "numeric",
+   "prompt": "The exchange rate is $1 = ₸{r}. A Kazakh product costs ₸{p}. Calculate its price in US dollars.",
+   "params": {
+    "r": [
+     440,
+     560,
+     10
+    ],
+    "p": [
+     5000,
+     50000,
+     1000
+    ]
+   },
+   "solution": "Price in $ = ₸{p} ÷ {r} = **${=p/r}**.",
+   "hypothetical": true,
+   "answer": "p/r",
+   "dp": 2,
+   "unit": "$",
+   "tol": {
+    "abs": 0.006
+   },
+   "hl": true
+  },
+  {
+   "id": "E-4.5-05",
+   "type": "numeric",
+   "prompt": "The exchange rate moves from ${a} = €1 to ${b} = €1. Calculate the percentage change in the value of the euro.",
+   "params": {
+    "a": [
+     0.9,
+     1.3,
+     0.05
+    ],
+    "c": [
+     -10,
+     10,
+     2
+    ]
+   },
+   "solution": "% change = ({=b} − {a}) ÷ {a} × 100 = **{=(b-a)/a*100|1}%**. Positive = the euro appreciated against the dollar.",
+   "hypothetical": true,
+   "derive": {
+    "b": "round(a*(1+c/100)*1000)/1000"
+   },
+   "require": [
+    "c != 0"
+   ],
+   "answer": "(round(a*(1+c/100)*1000)/1000 - a)/a*100",
+   "dp": 1,
+   "unit": "%",
+   "tol": {
+    "abs": 0.06
+   },
+   "hl": true
+  },
+  {
+   "id": "E-4.5-06",
+   "type": "multi",
+   "prompt": "Which are advantages of a fixed exchange rate? Choose all that apply.",
+   "options": [
+    {
+     "text": "Certainty for exporters, importers and investors",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Discipline that helps keep inflation low",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Interest rates are free to target domestic goals",
+     "correct": false,
+     "why": "They must be used to defend the rate."
+    },
+    {
+     "text": "No need for foreign exchange reserves",
+     "correct": false,
+     "why": "Large reserves are needed."
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-4.5-P1b",
+   "paper": "P1",
+   "kind": "p1b",
+   "marks": 15,
+   "minutes": 30,
+   "minWords": 450,
+   "diagram": true,
+   "title": "Paper 1 (b): a depreciating currency",
+   "prompt": "Using real-world examples, evaluate the effects of a significant depreciation of a country's currency on its economy. [15]",
+   "keyTerms": [
+    "depreciation",
+    "exchange rate",
+    "exports",
+    "imports",
+    "inflation|imported inflation",
+    "current account",
+    "debt",
+    "competitive",
+    "however|on the other hand",
+    "in conclusion|overall"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define depreciation."
+    },
+    {
+     "id": "diag",
+     "text": "I show a currency market diagram (and/or AD/AS)."
+    },
+    {
+     "id": "pos",
+     "text": "I explain benefits: exports, AD, growth, current account."
+    },
+    {
+     "id": "neg",
+     "text": "I explain costs: imported inflation, foreign-currency debt, living standards."
+    },
+    {
+     "id": "ex",
+     "text": "I use a real example (e.g. the tenge in 2015)."
+    },
+    {
+     "id": "eval",
+     "text": "I weigh: price elasticities, time (J-curve, HL), size, reasons for depreciation."
+    },
+    {
+     "id": "judge",
+     "text": "Justified conclusion."
+    }
+   ],
+   "model": "A **depreciation** is a fall in the value of a currency in a floating exchange-rate system: each unit buys less foreign currency. It occurs when demand for the currency falls or supply rises, for example when the price of a country's main export falls.\n\n**A real example.** In August 2015, after a sharp fall in oil prices, Kazakhstan moved the tenge to a free float and it lost a large share of its value against the US dollar within months. [Use verified exchange-rate figures from the National Bank of Kazakhstan.]\n\n**Benefits.** A depreciation makes exports cheaper in foreign currency and imports dearer at home. Exporters become more competitive, so exports rise and domestic consumers switch from imports to domestic goods. Net exports and AD increase, raising real GDP and employment in export and import-competing industries. Over time the current account may improve.\n\n**Costs.** Imports become more expensive, so prices of imported consumer goods and inputs rise, causing **cost-push inflation** and reducing real incomes, especially for low-income households. Firms and households with loans in foreign currency face a heavier debt burden in domestic currency, which can harm banks. Inflation in Kazakhstan rose sharply after 2015. [Use the BNS inflation figure.]\n\n**Evaluation.** The effect depends on: the **price elasticity** of demand for exports and imports (if inelastic, the current account may worsen, at least at first; HL students can refer to the Marshall–Lerner condition and the J-curve); the **composition of exports** (commodity exports priced in dollars, such as oil, do not become much more competitive); the **reason** for the depreciation (if caused by falling export prices, the depreciation helps the economy adjust); and whether the central bank prevents an inflation spiral.\n\n**In conclusion**, a depreciation helps competitiveness and can cushion an external shock, but for an economy that depends on commodity exports and imports many consumer goods, its main short-run effect may be higher inflation and lower living standards; its benefits depend on diversified exports and credible monetary policy.",
+   "defineTerm": "depreciation"
+  }
+ ]
+}

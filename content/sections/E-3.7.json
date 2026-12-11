@@ -1,0 +1,349 @@
+{
+ "id": "E-3.7",
+ "intro": "Policies that raise the economy's productive capacity: interventionist and market-based supply-side policies and their trade-offs.",
+ "misconception": {
+  "wrong": "Supply-side policies shift SRAS.",
+  "right": "Supply-side policies aim to shift LRAS (potential output). Some, like cutting business costs, also shift SRAS in the short run."
+ },
+ "notes": [
+  {
+   "id": "goal",
+   "title": "What supply-side policies aim to do",
+   "body": "**Supply-side policies** aim to increase the **quantity and quality of factors of production** and improve how markets work, so that **potential output (LRAS)** grows. If successful they allow growth **without inflation**, lower the **natural rate of unemployment**, and improve international **competitiveness**. Most take a long time to work.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Real GDP",
+     "yLabel": "Price level",
+     "title": "Successful supply-side policies shift LRAS right: higher potential output without higher inflation",
+     "lines": [
+      {
+       "id": "LRAS",
+       "label": "LRAS1",
+       "color": "x",
+       "pts": [
+        [
+         4.2,
+         0
+        ],
+        [
+         4.2,
+         9.6
+        ]
+       ]
+      },
+      {
+       "id": "LRAS2",
+       "label": "LRAS2",
+       "color": "x",
+       "pts": [
+        [
+         6,
+         0
+        ],
+        [
+         6,
+         9.6
+        ]
+       ],
+       "dash": true
+      },
+      {
+       "id": "AD",
+       "label": "AD1",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         8.4
+        ],
+        [
+         10.5,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "AD2",
+       "label": "AD2",
+       "color": "d",
+       "pts": [
+        [
+         1.8,
+         8.4
+        ],
+        [
+         10.5,
+         1.44
+        ]
+       ],
+       "dash": true
+      }
+     ],
+     "alt": "Successful supply-side policies shift LRAS right: higher potential output without higher inflation"
+    }
+   ]
+  },
+  {
+   "id": "interv",
+   "title": "Interventionist supply-side policies",
+   "body": "The government takes an active role:\n\n- **Investment in human capital**: education, training and health care raise labour productivity.\n- **Investment in new technology** and research and development (R&D), grants to firms.\n- **Investment in infrastructure**: transport, energy, internet (for Kazakhstan, transit corridors between China and Europe such as the Trans-Caspian route).\n- **Industrial policies**: support for particular industries (diversification away from oil).\n\n**Evaluation**: long time lags; costly (opportunity cost, budget deficits); governments may 'pick losers'; but they can deliver large long-run gains and also add to AD in the short run."
+  },
+  {
+   "id": "market",
+   "title": "Market-based supply-side policies",
+   "body": "These reduce government involvement to let markets work more efficiently:\n\n- **Encouraging competition**: deregulation, privatisation, trade liberalisation, anti-monopoly enforcement.\n- **Labour market reforms**: reducing the power of trade unions, reducing or abolishing minimum wages, making hiring and firing easier, reducing unemployment benefits to increase incentives to work.\n- **Incentive-related policies**: cutting personal income taxes (incentive to work) and business taxes (incentive to invest).\n\n**Evaluation**: can raise efficiency at low budget cost; but may **increase inequality** (weaker worker protection, lower benefits, tax cuts mainly helping high earners), cause job losses in the short run, and their effects on incentives are uncertain. Privatised monopolies need regulation."
+  },
+  {
+   "id": "compare",
+   "title": "Comparing demand-side and supply-side policies",
+   "body": "- Demand-side (fiscal, monetary) policies manage **AD in the short run**; supply-side policies raise **potential output in the long run**.\n- Supply-side policies can reduce **structural** unemployment, which demand-side policies cannot.\n- Some policies do both: infrastructure spending raises AD now and LRAS later.\n- Supply-side policies are slow and their results are uncertain; demand-side policies cannot raise long-run growth on their own."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Supply-side policies",
+   "def": "Government policies that aim to increase the economy's potential output by improving the quantity and quality of factors of production and the efficiency of markets."
+  },
+  {
+   "term": "Interventionist supply-side policies",
+   "def": "Supply-side policies in which the government invests directly, e.g. in education, infrastructure and R&D."
+  },
+  {
+   "term": "Market-based supply-side policies",
+   "def": "Supply-side policies that reduce government intervention, e.g. deregulation, privatisation, labour market reforms and tax cuts."
+  },
+  {
+   "term": "Human capital",
+   "def": "The skills, knowledge, education and health of workers that make them productive."
+  },
+  {
+   "term": "Industrial policy",
+   "def": "Government policy to support the development of particular industries or sectors."
+  },
+  {
+   "term": "Deregulation",
+   "def": "Removing government rules that restrict competition or business activity."
+  },
+  {
+   "term": "Privatisation",
+   "def": "Transferring ownership of firms from the government to the private sector."
+  },
+  {
+   "term": "Labour market reforms",
+   "def": "Policies that make labour markets more flexible, such as reducing union power or changing minimum wages and benefits."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-3.7-01",
+   "type": "classify",
+   "prompt": "Interventionist or market-based supply-side policy?",
+   "categories": [
+    {
+     "id": "in",
+     "label": "Interventionist"
+    },
+    {
+     "id": "mk",
+     "label": "Market-based"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Government funding for vocational training",
+     "cat": "in",
+     "why": ""
+    },
+    {
+     "text": "Privatising the state airline",
+     "cat": "mk",
+     "why": ""
+    },
+    {
+     "text": "Building a new railway corridor",
+     "cat": "in",
+     "why": ""
+    },
+    {
+     "text": "Cutting the corporate income tax rate",
+     "cat": "mk",
+     "why": "Incentive-related."
+    },
+    {
+     "text": "Making it easier for firms to hire and fire workers",
+     "cat": "mk",
+     "why": "Labour market reform."
+    },
+    {
+     "text": "Grants for R&D in renewable energy",
+     "cat": "in",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-3.7-02",
+   "type": "mcq",
+   "prompt": "Successful supply-side policies are shown on an AD/AS diagram as:",
+   "options": [
+    {
+     "text": "LRAS shifting right",
+     "correct": true,
+     "why": "Potential output rises."
+    },
+    {
+     "text": "AD shifting right",
+     "correct": false,
+     "why": "That is demand-side."
+    },
+    {
+     "text": "SRAS shifting left",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "LRAS shifting left",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-3.7-03",
+   "type": "mcq",
+   "prompt": "Which type of unemployment are supply-side policies best suited to reduce?",
+   "options": [
+    {
+     "text": "Structural",
+     "correct": true,
+     "why": "Retraining and mobility tackle skills and location mismatches."
+    },
+    {
+     "text": "Cyclical",
+     "correct": false,
+     "why": "That needs higher AD."
+    },
+    {
+     "text": "Seasonal",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "None",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-3.7-04",
+   "type": "multi",
+   "prompt": "Which are drawbacks of market-based labour market reforms? Choose all that apply.",
+   "options": [
+    {
+     "text": "They may increase income inequality",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Workers may face less job security",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "They always reduce efficiency",
+     "correct": false,
+     "why": "They aim to raise it."
+    },
+    {
+     "text": "Lower benefits may push some households into poverty",
+     "correct": true,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-3.7-05",
+   "type": "mcq",
+   "prompt": "Why can infrastructure spending affect both AD and LRAS?",
+   "options": [
+    {
+     "text": "Building it is government spending (AD now); using it raises productivity (LRAS later)",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Because it lowers interest rates",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Because it reduces imports",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "It cannot",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-3.7-P1b",
+   "paper": "P1",
+   "kind": "p1b",
+   "marks": 15,
+   "minutes": 30,
+   "minWords": 450,
+   "diagram": true,
+   "title": "Paper 1 (b): supply-side policies and growth",
+   "prompt": "Using real-world examples, evaluate the view that interventionist supply-side policies are the best way to achieve long-term economic growth. [15]",
+   "keyTerms": [
+    "supply-side",
+    "interventionist",
+    "market-based",
+    "LRAS|potential output",
+    "human capital|education|training",
+    "infrastructure",
+    "time lag",
+    "opportunity cost",
+    "inequality",
+    "however|on the other hand",
+    "in conclusion|overall"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define supply-side policies and long-term growth."
+    },
+    {
+     "id": "diag",
+     "text": "I show LRAS shifting right."
+    },
+    {
+     "id": "mech",
+     "text": "I explain at least two interventionist policies and how they raise potential output."
+    },
+    {
+     "id": "ex",
+     "text": "I use real examples (e.g. Kazakhstan's education programmes, transport corridors, diversification policies)."
+    },
+    {
+     "id": "eval",
+     "text": "I compare with market-based policies and demand-side policies; time lags, costs, government failure, inequality."
+    },
+    {
+     "id": "judge",
+     "text": "I reach a justified conclusion."
+    }
+   ],
+   "model": "**Supply-side policies** aim to increase potential output by improving the quantity and quality of factors of production and the efficiency of markets. **Long-term economic growth** is an increase in potential output, shown by a rightward shift of LRAS. **Interventionist** policies involve direct government investment.\n\n**The case for interventionist policies.** Investment in **education and training** raises the productivity of labour, so each worker produces more, shifting LRAS right. Investment in **infrastructure** lowers firms' transport and energy costs and opens new markets; for a landlocked country like Kazakhstan, transport corridors linking China and Europe can raise trade and investment. **R&D support** speeds up technological change, which is the main source of long-run growth. These policies also tackle market failures: private firms under-invest in education, research and infrastructure because of their positive externalities. [Use verified details of a real programme in your answer.]\n\n**Limitations.** They are **costly** and have an **opportunity cost**; financed by borrowing they add to public debt. They involve long **time lags**: a better-educated workforce takes a generation. There is a risk of **government failure**: money may be wasted on poorly chosen projects or industries ('picking losers'), or lost to corruption.\n\n**Market-based alternatives.** Deregulation, privatisation and stronger competition can raise efficiency at low cost to the budget, and tax incentives may encourage investment. However, they can increase inequality and job insecurity, and their effect on incentives is uncertain. Demand-side policies cannot by themselves raise long-run growth, though stable demand encourages investment.\n\n**In conclusion**, interventionist policies are essential for long-term growth because markets under-provide education, infrastructure and research, but they are 'best' only if well chosen and well managed. The most effective approach usually combines them with market-based policies that strengthen competition, within a stable macroeconomic framework.",
+   "defineTerm": "supply-side policies"
+  }
+ ]
+}

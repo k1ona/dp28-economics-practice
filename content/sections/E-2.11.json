@@ -1,0 +1,3731 @@
+{
+ "id": "E-2.11",
+ "intro": "HL: how the number of firms and barriers to entry shape prices, output and efficiency, from perfect competition to monopoly, with game theory and government responses.",
+ "misconception": {
+  "wrong": "A monopolist can charge any price it likes.",
+  "right": "A monopolist is limited by demand: it chooses output where MC = MR and the highest price consumers will pay for that output. A higher price means selling less."
+ },
+ "notes": [
+  {
+   "id": "struct",
+   "title": "Market structures at a glance",
+   "body": "Economists classify markets by the **number of firms**, how **similar the products** are, how easy it is to **enter** the market, and how much control firms have over **price**.\n\n- **Perfect competition**: very many small firms, identical (homogeneous) products, free entry and exit, perfect information. Each firm is a **price taker**.\n- **Monopolistic competition**: many firms, **differentiated** products (cafés, hairdressers), free entry. Each firm has a little price-setting power.\n- **Oligopoly**: a **few large, interdependent** firms with **high barriers to entry** (mobile networks, airlines, banks). Each firm's decisions depend on what the others do.\n- **Monopoly**: a **single firm** (or one with a dominant share) with **no close substitutes** and **high barriers to entry**. A **price maker**.\n\n**Market power** is a firm's ability to raise price above marginal cost without losing all its customers. More market power usually means higher prices, lower output and a **misallocation of resources**: this is why market power is a market failure."
+  },
+  {
+   "id": "costs",
+   "title": "Costs, revenue and profit",
+   "body": "- **Short run**: at least one factor (e.g. the factory) is fixed. **Long run**: all factors are variable.\n- **Fixed costs** do not change with output (rent); **variable costs** do (raw materials). **Total cost (TC)** = fixed + variable.\n- **Average total cost (ATC)** = TC ÷ q. **Marginal cost (MC)** = the extra cost of producing one more unit.\n- **Law of diminishing marginal returns**: in the short run, adding more of a variable factor to a fixed factor eventually adds less and less output, so MC starts to rise. MC cuts ATC at its lowest point.\n- **Total revenue (TR)** = P × q; **average revenue (AR)** = TR ÷ q = price; **marginal revenue (MR)** = the extra revenue from selling one more unit.\n- **Economic profit** = TR − TC, where costs include the **opportunity cost** of the owners' resources. **Normal profit** is the minimum return that keeps the firm in the industry (economic profit = 0). Anything above it is **abnormal (supernormal) profit**; below it is a **loss**.\n- **Profit maximisation rule**: produce where **MC = MR**. If MR > MC, one more unit adds more to revenue than to cost, so expand; if MC > MR, cut output."
+  },
+  {
+   "id": "pc",
+   "title": "Perfect competition",
+   "body": "The market price is set by industry demand and supply; each firm can sell all it wants at that price, so its demand curve is horizontal: **P = AR = MR**. It produces where **MC = MR**.\n\n**Short run**: if price is above ATC at that output, firms earn **abnormal profit** (shaded rectangle: (P − ATC) × q).",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Output",
+     "yLabel": "Price, costs",
+     "title": "Perfect competition: short-run abnormal profit when price is above average cost",
+     "lines": [
+      {
+       "id": "MC",
+       "label": "MC",
+       "color": "s",
+       "pts": [
+        [
+         0.6,
+         2.908
+        ],
+        [
+         0.815,
+         2.569
+        ],
+        [
+         1.03,
+         2.258
+        ],
+        [
+         1.245,
+         1.975
+        ],
+        [
+         1.46,
+         1.719
+        ],
+        [
+         1.675,
+         1.492
+        ],
+        [
+         1.89,
+         1.292
+        ],
+        [
+         2.105,
+         1.119
+        ],
+        [
+         2.32,
+         0.975
+        ],
+        [
+         2.535,
+         0.858
+        ],
+        [
+         2.75,
+         0.769
+        ],
+        [
+         2.965,
+         0.707
+        ],
+        [
+         3.18,
+         0.674
+        ],
+        [
+         3.395,
+         0.668
+        ],
+        [
+         3.61,
+         0.69
+        ],
+        [
+         3.825,
+         0.739
+        ],
+        [
+         4.04,
+         0.816
+        ],
+        [
+         4.255,
+         0.922
+        ],
+        [
+         4.47,
+         1.054
+        ],
+        [
+         4.685,
+         1.215
+        ],
+        [
+         4.9,
+         1.403
+        ],
+        [
+         5.115,
+         1.619
+        ],
+        [
+         5.33,
+         1.863
+        ],
+        [
+         5.545,
+         2.134
+        ],
+        [
+         5.76,
+         2.433
+        ],
+        [
+         5.975,
+         2.76
+        ],
+        [
+         6.19,
+         3.115
+        ],
+        [
+         6.405,
+         3.497
+        ],
+        [
+         6.62,
+         3.907
+        ],
+        [
+         6.835,
+         4.345
+        ],
+        [
+         7.05,
+         4.811
+        ],
+        [
+         7.265,
+         5.304
+        ],
+        [
+         7.48,
+         5.825
+        ],
+        [
+         7.695,
+         6.374
+        ],
+        [
+         7.91,
+         6.95
+        ],
+        [
+         8.125,
+         7.555
+        ],
+        [
+         8.34,
+         8.187
+        ],
+        [
+         8.555,
+         8.846
+        ],
+        [
+         8.77,
+         9.534
+        ],
+        [
+         8.985,
+         10.249
+        ],
+        [
+         9.2,
+         10.992
+        ]
+       ]
+      },
+      {
+       "id": "ATC",
+       "label": "ATC",
+       "color": "x",
+       "pts": [
+        [
+         1.4,
+         8.51
+        ],
+        [
+         1.605,
+         7.637
+        ],
+        [
+         1.81,
+         6.937
+        ],
+        [
+         2.015,
+         6.361
+        ],
+        [
+         2.22,
+         5.876
+        ],
+        [
+         2.425,
+         5.462
+        ],
+        [
+         2.63,
+         5.104
+        ],
+        [
+         2.835,
+         4.791
+        ],
+        [
+         3.04,
+         4.516
+        ],
+        [
+         3.245,
+         4.273
+        ],
+        [
+         3.45,
+         4.059
+        ],
+        [
+         3.655,
+         3.87
+        ],
+        [
+         3.86,
+         3.702
+        ],
+        [
+         4.065,
+         3.555
+        ],
+        [
+         4.27,
+         3.427
+        ],
+        [
+         4.475,
+         3.315
+        ],
+        [
+         4.68,
+         3.22
+        ],
+        [
+         4.885,
+         3.139
+        ],
+        [
+         5.09,
+         3.073
+        ],
+        [
+         5.295,
+         3.02
+        ],
+        [
+         5.5,
+         2.98
+        ],
+        [
+         5.705,
+         2.952
+        ],
+        [
+         5.91,
+         2.936
+        ],
+        [
+         6.115,
+         2.933
+        ],
+        [
+         6.32,
+         2.94
+        ],
+        [
+         6.525,
+         2.959
+        ],
+        [
+         6.73,
+         2.988
+        ],
+        [
+         6.935,
+         3.028
+        ],
+        [
+         7.14,
+         3.078
+        ],
+        [
+         7.345,
+         3.139
+        ],
+        [
+         7.55,
+         3.21
+        ],
+        [
+         7.755,
+         3.291
+        ],
+        [
+         7.96,
+         3.381
+        ],
+        [
+         8.165,
+         3.482
+        ],
+        [
+         8.37,
+         3.591
+        ],
+        [
+         8.575,
+         3.711
+        ],
+        [
+         8.78,
+         3.84
+        ],
+        [
+         8.985,
+         3.978
+        ],
+        [
+         9.19,
+         4.126
+        ],
+        [
+         9.395,
+         4.283
+        ],
+        [
+         9.6,
+         4.449
+        ]
+       ]
+      },
+      {
+       "id": "AR",
+       "label": "P = AR = MR",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         5
+        ],
+        [
+         9.6,
+         5
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 7.134,
+       "y": 5,
+       "xTick": "q1",
+       "yTick": "P1"
+      },
+      {
+       "x": 7.134,
+       "y": 3.077,
+       "yTick": "ATC"
+      }
+     ],
+     "regions": [
+      {
+       "id": "PR",
+       "pts": [
+        [
+         0,
+         3.07676403957184
+        ],
+        [
+         7.133918083663794,
+         3.07676403957184
+        ],
+        [
+         7.133918083663794,
+         5
+        ],
+        [
+         0,
+         5
+        ]
+       ],
+       "shade": true,
+       "fill": "b",
+       "tag": "Abnormal profit"
+      }
+     ],
+     "alt": "Perfect competition: short-run abnormal profit when price is above average cost"
+    }
+   ],
+   "after": "**Long run**: abnormal profit attracts new firms (free entry). Industry supply shifts right, price falls until it equals **minimum ATC**, and only **normal profit** is left. Losses work the other way: firms leave until price rises back to minimum ATC.\n\nIn long-run equilibrium **P = MC** (**allocative efficiency**: the value consumers place on the last unit equals its cost) and **P = minimum ATC** (**productive efficiency**: produced at the lowest possible cost)."
+  },
+  {
+   "id": "pclr",
+   "title": "Long-run equilibrium in a diagram",
+   "body": "The firm produces q*, where MC = MR = AR = minimum ATC.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Output",
+     "yLabel": "Price, costs",
+     "title": "Perfect competition: the firm in long-run equilibrium (normal profit)",
+     "lines": [
+      {
+       "id": "MC",
+       "label": "MC",
+       "color": "s",
+       "pts": [
+        [
+         0.6,
+         2.908
+        ],
+        [
+         0.815,
+         2.569
+        ],
+        [
+         1.03,
+         2.258
+        ],
+        [
+         1.245,
+         1.975
+        ],
+        [
+         1.46,
+         1.719
+        ],
+        [
+         1.675,
+         1.492
+        ],
+        [
+         1.89,
+         1.292
+        ],
+        [
+         2.105,
+         1.119
+        ],
+        [
+         2.32,
+         0.975
+        ],
+        [
+         2.535,
+         0.858
+        ],
+        [
+         2.75,
+         0.769
+        ],
+        [
+         2.965,
+         0.707
+        ],
+        [
+         3.18,
+         0.674
+        ],
+        [
+         3.395,
+         0.668
+        ],
+        [
+         3.61,
+         0.69
+        ],
+        [
+         3.825,
+         0.739
+        ],
+        [
+         4.04,
+         0.816
+        ],
+        [
+         4.255,
+         0.922
+        ],
+        [
+         4.47,
+         1.054
+        ],
+        [
+         4.685,
+         1.215
+        ],
+        [
+         4.9,
+         1.403
+        ],
+        [
+         5.115,
+         1.619
+        ],
+        [
+         5.33,
+         1.863
+        ],
+        [
+         5.545,
+         2.134
+        ],
+        [
+         5.76,
+         2.433
+        ],
+        [
+         5.975,
+         2.76
+        ],
+        [
+         6.19,
+         3.115
+        ],
+        [
+         6.405,
+         3.497
+        ],
+        [
+         6.62,
+         3.907
+        ],
+        [
+         6.835,
+         4.345
+        ],
+        [
+         7.05,
+         4.811
+        ],
+        [
+         7.265,
+         5.304
+        ],
+        [
+         7.48,
+         5.825
+        ],
+        [
+         7.695,
+         6.374
+        ],
+        [
+         7.91,
+         6.95
+        ],
+        [
+         8.125,
+         7.555
+        ],
+        [
+         8.34,
+         8.187
+        ],
+        [
+         8.555,
+         8.846
+        ],
+        [
+         8.77,
+         9.534
+        ],
+        [
+         8.985,
+         10.249
+        ],
+        [
+         9.2,
+         10.992
+        ]
+       ]
+      },
+      {
+       "id": "ATC",
+       "label": "ATC",
+       "color": "x",
+       "pts": [
+        [
+         1.4,
+         8.51
+        ],
+        [
+         1.605,
+         7.637
+        ],
+        [
+         1.81,
+         6.937
+        ],
+        [
+         2.015,
+         6.361
+        ],
+        [
+         2.22,
+         5.876
+        ],
+        [
+         2.425,
+         5.462
+        ],
+        [
+         2.63,
+         5.104
+        ],
+        [
+         2.835,
+         4.791
+        ],
+        [
+         3.04,
+         4.516
+        ],
+        [
+         3.245,
+         4.273
+        ],
+        [
+         3.45,
+         4.059
+        ],
+        [
+         3.655,
+         3.87
+        ],
+        [
+         3.86,
+         3.702
+        ],
+        [
+         4.065,
+         3.555
+        ],
+        [
+         4.27,
+         3.427
+        ],
+        [
+         4.475,
+         3.315
+        ],
+        [
+         4.68,
+         3.22
+        ],
+        [
+         4.885,
+         3.139
+        ],
+        [
+         5.09,
+         3.073
+        ],
+        [
+         5.295,
+         3.02
+        ],
+        [
+         5.5,
+         2.98
+        ],
+        [
+         5.705,
+         2.952
+        ],
+        [
+         5.91,
+         2.936
+        ],
+        [
+         6.115,
+         2.933
+        ],
+        [
+         6.32,
+         2.94
+        ],
+        [
+         6.525,
+         2.959
+        ],
+        [
+         6.73,
+         2.988
+        ],
+        [
+         6.935,
+         3.028
+        ],
+        [
+         7.14,
+         3.078
+        ],
+        [
+         7.345,
+         3.139
+        ],
+        [
+         7.55,
+         3.21
+        ],
+        [
+         7.755,
+         3.291
+        ],
+        [
+         7.96,
+         3.381
+        ],
+        [
+         8.165,
+         3.482
+        ],
+        [
+         8.37,
+         3.591
+        ],
+        [
+         8.575,
+         3.711
+        ],
+        [
+         8.78,
+         3.84
+        ],
+        [
+         8.985,
+         3.978
+        ],
+        [
+         9.19,
+         4.126
+        ],
+        [
+         9.395,
+         4.283
+        ],
+        [
+         9.6,
+         4.449
+        ]
+       ]
+      },
+      {
+       "id": "AR",
+       "label": "P = AR = MR",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         2.9324291595714644
+        ],
+        [
+         9.6,
+         2.9324291595714644
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 6.082,
+       "y": 2.932,
+       "xTick": "q*",
+       "yTick": "P"
+      }
+     ],
+     "alt": "Perfect competition: the firm in long-run equilibrium (normal profit)"
+    }
+   ]
+  },
+  {
+   "id": "mono",
+   "title": "Monopoly",
+   "body": "**Barriers to entry** keep rivals out: **economies of scale** (a big firm's lower average costs), **legal barriers** (patents, licences, state concessions), control of essential resources or networks, brand loyalty and aggressive tactics.\n\nThe monopolist faces the whole **downward-sloping market demand** curve (= AR). To sell one more unit it must cut the price on all units, so **MR lies below AR** (for a straight-line demand curve, MR is twice as steep).\n\nIt produces **Qm where MC = MR** and charges the highest price consumers will pay for that output, **Pm, read from the demand curve**. Because barriers block entry, **abnormal profit can persist in the long run**.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Output",
+     "yLabel": "Price, costs",
+     "title": "Monopoly: profit maximised where MC = MR; price read from demand (AR)",
+     "lines": [
+      {
+       "id": "D",
+       "label": "D = AR",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "MR",
+       "label": "MR",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         5.625,
+         0
+        ]
+       ],
+       "dash": true
+      },
+      {
+       "id": "MC",
+       "label": "MC",
+       "color": "s",
+       "pts": [
+        [
+         0.6,
+         2.908
+        ],
+        [
+         0.815,
+         2.569
+        ],
+        [
+         1.03,
+         2.258
+        ],
+        [
+         1.245,
+         1.975
+        ],
+        [
+         1.46,
+         1.719
+        ],
+        [
+         1.675,
+         1.492
+        ],
+        [
+         1.89,
+         1.292
+        ],
+        [
+         2.105,
+         1.119
+        ],
+        [
+         2.32,
+         0.975
+        ],
+        [
+         2.535,
+         0.858
+        ],
+        [
+         2.75,
+         0.769
+        ],
+        [
+         2.965,
+         0.707
+        ],
+        [
+         3.18,
+         0.674
+        ],
+        [
+         3.395,
+         0.668
+        ],
+        [
+         3.61,
+         0.69
+        ],
+        [
+         3.825,
+         0.739
+        ],
+        [
+         4.04,
+         0.816
+        ],
+        [
+         4.255,
+         0.922
+        ],
+        [
+         4.47,
+         1.054
+        ],
+        [
+         4.685,
+         1.215
+        ],
+        [
+         4.9,
+         1.403
+        ],
+        [
+         5.115,
+         1.619
+        ],
+        [
+         5.33,
+         1.863
+        ],
+        [
+         5.545,
+         2.134
+        ],
+        [
+         5.76,
+         2.433
+        ],
+        [
+         5.975,
+         2.76
+        ],
+        [
+         6.19,
+         3.115
+        ],
+        [
+         6.405,
+         3.497
+        ],
+        [
+         6.62,
+         3.907
+        ],
+        [
+         6.835,
+         4.345
+        ],
+        [
+         7.05,
+         4.811
+        ],
+        [
+         7.265,
+         5.304
+        ],
+        [
+         7.48,
+         5.825
+        ],
+        [
+         7.695,
+         6.374
+        ],
+        [
+         7.91,
+         6.95
+        ],
+        [
+         8.125,
+         7.555
+        ],
+        [
+         8.34,
+         8.187
+        ],
+        [
+         8.555,
+         8.846
+        ],
+        [
+         8.77,
+         9.534
+        ],
+        [
+         8.985,
+         10.249
+        ],
+        [
+         9.2,
+         10.992
+        ]
+       ]
+      },
+      {
+       "id": "ATC",
+       "label": "ATC",
+       "color": "x",
+       "pts": [
+        [
+         1.4,
+         8.51
+        ],
+        [
+         1.605,
+         7.637
+        ],
+        [
+         1.81,
+         6.937
+        ],
+        [
+         2.015,
+         6.361
+        ],
+        [
+         2.22,
+         5.876
+        ],
+        [
+         2.425,
+         5.462
+        ],
+        [
+         2.63,
+         5.104
+        ],
+        [
+         2.835,
+         4.791
+        ],
+        [
+         3.04,
+         4.516
+        ],
+        [
+         3.245,
+         4.273
+        ],
+        [
+         3.45,
+         4.059
+        ],
+        [
+         3.655,
+         3.87
+        ],
+        [
+         3.86,
+         3.702
+        ],
+        [
+         4.065,
+         3.555
+        ],
+        [
+         4.27,
+         3.427
+        ],
+        [
+         4.475,
+         3.315
+        ],
+        [
+         4.68,
+         3.22
+        ],
+        [
+         4.885,
+         3.139
+        ],
+        [
+         5.09,
+         3.073
+        ],
+        [
+         5.295,
+         3.02
+        ],
+        [
+         5.5,
+         2.98
+        ],
+        [
+         5.705,
+         2.952
+        ],
+        [
+         5.91,
+         2.936
+        ],
+        [
+         6.115,
+         2.933
+        ],
+        [
+         6.32,
+         2.94
+        ],
+        [
+         6.525,
+         2.959
+        ],
+        [
+         6.73,
+         2.988
+        ],
+        [
+         6.935,
+         3.028
+        ],
+        [
+         7.14,
+         3.078
+        ],
+        [
+         7.345,
+         3.139
+        ],
+        [
+         7.55,
+         3.21
+        ],
+        [
+         7.755,
+         3.291
+        ],
+        [
+         7.96,
+         3.381
+        ],
+        [
+         8.165,
+         3.482
+        ],
+        [
+         8.37,
+         3.591
+        ],
+        [
+         8.575,
+         3.711
+        ],
+        [
+         8.78,
+         3.84
+        ],
+        [
+         8.985,
+         3.978
+        ],
+        [
+         9.19,
+         4.126
+        ],
+        [
+         9.395,
+         4.283
+        ],
+        [
+         9.6,
+         4.449
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 4.803,
+       "y": 5.157,
+       "xTick": "Qm",
+       "yTick": "Pm"
+      },
+      {
+       "x": 4.803,
+       "y": 3.169,
+       "yTick": "ATC"
+      },
+      {
+       "x": 6.546,
+       "y": 3.763,
+       "xTick": "Qc"
+      },
+      {
+       "x": 4.803,
+       "y": 1.315,
+       "guide": false
+      }
+     ],
+     "regions": [
+      {
+       "id": "PR",
+       "pts": [
+        [
+         0,
+         3.1694198411834007
+        ],
+        [
+         4.80322454866362,
+         3.1694198411834007
+        ],
+        [
+         4.80322454866362,
+         5.157420361069104
+        ],
+        [
+         0,
+         5.157420361069104
+        ]
+       ],
+       "fill": "b",
+       "tag": "Profit",
+       "shade": true
+      }
+     ],
+     "alt": "Monopoly: profit maximised where MC = MR; price read from demand (AR)"
+    }
+   ],
+   "after": "**Consequences** compared with a competitive market (which would produce Qc where P = MC):\n\n- **Higher price, lower output**; **P > MC**, so **allocative inefficiency** and a **welfare loss**: units between Qm and Qc are worth more to consumers than they cost to make, but are not produced.\n- Usually **not productively efficient** (not at minimum ATC).\n- Consumer surplus is transferred to the firm as profit.\n\n**Possible benefits**: economies of scale can mean lower costs; abnormal profit can fund **research and development** and innovation (the argument for patents).\n\nA **natural monopoly** exists when economies of scale are so large that one firm can supply the whole market at a lower average cost than two or more firms (electricity grids, water pipes, railways). Competition would duplicate expensive networks, so governments usually regulate or own them. In Kazakhstan, KEGOC (electricity grid) and Kazakhstan Temir Zholy (railway network) are examples of state-owned network monopolies."
+  },
+  {
+   "id": "monoarea",
+   "title": "Profit, consumer surplus and welfare loss under monopoly",
+   "body": "Practise reading this diagram: the blue rectangle is profit, the triangle above Pm is the remaining consumer surplus, and the area between Qm and Qc, between demand and MC, is the welfare loss.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Output",
+     "yLabel": "Price, costs",
+     "title": "Monopoly: profit, consumer surplus and welfare loss",
+     "lines": [
+      {
+       "id": "D",
+       "label": "D = AR",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "MR",
+       "label": "MR",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         5.625,
+         0
+        ]
+       ],
+       "dash": true
+      },
+      {
+       "id": "MC",
+       "label": "MC",
+       "color": "s",
+       "pts": [
+        [
+         0.6,
+         2.908
+        ],
+        [
+         0.815,
+         2.569
+        ],
+        [
+         1.03,
+         2.258
+        ],
+        [
+         1.245,
+         1.975
+        ],
+        [
+         1.46,
+         1.719
+        ],
+        [
+         1.675,
+         1.492
+        ],
+        [
+         1.89,
+         1.292
+        ],
+        [
+         2.105,
+         1.119
+        ],
+        [
+         2.32,
+         0.975
+        ],
+        [
+         2.535,
+         0.858
+        ],
+        [
+         2.75,
+         0.769
+        ],
+        [
+         2.965,
+         0.707
+        ],
+        [
+         3.18,
+         0.674
+        ],
+        [
+         3.395,
+         0.668
+        ],
+        [
+         3.61,
+         0.69
+        ],
+        [
+         3.825,
+         0.739
+        ],
+        [
+         4.04,
+         0.816
+        ],
+        [
+         4.255,
+         0.922
+        ],
+        [
+         4.47,
+         1.054
+        ],
+        [
+         4.685,
+         1.215
+        ],
+        [
+         4.9,
+         1.403
+        ],
+        [
+         5.115,
+         1.619
+        ],
+        [
+         5.33,
+         1.863
+        ],
+        [
+         5.545,
+         2.134
+        ],
+        [
+         5.76,
+         2.433
+        ],
+        [
+         5.975,
+         2.76
+        ],
+        [
+         6.19,
+         3.115
+        ],
+        [
+         6.405,
+         3.497
+        ],
+        [
+         6.62,
+         3.907
+        ],
+        [
+         6.835,
+         4.345
+        ],
+        [
+         7.05,
+         4.811
+        ],
+        [
+         7.265,
+         5.304
+        ],
+        [
+         7.48,
+         5.825
+        ],
+        [
+         7.695,
+         6.374
+        ],
+        [
+         7.91,
+         6.95
+        ],
+        [
+         8.125,
+         7.555
+        ],
+        [
+         8.34,
+         8.187
+        ],
+        [
+         8.555,
+         8.846
+        ],
+        [
+         8.77,
+         9.534
+        ],
+        [
+         8.985,
+         10.249
+        ],
+        [
+         9.2,
+         10.992
+        ]
+       ]
+      },
+      {
+       "id": "ATC",
+       "label": "ATC",
+       "color": "x",
+       "pts": [
+        [
+         1.4,
+         8.51
+        ],
+        [
+         1.605,
+         7.637
+        ],
+        [
+         1.81,
+         6.937
+        ],
+        [
+         2.015,
+         6.361
+        ],
+        [
+         2.22,
+         5.876
+        ],
+        [
+         2.425,
+         5.462
+        ],
+        [
+         2.63,
+         5.104
+        ],
+        [
+         2.835,
+         4.791
+        ],
+        [
+         3.04,
+         4.516
+        ],
+        [
+         3.245,
+         4.273
+        ],
+        [
+         3.45,
+         4.059
+        ],
+        [
+         3.655,
+         3.87
+        ],
+        [
+         3.86,
+         3.702
+        ],
+        [
+         4.065,
+         3.555
+        ],
+        [
+         4.27,
+         3.427
+        ],
+        [
+         4.475,
+         3.315
+        ],
+        [
+         4.68,
+         3.22
+        ],
+        [
+         4.885,
+         3.139
+        ],
+        [
+         5.09,
+         3.073
+        ],
+        [
+         5.295,
+         3.02
+        ],
+        [
+         5.5,
+         2.98
+        ],
+        [
+         5.705,
+         2.952
+        ],
+        [
+         5.91,
+         2.936
+        ],
+        [
+         6.115,
+         2.933
+        ],
+        [
+         6.32,
+         2.94
+        ],
+        [
+         6.525,
+         2.959
+        ],
+        [
+         6.73,
+         2.988
+        ],
+        [
+         6.935,
+         3.028
+        ],
+        [
+         7.14,
+         3.078
+        ],
+        [
+         7.345,
+         3.139
+        ],
+        [
+         7.55,
+         3.21
+        ],
+        [
+         7.755,
+         3.291
+        ],
+        [
+         7.96,
+         3.381
+        ],
+        [
+         8.165,
+         3.482
+        ],
+        [
+         8.37,
+         3.591
+        ],
+        [
+         8.575,
+         3.711
+        ],
+        [
+         8.78,
+         3.84
+        ],
+        [
+         8.985,
+         3.978
+        ],
+        [
+         9.19,
+         4.126
+        ],
+        [
+         9.395,
+         4.283
+        ],
+        [
+         9.6,
+         4.449
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 4.803,
+       "y": 5.157,
+       "xTick": "Qm",
+       "yTick": "Pm"
+      },
+      {
+       "x": 4.803,
+       "y": 3.169,
+       "yTick": "ATC"
+      },
+      {
+       "x": 6.546,
+       "y": 3.763,
+       "xTick": "Qc"
+      },
+      {
+       "x": 4.803,
+       "y": 1.315,
+       "guide": false
+      }
+     ],
+     "regions": [
+      {
+       "id": "PR",
+       "pts": [
+        [
+         0,
+         3.1694198411834007
+        ],
+        [
+         4.80322454866362,
+         3.1694198411834007
+        ],
+        [
+         4.80322454866362,
+         5.157420361069104
+        ],
+        [
+         0,
+         5.157420361069104
+        ]
+       ],
+       "fill": "b",
+       "tag": "Profit"
+      },
+      {
+       "id": "WL",
+       "pts": [
+        [
+         4.80322454866362,
+         5.157420361069104
+        ],
+        [
+         6.546060565661952,
+         3.7631515474704385
+        ],
+        [
+         6.328,
+         3.357
+        ],
+        [
+         6.11,
+         2.98
+        ],
+        [
+         5.892,
+         2.631
+        ],
+        [
+         5.675,
+         2.311
+        ],
+        [
+         5.457,
+         2.019
+        ],
+        [
+         5.239,
+         1.756
+        ],
+        [
+         5.021,
+         1.521
+        ],
+        [
+         4.803,
+         1.315
+        ]
+       ],
+       "fill": "a",
+       "tag": "WL"
+      },
+      {
+       "id": "CS",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         4.80322454866362,
+         5.157420361069104
+        ],
+        [
+         0,
+         5.157420361069104
+        ]
+       ],
+       "fill": "d",
+       "tag": "CS"
+      }
+     ],
+     "alt": "Monopoly: profit, consumer surplus and welfare loss"
+    }
+   ]
+  },
+  {
+   "id": "olig",
+   "title": "Oligopoly and game theory",
+   "body": "In an oligopoly a few firms are **interdependent**: each must guess how rivals will react. The **concentration ratio** measures market power: a **4-firm concentration ratio** (CR4) is the combined market share of the four largest firms (above about 60–80% is usually read as a concentrated, oligopolistic market).\n\n**Collusive oligopoly**: firms agree (openly in a **cartel**, or tacitly) to fix prices or output and act like a monopoly. Cartels are illegal in most countries, including under Kazakhstan's competition law, and are investigated by the competition agency. OPEC is a cartel of oil-exporting countries; Kazakhstan participates in the wider **OPEC+** output agreements.\n\n**Non-collusive oligopoly**: firms compete, but often avoid price wars (price cuts are matched by rivals, so nobody gains) and use **non-price competition**: advertising, branding, quality, loyalty schemes.\n\n**Game theory** explains this. In the classic **prisoner's dilemma** each firm chooses 'high price' or 'low price'. If both keep prices high, both earn good profits; but each has an incentive to cut its price to win customers. If both cut, both are worse off. Without a binding agreement, the likely outcome is both cutting, even though cooperation would be better for them. This shows why collusion is tempting, and why cartels are unstable (members have an incentive to cheat)."
+  },
+  {
+   "id": "monocomp",
+   "title": "Monopolistic competition",
+   "body": "Many firms sell **differentiated products**, so each faces a downward-sloping (fairly elastic) demand curve and has some control over price. In the short run a firm can earn abnormal profit, but **free entry** brings new rivals that take customers, shifting each firm's demand left until it just touches ATC: **only normal profit in the long run**.\n\nFirms are neither allocatively (P > MC) nor productively (not at minimum ATC) efficient, but consumers gain **variety** and choice.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Output",
+     "yLabel": "Price, costs",
+     "title": "Monopolistic competition in the long run: demand (AR) just touches ATC, so only normal profit is made",
+     "lines": [
+      {
+       "id": "D",
+       "label": "D = AR",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         6.045523809523809
+        ],
+        [
+         7.5,
+         1.4441632653061234
+        ]
+       ]
+      },
+      {
+       "id": "MR",
+       "label": "MR",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         6.045523809523809
+        ],
+        [
+         4.926958900059137,
+         0
+        ]
+       ],
+       "dash": true
+      },
+      {
+       "id": "MC",
+       "label": "MC",
+       "color": "s",
+       "pts": [
+        [
+         0.6,
+         2.908
+        ],
+        [
+         0.815,
+         2.569
+        ],
+        [
+         1.03,
+         2.258
+        ],
+        [
+         1.245,
+         1.975
+        ],
+        [
+         1.46,
+         1.719
+        ],
+        [
+         1.675,
+         1.492
+        ],
+        [
+         1.89,
+         1.292
+        ],
+        [
+         2.105,
+         1.119
+        ],
+        [
+         2.32,
+         0.975
+        ],
+        [
+         2.535,
+         0.858
+        ],
+        [
+         2.75,
+         0.769
+        ],
+        [
+         2.965,
+         0.707
+        ],
+        [
+         3.18,
+         0.674
+        ],
+        [
+         3.395,
+         0.668
+        ],
+        [
+         3.61,
+         0.69
+        ],
+        [
+         3.825,
+         0.739
+        ],
+        [
+         4.04,
+         0.816
+        ],
+        [
+         4.255,
+         0.922
+        ],
+        [
+         4.47,
+         1.054
+        ],
+        [
+         4.685,
+         1.215
+        ],
+        [
+         4.9,
+         1.403
+        ],
+        [
+         5.115,
+         1.619
+        ],
+        [
+         5.33,
+         1.863
+        ],
+        [
+         5.545,
+         2.134
+        ],
+        [
+         5.76,
+         2.433
+        ],
+        [
+         5.975,
+         2.76
+        ],
+        [
+         6.19,
+         3.115
+        ],
+        [
+         6.405,
+         3.497
+        ],
+        [
+         6.62,
+         3.907
+        ],
+        [
+         6.835,
+         4.345
+        ],
+        [
+         7.05,
+         4.811
+        ],
+        [
+         7.265,
+         5.304
+        ],
+        [
+         7.48,
+         5.825
+        ],
+        [
+         7.695,
+         6.374
+        ],
+        [
+         7.91,
+         6.95
+        ],
+        [
+         8.125,
+         7.555
+        ],
+        [
+         8.34,
+         8.187
+        ],
+        [
+         8.555,
+         8.846
+        ],
+        [
+         8.77,
+         9.534
+        ],
+        [
+         8.985,
+         10.249
+        ],
+        [
+         9.2,
+         10.992
+        ]
+       ]
+      },
+      {
+       "id": "ATC",
+       "label": "ATC",
+       "color": "x",
+       "pts": [
+        [
+         1.4,
+         8.51
+        ],
+        [
+         1.605,
+         7.637
+        ],
+        [
+         1.81,
+         6.937
+        ],
+        [
+         2.015,
+         6.361
+        ],
+        [
+         2.22,
+         5.876
+        ],
+        [
+         2.425,
+         5.462
+        ],
+        [
+         2.63,
+         5.104
+        ],
+        [
+         2.835,
+         4.791
+        ],
+        [
+         3.04,
+         4.516
+        ],
+        [
+         3.245,
+         4.273
+        ],
+        [
+         3.45,
+         4.059
+        ],
+        [
+         3.655,
+         3.87
+        ],
+        [
+         3.86,
+         3.702
+        ],
+        [
+         4.065,
+         3.555
+        ],
+        [
+         4.27,
+         3.427
+        ],
+        [
+         4.475,
+         3.315
+        ],
+        [
+         4.68,
+         3.22
+        ],
+        [
+         4.885,
+         3.139
+        ],
+        [
+         5.09,
+         3.073
+        ],
+        [
+         5.295,
+         3.02
+        ],
+        [
+         5.5,
+         2.98
+        ],
+        [
+         5.705,
+         2.952
+        ],
+        [
+         5.91,
+         2.936
+        ],
+        [
+         6.115,
+         2.933
+        ],
+        [
+         6.32,
+         2.94
+        ],
+        [
+         6.525,
+         2.959
+        ],
+        [
+         6.73,
+         2.988
+        ],
+        [
+         6.935,
+         3.028
+        ],
+        [
+         7.14,
+         3.078
+        ],
+        [
+         7.345,
+         3.139
+        ],
+        [
+         7.55,
+         3.21
+        ],
+        [
+         7.755,
+         3.291
+        ],
+        [
+         7.96,
+         3.381
+        ],
+        [
+         8.165,
+         3.482
+        ],
+        [
+         8.37,
+         3.591
+        ],
+        [
+         8.575,
+         3.711
+        ],
+        [
+         8.78,
+         3.84
+        ],
+        [
+         8.985,
+         3.978
+        ],
+        [
+         9.19,
+         4.126
+        ],
+        [
+         9.395,
+         4.283
+        ],
+        [
+         9.6,
+         4.449
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 4.2,
+       "y": 3.469,
+       "xTick": "Q",
+       "yTick": "P = ATC"
+      }
+     ],
+     "alt": "Monopolistic competition in the long run: demand (AR) just touches ATC, so only normal profit is made"
+    }
+   ]
+  },
+  {
+   "id": "gov",
+   "title": "Government responses to market power",
+   "body": "- **Competition (anti-monopoly) law**: banning cartels and abuse of a dominant position; **fines**; blocking or setting conditions on **mergers**. In Kazakhstan this is the job of the Agency for Protection and Development of Competition.\n- **Regulation** of natural monopolies: price caps or regulated tariffs (Kazakhstan regulates utility tariffs for natural monopolies), quality standards.\n- **Nationalisation** (state ownership) or, the reverse, **privatisation** with regulation.\n- **Trade liberalisation**: lowering tariffs to let foreign competitors in.\n- **Breaking up** a monopoly into competing firms.\n\n**Evaluation**: regulators may lack information about firms' true costs; firms may 'capture' the regulator; price caps can reduce incentives to invest; fines must be large enough to deter. Breaking up a natural monopoly can raise costs."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Market power",
+   "def": "A firm's ability to influence the price of its product, raising it above marginal cost without losing all its customers."
+  },
+  {
+   "term": "Perfect competition",
+   "def": "A market with very many small firms selling identical products, free entry and exit and perfect information; firms are price takers."
+  },
+  {
+   "term": "Monopoly",
+   "def": "A market with a single seller of a product with no close substitutes, protected by high barriers to entry."
+  },
+  {
+   "term": "Oligopoly",
+   "def": "A market dominated by a few large, interdependent firms, with high barriers to entry."
+  },
+  {
+   "term": "Monopolistic competition",
+   "def": "A market with many firms selling differentiated products, with free entry and exit."
+  },
+  {
+   "term": "Barriers to entry",
+   "def": "Obstacles that prevent new firms from entering a market, such as economies of scale, legal barriers and brand loyalty."
+  },
+  {
+   "term": "Economies of scale",
+   "def": "Falling long-run average costs as a firm increases its scale of production."
+  },
+  {
+   "term": "Natural monopoly",
+   "def": "A market where one firm can supply the entire market at a lower average cost than two or more firms could, because of very large economies of scale."
+  },
+  {
+   "term": "Marginal cost",
+   "def": "The additional cost of producing one more unit of output."
+  },
+  {
+   "term": "Marginal revenue",
+   "def": "The additional revenue from selling one more unit of output."
+  },
+  {
+   "term": "Normal profit",
+   "def": "The minimum return needed to keep a firm in its industry; economic profit of zero."
+  },
+  {
+   "term": "Abnormal profit",
+   "def": "Profit above normal profit: total revenue greater than total (economic) cost."
+  },
+  {
+   "term": "Profit maximisation",
+   "def": "Producing the output where marginal cost equals marginal revenue."
+  },
+  {
+   "term": "Allocative efficiency",
+   "def": "Producing the combination of goods society values most, where price (marginal benefit) equals marginal cost."
+  },
+  {
+   "term": "Productive efficiency",
+   "def": "Producing at the lowest possible average cost (minimum ATC)."
+  },
+  {
+   "term": "Concentration ratio",
+   "def": "The combined market share of the largest firms in an industry, e.g. the four-firm concentration ratio."
+  },
+  {
+   "term": "Collusion",
+   "def": "An agreement between firms to limit competition, for example by fixing prices or sharing out the market."
+  },
+  {
+   "term": "Cartel",
+   "def": "A formal collusive agreement between firms or countries to restrict output and raise prices."
+  },
+  {
+   "term": "Game theory",
+   "def": "The study of strategic decision-making where each player's outcome depends on the choices of others."
+  },
+  {
+   "term": "Non-price competition",
+   "def": "Competition through advertising, branding, quality, service and product features rather than price."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-2.11-01",
+   "type": "classify",
+   "prompt": "Which market structure fits best?",
+   "categories": [
+    {
+     "id": "pc",
+     "label": "Perfect competition"
+    },
+    {
+     "id": "mc",
+     "label": "Monopolistic competition"
+    },
+    {
+     "id": "ol",
+     "label": "Oligopoly"
+    },
+    {
+     "id": "mo",
+     "label": "Monopoly"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Thousands of wheat farmers selling an identical crop at the world price",
+     "cat": "pc",
+     "why": "Homogeneous product, price takers."
+    },
+    {
+     "text": "Hundreds of cafés in Almaty, each with its own style",
+     "cat": "mc",
+     "why": "Many firms, differentiated products, easy entry."
+    },
+    {
+     "text": "Three mobile network operators holding nearly the whole market",
+     "cat": "ol",
+     "why": "Few large interdependent firms, high entry costs."
+    },
+    {
+     "text": "The only company allowed to run the national electricity grid",
+     "cat": "mo",
+     "why": "Single seller, legal and natural barriers."
+    },
+    {
+     "text": "Hairdressers in a city",
+     "cat": "mc",
+     "why": "Many small firms, differentiated by skill and location."
+    },
+    {
+     "text": "Two aircraft makers supplying most of the world's large passenger jets",
+     "cat": "ol",
+     "why": "A duopoly is an oligopoly with two firms."
+    }
+   ]
+  },
+  {
+   "id": "E-2.11-02",
+   "type": "mcq",
+   "prompt": "A profit-maximising firm produces where:",
+   "options": [
+    {
+     "text": "Marginal cost equals marginal revenue",
+     "correct": true,
+     "why": "Below that output, each extra unit adds more to revenue than to cost."
+    },
+    {
+     "text": "Average cost is lowest",
+     "correct": false,
+     "why": "That is productive efficiency, not profit maximisation."
+    },
+    {
+     "text": "Total revenue is highest",
+     "correct": false,
+     "why": "That is revenue maximisation (MR = 0)."
+    },
+    {
+     "text": "Price equals average cost",
+     "correct": false,
+     "why": "That gives only normal profit."
+    }
+   ]
+  },
+  {
+   "id": "E-2.11-03",
+   "type": "numeric",
+   "prompt": "A firm sells {q} units at ${p} each. Its total costs are ${tc}. Calculate its economic profit.",
+   "params": {
+    "q": [
+     100,
+     500,
+     50
+    ],
+    "p": [
+     10,
+     30,
+     2
+    ],
+    "m": [
+     -20,
+     30,
+     5
+    ]
+   },
+   "solution": "TR = {q} × {p} = ${=q*p}. Profit = TR − TC = {=q*p} − {=tc} = **${=q*p - tc}**. A negative answer is a loss.",
+   "hypothetical": true,
+   "derive": {
+    "tc": "q*p*(1 - m/100)"
+   },
+   "answer": "q*p - q*p*(1 - m/100)",
+   "dp": 2,
+   "unit": "$",
+   "tol": {
+    "abs": 0.6
+   }
+  },
+  {
+   "id": "E-2.11-04",
+   "type": "area",
+   "prompt": "Click the area that shows the monopolist's **abnormal profit**.",
+   "diagram": {
+    "w": 10,
+    "h": 10,
+    "xLabel": "Output",
+    "yLabel": "Price, costs",
+    "title": "Monopoly: profit, consumer surplus and welfare loss",
+    "lines": [
+     {
+      "id": "D",
+      "label": "D = AR",
+      "color": "d",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        11.25,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "MR",
+      "label": "MR",
+      "color": "d",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        5.625,
+        0
+       ]
+      ],
+      "dash": true
+     },
+     {
+      "id": "MC",
+      "label": "MC",
+      "color": "s",
+      "pts": [
+       [
+        0.6,
+        2.908
+       ],
+       [
+        0.815,
+        2.569
+       ],
+       [
+        1.03,
+        2.258
+       ],
+       [
+        1.245,
+        1.975
+       ],
+       [
+        1.46,
+        1.719
+       ],
+       [
+        1.675,
+        1.492
+       ],
+       [
+        1.89,
+        1.292
+       ],
+       [
+        2.105,
+        1.119
+       ],
+       [
+        2.32,
+        0.975
+       ],
+       [
+        2.535,
+        0.858
+       ],
+       [
+        2.75,
+        0.769
+       ],
+       [
+        2.965,
+        0.707
+       ],
+       [
+        3.18,
+        0.674
+       ],
+       [
+        3.395,
+        0.668
+       ],
+       [
+        3.61,
+        0.69
+       ],
+       [
+        3.825,
+        0.739
+       ],
+       [
+        4.04,
+        0.816
+       ],
+       [
+        4.255,
+        0.922
+       ],
+       [
+        4.47,
+        1.054
+       ],
+       [
+        4.685,
+        1.215
+       ],
+       [
+        4.9,
+        1.403
+       ],
+       [
+        5.115,
+        1.619
+       ],
+       [
+        5.33,
+        1.863
+       ],
+       [
+        5.545,
+        2.134
+       ],
+       [
+        5.76,
+        2.433
+       ],
+       [
+        5.975,
+        2.76
+       ],
+       [
+        6.19,
+        3.115
+       ],
+       [
+        6.405,
+        3.497
+       ],
+       [
+        6.62,
+        3.907
+       ],
+       [
+        6.835,
+        4.345
+       ],
+       [
+        7.05,
+        4.811
+       ],
+       [
+        7.265,
+        5.304
+       ],
+       [
+        7.48,
+        5.825
+       ],
+       [
+        7.695,
+        6.374
+       ],
+       [
+        7.91,
+        6.95
+       ],
+       [
+        8.125,
+        7.555
+       ],
+       [
+        8.34,
+        8.187
+       ],
+       [
+        8.555,
+        8.846
+       ],
+       [
+        8.77,
+        9.534
+       ],
+       [
+        8.985,
+        10.249
+       ],
+       [
+        9.2,
+        10.992
+       ]
+      ]
+     },
+     {
+      "id": "ATC",
+      "label": "ATC",
+      "color": "x",
+      "pts": [
+       [
+        1.4,
+        8.51
+       ],
+       [
+        1.605,
+        7.637
+       ],
+       [
+        1.81,
+        6.937
+       ],
+       [
+        2.015,
+        6.361
+       ],
+       [
+        2.22,
+        5.876
+       ],
+       [
+        2.425,
+        5.462
+       ],
+       [
+        2.63,
+        5.104
+       ],
+       [
+        2.835,
+        4.791
+       ],
+       [
+        3.04,
+        4.516
+       ],
+       [
+        3.245,
+        4.273
+       ],
+       [
+        3.45,
+        4.059
+       ],
+       [
+        3.655,
+        3.87
+       ],
+       [
+        3.86,
+        3.702
+       ],
+       [
+        4.065,
+        3.555
+       ],
+       [
+        4.27,
+        3.427
+       ],
+       [
+        4.475,
+        3.315
+       ],
+       [
+        4.68,
+        3.22
+       ],
+       [
+        4.885,
+        3.139
+       ],
+       [
+        5.09,
+        3.073
+       ],
+       [
+        5.295,
+        3.02
+       ],
+       [
+        5.5,
+        2.98
+       ],
+       [
+        5.705,
+        2.952
+       ],
+       [
+        5.91,
+        2.936
+       ],
+       [
+        6.115,
+        2.933
+       ],
+       [
+        6.32,
+        2.94
+       ],
+       [
+        6.525,
+        2.959
+       ],
+       [
+        6.73,
+        2.988
+       ],
+       [
+        6.935,
+        3.028
+       ],
+       [
+        7.14,
+        3.078
+       ],
+       [
+        7.345,
+        3.139
+       ],
+       [
+        7.55,
+        3.21
+       ],
+       [
+        7.755,
+        3.291
+       ],
+       [
+        7.96,
+        3.381
+       ],
+       [
+        8.165,
+        3.482
+       ],
+       [
+        8.37,
+        3.591
+       ],
+       [
+        8.575,
+        3.711
+       ],
+       [
+        8.78,
+        3.84
+       ],
+       [
+        8.985,
+        3.978
+       ],
+       [
+        9.19,
+        4.126
+       ],
+       [
+        9.395,
+        4.283
+       ],
+       [
+        9.6,
+        4.449
+       ]
+      ]
+     }
+    ],
+    "points": [
+     {
+      "x": 4.803,
+      "y": 5.157,
+      "xTick": "Qm",
+      "yTick": "Pm"
+     },
+     {
+      "x": 4.803,
+      "y": 3.169,
+      "yTick": "ATC"
+     },
+     {
+      "x": 6.546,
+      "y": 3.763,
+      "xTick": "Qc"
+     },
+     {
+      "x": 4.803,
+      "y": 1.315,
+      "guide": false
+     }
+    ],
+    "regions": [
+     {
+      "id": "PR",
+      "pts": [
+       [
+        0,
+        3.1694198411834007
+       ],
+       [
+        4.80322454866362,
+        3.1694198411834007
+       ],
+       [
+        4.80322454866362,
+        5.157420361069104
+       ],
+       [
+        0,
+        5.157420361069104
+       ]
+      ],
+      "fill": "b",
+      "tag": "Profit"
+     },
+     {
+      "id": "WL",
+      "pts": [
+       [
+        4.80322454866362,
+        5.157420361069104
+       ],
+       [
+        6.546060565661952,
+        3.7631515474704385
+       ],
+       [
+        6.328,
+        3.357
+       ],
+       [
+        6.11,
+        2.98
+       ],
+       [
+        5.892,
+        2.631
+       ],
+       [
+        5.675,
+        2.311
+       ],
+       [
+        5.457,
+        2.019
+       ],
+       [
+        5.239,
+        1.756
+       ],
+       [
+        5.021,
+        1.521
+       ],
+       [
+        4.803,
+        1.315
+       ]
+      ],
+      "fill": "a",
+      "tag": "WL"
+     },
+     {
+      "id": "CS",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        4.80322454866362,
+        5.157420361069104
+       ],
+       [
+        0,
+        5.157420361069104
+       ]
+      ],
+      "fill": "d",
+      "tag": "CS"
+     }
+    ],
+    "alt": "Monopoly: profit, consumer surplus and welfare loss"
+   },
+   "answer": [
+    "PR"
+   ],
+   "explanation": "Profit = (price − average cost) × quantity: the rectangle between Pm and ATC at Qm."
+  },
+  {
+   "id": "E-2.11-05",
+   "type": "area",
+   "prompt": "Click the **welfare loss** caused by monopoly.",
+   "diagram": {
+    "w": 10,
+    "h": 10,
+    "xLabel": "Output",
+    "yLabel": "Price, costs",
+    "title": "Monopoly: profit, consumer surplus and welfare loss",
+    "lines": [
+     {
+      "id": "D",
+      "label": "D = AR",
+      "color": "d",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        11.25,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "MR",
+      "label": "MR",
+      "color": "d",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        5.625,
+        0
+       ]
+      ],
+      "dash": true
+     },
+     {
+      "id": "MC",
+      "label": "MC",
+      "color": "s",
+      "pts": [
+       [
+        0.6,
+        2.908
+       ],
+       [
+        0.815,
+        2.569
+       ],
+       [
+        1.03,
+        2.258
+       ],
+       [
+        1.245,
+        1.975
+       ],
+       [
+        1.46,
+        1.719
+       ],
+       [
+        1.675,
+        1.492
+       ],
+       [
+        1.89,
+        1.292
+       ],
+       [
+        2.105,
+        1.119
+       ],
+       [
+        2.32,
+        0.975
+       ],
+       [
+        2.535,
+        0.858
+       ],
+       [
+        2.75,
+        0.769
+       ],
+       [
+        2.965,
+        0.707
+       ],
+       [
+        3.18,
+        0.674
+       ],
+       [
+        3.395,
+        0.668
+       ],
+       [
+        3.61,
+        0.69
+       ],
+       [
+        3.825,
+        0.739
+       ],
+       [
+        4.04,
+        0.816
+       ],
+       [
+        4.255,
+        0.922
+       ],
+       [
+        4.47,
+        1.054
+       ],
+       [
+        4.685,
+        1.215
+       ],
+       [
+        4.9,
+        1.403
+       ],
+       [
+        5.115,
+        1.619
+       ],
+       [
+        5.33,
+        1.863
+       ],
+       [
+        5.545,
+        2.134
+       ],
+       [
+        5.76,
+        2.433
+       ],
+       [
+        5.975,
+        2.76
+       ],
+       [
+        6.19,
+        3.115
+       ],
+       [
+        6.405,
+        3.497
+       ],
+       [
+        6.62,
+        3.907
+       ],
+       [
+        6.835,
+        4.345
+       ],
+       [
+        7.05,
+        4.811
+       ],
+       [
+        7.265,
+        5.304
+       ],
+       [
+        7.48,
+        5.825
+       ],
+       [
+        7.695,
+        6.374
+       ],
+       [
+        7.91,
+        6.95
+       ],
+       [
+        8.125,
+        7.555
+       ],
+       [
+        8.34,
+        8.187
+       ],
+       [
+        8.555,
+        8.846
+       ],
+       [
+        8.77,
+        9.534
+       ],
+       [
+        8.985,
+        10.249
+       ],
+       [
+        9.2,
+        10.992
+       ]
+      ]
+     },
+     {
+      "id": "ATC",
+      "label": "ATC",
+      "color": "x",
+      "pts": [
+       [
+        1.4,
+        8.51
+       ],
+       [
+        1.605,
+        7.637
+       ],
+       [
+        1.81,
+        6.937
+       ],
+       [
+        2.015,
+        6.361
+       ],
+       [
+        2.22,
+        5.876
+       ],
+       [
+        2.425,
+        5.462
+       ],
+       [
+        2.63,
+        5.104
+       ],
+       [
+        2.835,
+        4.791
+       ],
+       [
+        3.04,
+        4.516
+       ],
+       [
+        3.245,
+        4.273
+       ],
+       [
+        3.45,
+        4.059
+       ],
+       [
+        3.655,
+        3.87
+       ],
+       [
+        3.86,
+        3.702
+       ],
+       [
+        4.065,
+        3.555
+       ],
+       [
+        4.27,
+        3.427
+       ],
+       [
+        4.475,
+        3.315
+       ],
+       [
+        4.68,
+        3.22
+       ],
+       [
+        4.885,
+        3.139
+       ],
+       [
+        5.09,
+        3.073
+       ],
+       [
+        5.295,
+        3.02
+       ],
+       [
+        5.5,
+        2.98
+       ],
+       [
+        5.705,
+        2.952
+       ],
+       [
+        5.91,
+        2.936
+       ],
+       [
+        6.115,
+        2.933
+       ],
+       [
+        6.32,
+        2.94
+       ],
+       [
+        6.525,
+        2.959
+       ],
+       [
+        6.73,
+        2.988
+       ],
+       [
+        6.935,
+        3.028
+       ],
+       [
+        7.14,
+        3.078
+       ],
+       [
+        7.345,
+        3.139
+       ],
+       [
+        7.55,
+        3.21
+       ],
+       [
+        7.755,
+        3.291
+       ],
+       [
+        7.96,
+        3.381
+       ],
+       [
+        8.165,
+        3.482
+       ],
+       [
+        8.37,
+        3.591
+       ],
+       [
+        8.575,
+        3.711
+       ],
+       [
+        8.78,
+        3.84
+       ],
+       [
+        8.985,
+        3.978
+       ],
+       [
+        9.19,
+        4.126
+       ],
+       [
+        9.395,
+        4.283
+       ],
+       [
+        9.6,
+        4.449
+       ]
+      ]
+     }
+    ],
+    "points": [
+     {
+      "x": 4.803,
+      "y": 5.157,
+      "xTick": "Qm",
+      "yTick": "Pm"
+     },
+     {
+      "x": 4.803,
+      "y": 3.169,
+      "yTick": "ATC"
+     },
+     {
+      "x": 6.546,
+      "y": 3.763,
+      "xTick": "Qc"
+     },
+     {
+      "x": 4.803,
+      "y": 1.315,
+      "guide": false
+     }
+    ],
+    "regions": [
+     {
+      "id": "PR",
+      "pts": [
+       [
+        0,
+        3.1694198411834007
+       ],
+       [
+        4.80322454866362,
+        3.1694198411834007
+       ],
+       [
+        4.80322454866362,
+        5.157420361069104
+       ],
+       [
+        0,
+        5.157420361069104
+       ]
+      ],
+      "fill": "b",
+      "tag": "Profit"
+     },
+     {
+      "id": "WL",
+      "pts": [
+       [
+        4.80322454866362,
+        5.157420361069104
+       ],
+       [
+        6.546060565661952,
+        3.7631515474704385
+       ],
+       [
+        6.328,
+        3.357
+       ],
+       [
+        6.11,
+        2.98
+       ],
+       [
+        5.892,
+        2.631
+       ],
+       [
+        5.675,
+        2.311
+       ],
+       [
+        5.457,
+        2.019
+       ],
+       [
+        5.239,
+        1.756
+       ],
+       [
+        5.021,
+        1.521
+       ],
+       [
+        4.803,
+        1.315
+       ]
+      ],
+      "fill": "a",
+      "tag": "WL"
+     },
+     {
+      "id": "CS",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        4.80322454866362,
+        5.157420361069104
+       ],
+       [
+        0,
+        5.157420361069104
+       ]
+      ],
+      "fill": "d",
+      "tag": "CS"
+     }
+    ],
+    "alt": "Monopoly: profit, consumer surplus and welfare loss"
+   },
+   "answer": [
+    "WL"
+   ],
+   "explanation": "The units between Qm and Qc are valued by consumers (demand) above their marginal cost but are not produced."
+  },
+  {
+   "id": "E-2.11-06",
+   "type": "mcq",
+   "prompt": "Why does a monopolist's MR curve lie below its demand (AR) curve?",
+   "options": [
+    {
+     "text": "To sell an extra unit it must lower the price on all the units it sells",
+     "correct": true,
+     "why": "So the extra revenue from one more unit is less than its price."
+    },
+    {
+     "text": "Because its costs are higher than a competitive firm's",
+     "correct": false,
+     "why": "MR is about revenue, not cost."
+    },
+    {
+     "text": "Because the government taxes monopoly profit",
+     "correct": false,
+     "why": "Not related."
+    },
+    {
+     "text": "It doesn't: MR = AR for a monopolist",
+     "correct": false,
+     "why": "That is true only for a price taker in perfect competition."
+    }
+   ]
+  },
+  {
+   "id": "E-2.11-07",
+   "type": "mcq",
+   "prompt": "In perfect competition, abnormal profits disappear in the long run because:",
+   "options": [
+    {
+     "text": "New firms enter, market supply rises and the price falls to minimum ATC",
+     "correct": true,
+     "why": "Free entry competes the profit away."
+    },
+    {
+     "text": "The government taxes them away",
+     "correct": false,
+     "why": "No intervention is needed."
+    },
+    {
+     "text": "Firms raise their prices",
+     "correct": false,
+     "why": "Firms are price takers."
+    },
+    {
+     "text": "Demand always falls in the long run",
+     "correct": false,
+     "why": "Entry, not demand, is the mechanism."
+    }
+   ]
+  },
+  {
+   "id": "E-2.11-08",
+   "type": "multi",
+   "prompt": "Which are barriers to entry? Choose all that apply.",
+   "options": [
+    {
+     "text": "Economies of scale enjoyed by existing large firms",
+     "correct": true,
+     "why": "A new small firm would have higher average costs."
+    },
+    {
+     "text": "Patents and government licences",
+     "correct": true,
+     "why": "Legal barriers."
+    },
+    {
+     "text": "Many small firms selling identical products",
+     "correct": false,
+     "why": "That describes free entry in perfect competition."
+    },
+    {
+     "text": "Strong brand loyalty built by heavy advertising",
+     "correct": true,
+     "why": "Newcomers must spend heavily to win customers."
+    },
+    {
+     "text": "Control of an essential network such as pipelines",
+     "correct": true,
+     "why": "Rivals cannot reach customers without it."
+    }
+   ]
+  },
+  {
+   "id": "E-2.11-09",
+   "type": "numeric",
+   "prompt": "The sales of the four largest firms in an industry are ${a}m, ${b}m, ${c}m and ${d}m. Total industry sales are ${t}m. Calculate the four-firm concentration ratio (%).",
+   "params": {
+    "a": [
+     60,
+     120,
+     10
+    ],
+    "b": [
+     40,
+     80,
+     10
+    ],
+    "c": [
+     20,
+     50,
+     5
+    ],
+    "d": [
+     10,
+     30,
+     5
+    ],
+    "x": [
+     40,
+     200,
+     20
+    ]
+   },
+   "solution": "CR4 = (sum of the four firms' sales ÷ total sales) × 100 = ({=a+b+c+d} ÷ {=t}) × 100 = **{=(a+b+c+d)/t*100|1}%**. A high ratio suggests an oligopoly.",
+   "hypothetical": true,
+   "derive": {
+    "t": "a+b+c+d+x"
+   },
+   "answer": "(a+b+c+d)/(a+b+c+d+x)*100",
+   "dp": 1,
+   "unit": "%",
+   "tol": {
+    "abs": 0.11
+   }
+  },
+  {
+   "id": "E-2.11-10",
+   "type": "mcq",
+   "prompt": "Two firms each choose a high or low price. If both choose high, each earns $10m. If one cuts while the other stays high, the cutter earns $14m and the other $4m. If both cut, each earns $6m. Without collusion, what is the likely outcome?",
+   "options": [
+    {
+     "text": "Both cut their price and earn $6m each",
+     "correct": true,
+     "why": "Whatever the rival does, cutting pays more ($14m > $10m; $6m > $4m), so both cut: the prisoner's dilemma."
+    },
+    {
+     "text": "Both keep a high price and earn $10m each",
+     "correct": false,
+     "why": "That is better for both, but each has an incentive to cheat without a binding agreement."
+    },
+    {
+     "text": "One cuts and one stays high",
+     "correct": false,
+     "why": "The firm staying high would switch to cutting."
+    },
+    {
+     "text": "They cannot decide, so the outcome is random",
+     "correct": false,
+     "why": "Each firm has a dominant strategy: cut."
+    }
+   ]
+  },
+  {
+   "id": "E-2.11-11",
+   "type": "mcq",
+   "prompt": "Why are cartels often unstable?",
+   "options": [
+    {
+     "text": "Each member can gain by secretly producing more or charging less than agreed",
+     "correct": true,
+     "why": "The incentive to cheat, as in the prisoner's dilemma."
+    },
+    {
+     "text": "Because they always make losses",
+     "correct": false,
+     "why": "They usually raise profits."
+    },
+    {
+     "text": "Because demand is perfectly elastic",
+     "correct": false,
+     "why": "No."
+    },
+    {
+     "text": "Because members have identical costs",
+     "correct": false,
+     "why": "Different costs actually make agreement harder."
+    }
+   ]
+  },
+  {
+   "id": "E-2.11-12",
+   "type": "mcq",
+   "prompt": "Why might a government prefer to regulate a natural monopoly rather than break it up?",
+   "options": [
+    {
+     "text": "Splitting it would lose economies of scale and duplicate costly networks, raising average costs",
+     "correct": true,
+     "why": "One firm can supply the market most cheaply."
+    },
+    {
+     "text": "Natural monopolies never make abnormal profits",
+     "correct": false,
+     "why": "They can, which is why they are regulated."
+    },
+    {
+     "text": "Breaking up firms is always illegal",
+     "correct": false,
+     "why": "Competition law can order break-ups."
+    },
+    {
+     "text": "Regulation has no costs",
+     "correct": false,
+     "why": "Regulators need information and can be captured."
+    }
+   ]
+  },
+  {
+   "id": "E-2.11-13",
+   "type": "classify",
+   "prompt": "Efficiency in the long run: is each statement true or false?",
+   "categories": [
+    {
+     "id": "t",
+     "label": "True"
+    },
+    {
+     "id": "f",
+     "label": "False"
+    }
+   ],
+   "statements": [
+    {
+     "text": "A perfectly competitive firm is allocatively efficient (P = MC)",
+     "cat": "t",
+     "why": ""
+    },
+    {
+     "text": "A monopolist sets P = MC",
+     "cat": "f",
+     "why": "It sets MC = MR, with P above MC."
+    },
+    {
+     "text": "A monopolistically competitive firm earns only normal profit in the long run",
+     "cat": "t",
+     "why": "Free entry."
+    },
+    {
+     "text": "A monopolistically competitive firm produces at minimum ATC",
+     "cat": "f",
+     "why": "Its downward-sloping demand touches ATC to the left of the minimum."
+    },
+    {
+     "text": "A perfectly competitive firm produces at minimum ATC",
+     "cat": "t",
+     "why": "Productive efficiency."
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-2.11-P1a",
+   "paper": "P1",
+   "kind": "p1a",
+   "marks": 10,
+   "minutes": 20,
+   "minWords": 250,
+   "diagram": true,
+   "title": "Paper 1 (a): why monopoly is a market failure",
+   "prompt": "Explain why a monopoly may lead to a misallocation of resources. [10]",
+   "keyTerms": [
+    "monopoly",
+    "barriers to entry",
+    "marginal revenue|MR",
+    "marginal cost|MC",
+    "profit maximis",
+    "allocative efficiency|allocatively",
+    "welfare loss|deadweight",
+    "price|output"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define monopoly and name barriers to entry."
+    },
+    {
+     "id": "diag",
+     "text": "My diagram shows D = AR, MR, MC (and ATC), Qm where MC = MR, Pm from demand, Qc where P = MC, and the welfare loss."
+    },
+    {
+     "id": "chain",
+     "text": "I explain why output is restricted and price raised (MR below AR, MC = MR)."
+    },
+    {
+     "id": "ae",
+     "text": "I explain allocative inefficiency: P > MC, units valued above cost not produced, welfare loss."
+    },
+    {
+     "id": "lr",
+     "text": "I explain why abnormal profit persists (barriers to entry)."
+    }
+   ],
+   "model": "A **monopoly** is a market with a single seller of a product with no close substitutes, protected by high **barriers to entry** such as economies of scale, patents or control of a network.\n\nBecause it is the only seller, the monopolist faces the downward-sloping market demand curve (D = AR). To sell an extra unit it must lower the price on all units, so **marginal revenue (MR) lies below AR**. A profit-maximising monopolist produces where **MC = MR**, at Qm in the diagram, and charges the highest price consumers will pay for that output, Pm, read from the demand curve. Price is above average cost, so it earns **abnormal profit**, and barriers to entry stop rivals from competing it away in the long run.\n\nA competitive market would produce where price equals marginal cost, at Qc, with a lower price. Society's resources are allocated efficiently when the value of the last unit to consumers (shown by price) equals the cost of producing it (MC). Under monopoly, at Qm price is **above** MC: consumers value additional units more than they cost to produce, yet these units between Qm and Qc are not produced. The monopolist therefore **under-allocates** resources to this good, and the area between the demand curve and MC from Qm to Qc is a **welfare loss** to society.\n\nIn addition, part of the consumer surplus that would exist at the competitive price is transferred to the firm as profit, and the monopolist is unlikely to produce at minimum average cost, so it is usually not productively efficient either. For these reasons monopoly is a form of market failure.",
+   "defineTerm": "monopoly",
+   "hl": true
+  },
+  {
+   "id": "E-2.11-P1b",
+   "paper": "P1",
+   "kind": "p1b",
+   "marks": 15,
+   "minutes": 30,
+   "minWords": 450,
+   "diagram": true,
+   "title": "Paper 1 (b): regulating market power",
+   "prompt": "Using real-world examples, evaluate the effectiveness of government policies to reduce the market power of firms. [15]",
+   "keyTerms": [
+    "competition law|anti-monopoly|antitrust",
+    "regulation|price cap",
+    "fines|fine",
+    "merger",
+    "nationalis",
+    "natural monopoly",
+    "economies of scale",
+    "welfare loss|allocative",
+    "however|on the other hand",
+    "in conclusion|overall"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define market power."
+    },
+    {
+     "id": "diag",
+     "text": "I use a monopoly diagram (welfare loss) and show how a policy changes the outcome."
+    },
+    {
+     "id": "pol",
+     "text": "I explain at least two policies (e.g. competition law and fines, price regulation, trade liberalisation, nationalisation)."
+    },
+    {
+     "id": "ex",
+     "text": "I use a real example with detail (e.g. Kazakhstan's competition agency, utility tariff regulation, an EU fine)."
+    },
+    {
+     "id": "eval",
+     "text": "I evaluate: information problems, regulatory capture, loss of economies of scale, incentives to innovate, short vs long run."
+    },
+    {
+     "id": "judge",
+     "text": "I reach a justified conclusion about which policy works best in which situation."
+    }
+   ],
+   "model": "**Market power** is a firm's ability to raise its price above marginal cost without losing all its customers. A monopolist restricts output to where MC = MR and charges a price above MC, creating a welfare loss. Governments use several policies to reduce this power.\n\n**Competition law and fines.** Most countries ban cartels and the abuse of a dominant position and can block mergers. In Kazakhstan, the Agency for Protection and Development of Competition investigates price-fixing and can impose fines. Where it works, the threat of fines deters collusion and keeps prices closer to competitive levels. However, cartels are secret and hard to prove, investigations take years, and fines are effective only if they are large compared with the profits gained. [In a real answer, give one specific, verified case with its figures.]\n\n**Price regulation of natural monopolies.** Where one firm can supply the whole market most cheaply, as with electricity grids or water networks, breaking it up would duplicate infrastructure and lose economies of scale. Instead the government sets a maximum tariff. In the monopoly diagram, a price cap set near the point where demand meets MC removes the incentive to restrict output, moving output towards the allocatively efficient level. Kazakhstan regulates tariffs for natural monopolies in this way. The difficulty is information: the regulator does not know the firm's true costs, and firms have an incentive to exaggerate them. Caps set too low reduce investment and quality, while caps set too high leave profits untouched. Regulators may also be 'captured' by the industry.\n\n**Trade liberalisation and lower barriers to entry.** Removing tariffs or licensing barriers exposes domestic firms to competition, lowering prices without the need for detailed regulation. This works for traded goods but not for local network monopolies, and foreign rivals may themselves be large firms.\n\n**Nationalisation** gives the state direct control of prices and output, but state firms may lack incentives to cut costs or innovate.\n\nFinally, some market power has benefits: abnormal profit can fund research and development, which is why patents deliberately create temporary monopolies.\n\n**In conclusion**, no single policy is effective everywhere. For natural monopolies, regulation is more effective than break-up, provided the regulator is independent and well informed. For other industries, strong competition law with large fines, combined with lower barriers to entry, is usually the most effective way to reduce market power, though its success depends on enforcement capacity.",
+   "defineTerm": "market power",
+   "hl": true
+  }
+ ]
+}

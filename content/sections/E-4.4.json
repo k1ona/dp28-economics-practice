@@ -1,0 +1,216 @@
+{
+ "id": "E-4.4",
+ "intro": "Trading blocs from preferential agreements to monetary unions, trade creation and diversion, and the EAEU.",
+ "misconception": {
+  "wrong": "A free trade area and a customs union are the same.",
+  "right": "A customs union adds a common external tariff against non-members; in a free trade area each member keeps its own tariffs."
+ },
+ "notes": [
+  {
+   "id": "forms",
+   "title": "Forms of economic integration",
+   "body": "**Economic integration** is the growing economic interdependence of countries, often through agreements that reduce trade barriers.\n\n- **Preferential trade agreement (PTA)**: lower (not zero) barriers on some goods between members.\n- **Bilateral / multilateral trade agreements**: between two / many countries.\n- **Free trade area (FTA)**: no trade barriers between members; each keeps its own barriers against non-members.\n- **Customs union**: an FTA **plus a common external tariff** against non-members.\n- **Common market**: a customs union **plus free movement of labour and capital**.\n- **Monetary union**: a common market **plus a common currency** and central bank (the eurozone).\n\nKazakhstan is a member of the **Eurasian Economic Union (EAEU)** with Russia, Belarus, Armenia and Kyrgyzstan (since 2015): a customs union with a common external tariff and the aim of a common market for goods, services, capital and labour."
+  },
+  {
+   "id": "trade",
+   "title": "Trade creation and trade diversion",
+   "body": "- **Trade creation**: when joining a trading bloc, production shifts from a **higher-cost** domestic producer to a **lower-cost** member country: efficiency improves.\n- **Trade diversion**: when the common external tariff makes a **low-cost non-member** dearer than a **higher-cost member**, imports switch to the member: efficiency worsens.\n\n**Benefits of trading blocs**: larger markets and economies of scale, more competition, more foreign direct investment, political cooperation, greater bargaining power in trade negotiations.\n\n**Costs**: trade diversion; loss of sovereignty over trade policy; possible loss of tariff revenue; some industries lose to competition from members; for monetary union, loss of independent monetary and exchange-rate policy."
+  },
+  {
+   "id": "monetary",
+   "title": "Monetary union: benefits and costs",
+   "body": "**Benefits**: no exchange-rate risk or currency conversion costs between members, price transparency, more trade and investment, lower interest rates for some members.\n\n**Costs**: one interest rate for all members, even if their economies are in different situations; no exchange-rate adjustment to restore competitiveness; national fiscal policy may be constrained by union rules (as the euro-area debt crisis after 2010 showed)."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Economic integration",
+   "def": "The process by which economies become more interdependent, often through agreements that reduce trade barriers."
+  },
+  {
+   "term": "Trading bloc",
+   "def": "A group of countries that agree to reduce or remove trade barriers among themselves."
+  },
+  {
+   "term": "Preferential trade agreement",
+   "def": "An agreement giving lower trade barriers on certain goods to member countries."
+  },
+  {
+   "term": "Free trade area",
+   "def": "A group of countries with no trade barriers between them, each keeping its own barriers against non-members."
+  },
+  {
+   "term": "Customs union",
+   "def": "A free trade area with a common external tariff against non-members."
+  },
+  {
+   "term": "Common market",
+   "def": "A customs union with free movement of labour and capital between members."
+  },
+  {
+   "term": "Monetary union",
+   "def": "A common market with a single currency and a common central bank."
+  },
+  {
+   "term": "Trade creation",
+   "def": "A shift of production from a higher-cost producer to a lower-cost member of a trading bloc."
+  },
+  {
+   "term": "Trade diversion",
+   "def": "A shift of imports from a lower-cost non-member to a higher-cost member of a trading bloc."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-4.4-01",
+   "type": "match",
+   "prompt": "Match each form of integration with what it adds.",
+   "pairs": [
+    {
+     "left": "Free trade area",
+     "right": "No barriers between members; own barriers to outsiders"
+    },
+    {
+     "left": "Customs union",
+     "right": "Common external tariff"
+    },
+    {
+     "left": "Common market",
+     "right": "Free movement of labour and capital"
+    },
+    {
+     "left": "Monetary union",
+     "right": "A single currency and central bank"
+    }
+   ]
+  },
+  {
+   "id": "E-4.4-02",
+   "type": "classify",
+   "prompt": "Trade creation or trade diversion?",
+   "categories": [
+    {
+     "id": "c",
+     "label": "Trade creation"
+    },
+    {
+     "id": "d",
+     "label": "Trade diversion"
+    }
+   ],
+   "statements": [
+    {
+     "text": "After joining a bloc, a country buys from a cheaper member instead of its own high-cost producers",
+     "cat": "c",
+     "why": ""
+    },
+    {
+     "text": "A common external tariff makes a cheap non-member's goods dearer than a member's, so imports switch to the member",
+     "cat": "d",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.4-03",
+   "type": "mcq",
+   "prompt": "Which describes the Eurasian Economic Union (EAEU), of which Kazakhstan is a member?",
+   "options": [
+    {
+     "text": "A customs union with a common external tariff, aiming for a common market",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "A monetary union with a single currency",
+     "correct": false,
+     "why": "Members keep their own currencies."
+    },
+    {
+     "text": "A simple preferential trade agreement",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Not a trading bloc",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.4-04",
+   "type": "multi",
+   "prompt": "Which are costs of joining a monetary union? Choose all that apply.",
+   "options": [
+    {
+     "text": "Loss of independent interest-rate policy",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "No exchange-rate adjustment to restore competitiveness",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Higher currency conversion costs between members",
+     "correct": false,
+     "why": "They disappear."
+    },
+    {
+     "text": "Possible limits on national budget deficits",
+     "correct": true,
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-4.4-P1a",
+   "paper": "P1",
+   "kind": "p1a",
+   "marks": 10,
+   "minutes": 20,
+   "minWords": 250,
+   "diagram": false,
+   "title": "Paper 1 (a): trading blocs",
+   "prompt": "Explain the difference between trade creation and trade diversion when a country joins a customs union. [10]",
+   "keyTerms": [
+    "customs union",
+    "common external tariff",
+    "trade creation",
+    "trade diversion",
+    "lower-cost|higher-cost",
+    "efficien",
+    "tariff",
+    "world price"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define a customs union."
+    },
+    {
+     "id": "tc",
+     "text": "I explain trade creation with an example."
+    },
+    {
+     "id": "td",
+     "text": "I explain trade diversion with an example."
+    },
+    {
+     "id": "eff",
+     "text": "I explain the efficiency effect of each (gain vs loss)."
+    },
+    {
+     "id": "diag",
+     "text": "I use a diagram or clear numerical example."
+    }
+   ],
+   "model": "A **customs union** is a group of countries that remove trade barriers between themselves and apply a **common external tariff** on imports from non-members.\n\n**Trade creation** occurs when joining the union shifts production from a higher-cost producer to a lower-cost one. Suppose (hypothetical data) a country produces cars at $20,000 and charged a $6,000 tariff on cars from a neighbour that produces them at $16,000, so the imported car cost $22,000 and domestic producers kept the market. When both join the union, the tariff disappears and buyers switch to the neighbour's $16,000 cars. Resources are now used more efficiently, consumers pay less and consumption rises. This improves welfare.\n\n**Trade diversion** occurs when the common external tariff causes imports to switch from a low-cost non-member to a higher-cost member. Suppose the country previously imported a good from a non-member at $10 plus a $2 tariff ($12), cheaper than a future partner's $11.50 plus tariff ($13.50). After joining, the partner's good enters tariff-free at $11.50, while the non-member now faces a common external tariff of $3, making its good $13. Imports switch to the partner, whose production cost ($11.50) is higher than the non-member's ($10). World resources are used less efficiently, and the government also loses tariff revenue.\n\nWhether joining a customs union raises welfare overall therefore depends on whether trade creation outweighs trade diversion.",
+   "defineTerm": "customs union"
+  }
+ ]
+}

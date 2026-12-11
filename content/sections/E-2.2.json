@@ -1,0 +1,329 @@
+{
+ "id": "E-2.2",
+ "intro": "What determines how much firms produce, and the difference between a movement along and a shift of the supply curve.",
+ "misconception": {
+  "wrong": "When price rises, supply increases (the supply curve shifts right).",
+  "right": "A higher price increases quantity supplied: a movement along the curve. Supply shifts only when costs, technology or other non-price factors change."
+ },
+ "notes": [
+  {
+   "id": "law",
+   "title": "The law of supply",
+   "body": "**Supply** is the quantity of a good that firms are **willing and able** to produce at different prices, over a period of time, ceteris paribus.\n\nThe **law of supply**: as price rises, quantity supplied rises, ceteris paribus. The supply curve slopes **upward**, because a higher price makes it profitable to produce more, and to cover the higher costs of extra output.\n\n**Market supply** is the horizontal sum of all firms' supply."
+  },
+  {
+   "id": "move",
+   "title": "Movements along vs shifts of the supply curve",
+   "body": "- A change in the **good's own price** → **movement along** supply (change in **quantity supplied**).\n- A change in **any other factor** → **shift** of supply (change in **supply**).",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity supplied",
+     "yLabel": "Price",
+     "title": "A shift of the supply curve: a change in a non-price determinant",
+     "lines": [
+      {
+       "id": "S1",
+       "label": "S1",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         11.25,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "S2",
+       "label": "S2",
+       "color": "s",
+       "pts": [
+        [
+         1.25,
+         0
+        ],
+        [
+         12,
+         8.6
+        ]
+       ],
+       "dash": true
+      }
+     ],
+     "points": [
+      {
+       "x": 5,
+       "y": 5,
+       "xTick": "Q1",
+       "yTick": "P1"
+      },
+      {
+       "x": 7.5,
+       "y": 5,
+       "xTick": "Q2"
+      }
+     ],
+     "marks": [
+      {
+       "x": 7.4,
+       "y": 3.0,
+       "text": "→ increase in supply"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "det",
+   "title": "Non-price determinants of supply",
+   "body": "- **Costs of factors of production** (wages, raw materials, energy): higher costs → supply falls (shift left).\n- **Technology**: better technology lowers costs → supply rises.\n- **Prices of related goods**: in **competitive supply** (a farmer can grow wheat or barley), a rise in the price of barley lowers the supply of wheat; in **joint supply** (beef and leather), more beef means more leather.\n- **Expectations** of future prices.\n- **Indirect taxes** (supply falls) and **subsidies** (supply rises): see 2.7.\n- **Government regulations**.\n- **Supply shocks**: weather, natural disasters, war.\n- **Number of firms** in the market."
+  },
+  {
+   "id": "hl",
+   "hl": true,
+   "title": "HL: why the supply curve slopes up",
+   "body": "In the **short run**, a firm has at least one fixed factor (its factory). Adding more of a variable factor (workers) to a fixed factor eventually gives smaller and smaller additions to output: the **law of diminishing marginal returns**. So each extra unit costs more to make: **increasing marginal costs**. Firms will supply more only at a higher price that covers the higher marginal cost, which is why the supply curve slopes upward."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Supply",
+   "def": "The quantity of a good firms are willing and able to produce at different prices over a period of time, ceteris paribus."
+  },
+  {
+   "term": "Law of supply",
+   "def": "Quantity supplied varies directly with price, ceteris paribus."
+  },
+  {
+   "term": "Joint supply",
+   "def": "Two goods produced together, so producing more of one means more of the other (beef and leather)."
+  },
+  {
+   "term": "Competitive supply",
+   "def": "Goods that compete for the same resources, so producing more of one means less of the other."
+  },
+  {
+   "term": "Supply shock",
+   "def": "An unexpected event, such as bad weather, that suddenly changes supply."
+  },
+  {
+   "term": "Law of diminishing marginal returns",
+   "def": "As more of a variable factor is added to a fixed factor, the extra output from each additional unit eventually falls.",
+   "hl": true
+  }
+ ],
+ "items": [
+  {
+   "id": "E-2.2-01",
+   "type": "shift",
+   "prompt": "What happens in this market? Choose, then watch the diagram.",
+   "event": "Wages of factory workers in the textile industry rise. Think about the market for clothing.",
+   "market": {
+    "a": 8,
+    "b": 0.8,
+    "c": 2,
+    "d": 0.8,
+    "w": 10,
+    "h": 10
+   },
+   "answer": {
+    "curve": "S",
+    "dir": "left"
+   },
+   "explanation": "Higher costs of production reduce supply at every price: supply shifts left.",
+   "by": 1.6
+  },
+  {
+   "id": "E-2.2-02",
+   "type": "shift",
+   "prompt": "What happens in this market? Choose, then watch the diagram.",
+   "event": "New irrigation technology raises wheat yields. Think about the market for wheat.",
+   "market": {
+    "a": 8,
+    "b": 0.8,
+    "c": 2,
+    "d": 0.8,
+    "w": 10,
+    "h": 10
+   },
+   "answer": {
+    "curve": "S",
+    "dir": "right"
+   },
+   "explanation": "Better technology lowers costs per unit, so supply shifts right.",
+   "by": 1.6
+  },
+  {
+   "id": "E-2.2-03",
+   "type": "shift",
+   "prompt": "What happens in this market? Choose, then watch the diagram.",
+   "event": "The price of apples rises. Think about the market for apples.",
+   "market": {
+    "a": 8,
+    "b": 0.8,
+    "c": 2,
+    "d": 0.8,
+    "w": 10,
+    "h": 10
+   },
+   "answer": {
+    "curve": "none",
+    "dir": null
+   },
+   "explanation": "Own price → movement along the supply curve (quantity supplied rises), not a shift.",
+   "by": 1.6
+  },
+  {
+   "id": "E-2.2-04",
+   "type": "shift",
+   "prompt": "What happens in this market? Choose, then watch the diagram.",
+   "event": "A drought destroys a large part of the harvest. Think about the market for potatoes.",
+   "market": {
+    "a": 8,
+    "b": 0.8,
+    "c": 2,
+    "d": 0.8,
+    "w": 10,
+    "h": 10
+   },
+   "answer": {
+    "curve": "S",
+    "dir": "left"
+   },
+   "explanation": "A negative supply shock: supply shifts left.",
+   "by": 1.6
+  },
+  {
+   "id": "E-2.2-05",
+   "type": "classify",
+   "prompt": "Does each event increase or decrease the supply of beef?",
+   "categories": [
+    {
+     "id": "inc",
+     "label": "Supply increases"
+    },
+    {
+     "id": "dec",
+     "label": "Supply decreases"
+    }
+   ],
+   "statements": [
+    {
+     "text": "The price of cattle feed falls",
+     "cat": "inc",
+     "why": "Lower costs."
+    },
+    {
+     "text": "A new tax is placed on beef producers",
+     "cat": "dec",
+     "why": "A tax acts like a higher cost."
+    },
+    {
+     "text": "The government gives cattle farmers a subsidy",
+     "cat": "inc",
+     "why": "A subsidy lowers costs."
+    },
+    {
+     "text": "A disease kills a large share of cattle",
+     "cat": "dec",
+     "why": "A supply shock."
+    },
+    {
+     "text": "New firms enter the beef industry",
+     "cat": "inc",
+     "why": "More producers."
+    }
+   ]
+  },
+  {
+   "id": "E-2.2-06",
+   "type": "mcq",
+   "prompt": "Beef and leather are in joint supply. If demand for beef rises, the supply of leather will:",
+   "options": [
+    {
+     "text": "Increase",
+     "correct": true,
+     "why": "Producing more beef automatically produces more hides."
+    },
+    {
+     "text": "Decrease",
+     "correct": false,
+     "why": "That would be competitive supply."
+    },
+    {
+     "text": "Not change",
+     "correct": false,
+     "why": "They are produced together."
+    },
+    {
+     "text": "Become perfectly inelastic",
+     "correct": false,
+     "why": "Not related."
+    }
+   ]
+  },
+  {
+   "id": "E-2.2-07",
+   "type": "mcq",
+   "prompt": "Why do marginal costs rise in the short run?",
+   "options": [
+    {
+     "text": "Diminishing marginal returns: extra workers added to fixed capital add less and less output",
+     "correct": true,
+     "why": "So each extra unit costs more."
+    },
+    {
+     "text": "Because firms always pay higher wages to new workers",
+     "correct": false,
+     "why": "Not the reason in the theory."
+    },
+    {
+     "text": "Because demand rises",
+     "correct": false,
+     "why": "Costs come from production."
+    },
+    {
+     "text": "Because all factors are variable in the short run",
+     "correct": false,
+     "why": "In the short run at least one factor is fixed."
+    }
+   ],
+   "hl": true
+  },
+  {
+   "id": "E-2.2-08",
+   "type": "numeric",
+   "prompt": "Supply is **Qs = {c} + {d}P**. Calculate the quantity supplied when P = {p}.",
+   "params": {
+    "c": [
+     -30,
+     10,
+     10
+    ],
+    "d": [
+     2,
+     8,
+     1
+    ],
+    "p": [
+     5,
+     15,
+     1
+    ]
+   },
+   "solution": "Qs = {c} + {d} × {p} = **{=c+d*p|0}**.",
+   "hypothetical": true,
+   "require": [
+    "c + d*p > 0"
+   ],
+   "answer": "c + d*p",
+   "dp": 0
+  }
+ ],
+ "exam": []
+}
