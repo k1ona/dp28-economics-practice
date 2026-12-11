@@ -1,0 +1,763 @@
+{
+ "id": "E-2.3",
+ "intro": "How demand and supply set the market price, how the price mechanism allocates resources, and why the competitive equilibrium is allocatively efficient. HL adds surplus calculations.",
+ "misconception": {
+  "wrong": "When demand increases, the price rises, so supply increases too (the supply curve shifts).",
+  "right": "When demand shifts, the price change causes a movement along the supply curve. Supply itself has not changed."
+ },
+ "notes": [
+  {
+   "id": "eq",
+   "title": "Market equilibrium",
+   "body": "**Equilibrium** is where quantity demanded equals quantity supplied: there is no tendency for the price to change.\n\n- Above Pe, quantity supplied exceeds quantity demanded: **excess supply** (surplus). Firms cut prices to sell stock, and price falls back to Pe.\n- Below Pe, quantity demanded exceeds quantity supplied: **excess demand** (shortage). Buyers compete and price rises to Pe.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity",
+     "yLabel": "Price",
+     "title": "Equilibrium, excess demand and excess supply",
+     "lines": [
+      {
+       "id": "D",
+       "label": "D",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "S",
+       "label": "S",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      },
+      {
+       "id": "ph",
+       "label": "",
+       "color": "m",
+       "pts": [
+        [
+         0,
+         7
+        ],
+        [
+         9.5,
+         7
+        ]
+       ],
+       "dash": true
+      },
+      {
+       "id": "pl",
+       "label": "",
+       "color": "m",
+       "pts": [
+        [
+         0,
+         3
+        ],
+        [
+         9.5,
+         3
+        ]
+       ],
+       "dash": true
+      }
+     ],
+     "points": [
+      {
+       "x": 5,
+       "y": 5,
+       "xTick": "Qe",
+       "yTick": "Pe"
+      }
+     ],
+     "ticks": {
+      "y": [
+       {
+        "v": 7,
+        "label": "P high"
+       },
+       {
+        "v": 3,
+        "label": "P low"
+       }
+      ]
+     },
+     "marks": [
+      {
+       "x": 5,
+       "y": 7.35,
+       "text": "excess supply"
+      },
+      {
+       "x": 5,
+       "y": 2.4,
+       "text": "excess demand"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "change",
+   "title": "Changes in equilibrium",
+   "body": "A shift in demand or supply creates excess demand or supply at the old price, and the price moves to a new equilibrium. Four basic cases:\n\n- Demand rises → P rises, Q rises. Demand falls → P falls, Q falls.\n- Supply rises → P falls, Q rises. Supply falls → P rises, Q falls.\n\nAlways say which curve shifts, why, and then trace the movement along the *other* curve."
+  },
+  {
+   "id": "pm",
+   "title": "The price mechanism: signal, incentive, rationing",
+   "body": "Prices allocate resources without central planning:\n\n- **Signalling**: a rising price tells producers that consumers want more and tells consumers the good has become scarcer.\n- **Incentive**: a higher price gives producers a reason (more profit) to produce more, and consumers a reason to buy less.\n- **Rationing**: when a good becomes scarcer, a higher price rations it to those most willing and able to pay.\n\nThis is how the market answers the basic economic questions (what, how, for whom)."
+  },
+  {
+   "id": "surplus",
+   "title": "Consumer surplus, producer surplus and allocative efficiency",
+   "body": "- **Consumer surplus (CS)**: the difference between what consumers are willing to pay (the demand curve) and what they actually pay (the price). The area under demand and above price.\n- **Producer surplus (PS)**: the difference between the price producers receive and the lowest price they would accept (the supply curve). The area above supply and below price.\n- **Social (community) surplus** = CS + PS.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity",
+     "yLabel": "Price",
+     "title": "Consumer surplus (CS) and producer surplus (PS) at equilibrium",
+     "lines": [
+      {
+       "id": "D",
+       "label": "D = MB",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "S",
+       "label": "S = MC",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 5,
+       "y": 5,
+       "xTick": "Qe",
+       "yTick": "Pe"
+      }
+     ],
+     "regions": [
+      {
+       "id": "CS",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         0,
+         5
+        ],
+        [
+         5,
+         5
+        ]
+       ],
+       "shade": true,
+       "fill": "c",
+       "tag": "CS"
+      },
+      {
+       "id": "PS",
+       "pts": [
+        [
+         0,
+         5
+        ],
+        [
+         0,
+         1
+        ],
+        [
+         5,
+         5
+        ]
+       ],
+       "shade": true,
+       "fill": "a",
+       "tag": "PS"
+      }
+     ]
+    }
+   ],
+   "after": "The demand curve shows **marginal benefit (MB)** and, with no externalities, the supply curve shows **marginal cost (MC)**. At equilibrium MB = MC, social surplus is **maximised** and resources are allocated efficiently: **allocative efficiency**. Producing more or less than Qe would reduce social surplus."
+  },
+  {
+   "id": "calc",
+   "hl": true,
+   "title": "HL: calculating CS and PS",
+   "body": "Both are triangles at equilibrium: area = ½ × base × height.\n\n**Worked example (Hypothetical data)**: Qd = 100 − 2P and Qs = −20 + 4P.\nEquilibrium: 100 − 2P = −20 + 4P → P = 20, Q = 60.\nDemand meets the price axis where Qd = 0: P = 50. Supply meets it where Qs = 0: P = 5.\nCS = ½ × 60 × (50 − 20) = **900**. PS = ½ × 60 × (20 − 5) = **450**. Social surplus = 1,350."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Equilibrium",
+   "def": "The price and quantity at which quantity demanded equals quantity supplied, with no tendency to change."
+  },
+  {
+   "term": "Excess demand (shortage)",
+   "def": "Quantity demanded is greater than quantity supplied at the current price."
+  },
+  {
+   "term": "Excess supply (surplus)",
+   "def": "Quantity supplied is greater than quantity demanded at the current price."
+  },
+  {
+   "term": "Price mechanism",
+   "def": "The way prices signal, give incentives and ration, allocating resources through markets."
+  },
+  {
+   "term": "Consumer surplus",
+   "def": "The difference between what consumers are willing to pay and what they actually pay."
+  },
+  {
+   "term": "Producer surplus",
+   "def": "The difference between the price producers receive and the lowest price they would accept."
+  },
+  {
+   "term": "Social (community) surplus",
+   "def": "Consumer surplus plus producer surplus."
+  },
+  {
+   "term": "Allocative efficiency",
+   "def": "Output where marginal benefit equals marginal cost, so social surplus is maximised."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-2.3-01",
+   "type": "mcq",
+   "prompt": "At a price above equilibrium, there is:",
+   "options": [
+    {
+     "text": "Excess supply, so the price tends to fall",
+     "correct": true,
+     "why": "Firms cannot sell all they produce and cut prices."
+    },
+    {
+     "text": "Excess demand, so the price tends to rise",
+     "correct": false,
+     "why": "That is below equilibrium."
+    },
+    {
+     "text": "No pressure on price",
+     "correct": false,
+     "why": "Only at equilibrium."
+    },
+    {
+     "text": "A shift of demand to the left",
+     "correct": false,
+     "why": "Price changes cause movements, not shifts."
+    }
+   ]
+  },
+  {
+   "id": "E-2.3-02",
+   "type": "classify",
+   "prompt": "What happens to the equilibrium price and quantity?",
+   "categories": [
+    {
+     "id": "pu_qu",
+     "label": "P up, Q up"
+    },
+    {
+     "id": "pd_qd",
+     "label": "P down, Q down"
+    },
+    {
+     "id": "pd_qu",
+     "label": "P down, Q up"
+    },
+    {
+     "id": "pu_qd",
+     "label": "P up, Q down"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Demand rises",
+     "cat": "pu_qu",
+     "why": "Excess demand at the old price pushes price up; quantity supplied rises along S."
+    },
+    {
+     "text": "Supply rises",
+     "cat": "pd_qu",
+     "why": "Excess supply at the old price pushes price down; quantity demanded rises along D."
+    },
+    {
+     "text": "Demand falls",
+     "cat": "pd_qd",
+     "why": "Excess supply at the old price."
+    },
+    {
+     "text": "Supply falls",
+     "cat": "pu_qd",
+     "why": "Excess demand at the old price."
+    }
+   ]
+  },
+  {
+   "id": "E-2.3-03",
+   "type": "shift",
+   "prompt": "What happens in this market? Choose, then watch the diagram.",
+   "event": "A popular film makes cycling fashionable. Think about the market for bicycles. (Watch what happens to price and quantity.)",
+   "market": {
+    "a": 8,
+    "b": 0.8,
+    "c": 2,
+    "d": 0.8,
+    "w": 10,
+    "h": 10
+   },
+   "answer": {
+    "curve": "D",
+    "dir": "right"
+   },
+   "explanation": "Tastes change, demand shifts right: the new equilibrium has a higher price and quantity.",
+   "by": 1.6
+  },
+  {
+   "id": "E-2.3-04",
+   "type": "match",
+   "prompt": "Match each function of the price mechanism to an example.",
+   "pairs": [
+    {
+     "left": "Signalling",
+     "right": "Rising flour prices tell bakers that wheat has become scarcer"
+    },
+    {
+     "left": "Incentive",
+     "right": "Higher cotton prices encourage farmers to plant more cotton"
+    },
+    {
+     "left": "Rationing",
+     "right": "High concert ticket prices limit tickets to those most willing to pay"
+    }
+   ]
+  },
+  {
+   "id": "E-2.3-05",
+   "type": "area",
+   "prompt": "Click the area that shows **consumer surplus**.",
+   "diagram": {
+    "w": 10,
+    "h": 10,
+    "xLabel": "Quantity",
+    "yLabel": "Price",
+    "title": "A market in equilibrium",
+    "lines": [
+     {
+      "id": "D",
+      "label": "D",
+      "color": "d",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        11.25,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "S",
+      "label": "S",
+      "color": "s",
+      "pts": [
+       [
+        0,
+        1
+       ],
+       [
+        12,
+        10.6
+       ]
+      ]
+     }
+    ],
+    "points": [
+     {
+      "x": 5,
+      "y": 5,
+      "xTick": "Qe",
+      "yTick": "Pe"
+     }
+    ],
+    "regions": [
+     {
+      "id": "A",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        0,
+        5
+       ],
+       [
+        5,
+        5
+       ]
+      ],
+      "tag": "A"
+     },
+     {
+      "id": "B",
+      "pts": [
+       [
+        0,
+        5
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        5,
+        5
+       ]
+      ],
+      "tag": "B"
+     },
+     {
+      "id": "C",
+      "pts": [
+       [
+        5,
+        5
+       ],
+       [
+        8,
+        2.6
+       ],
+       [
+        8,
+        7.4
+       ]
+      ],
+      "tag": "C"
+     }
+    ]
+   },
+   "answer": [
+    "A"
+   ],
+   "explanation": "Consumer surplus is the area below demand (what consumers are willing to pay) and above the price they pay: triangle A."
+  },
+  {
+   "id": "E-2.3-06",
+   "type": "area",
+   "prompt": "Click the area that shows **producer surplus**.",
+   "diagram": {
+    "w": 10,
+    "h": 10,
+    "xLabel": "Quantity",
+    "yLabel": "Price",
+    "title": "A market in equilibrium",
+    "lines": [
+     {
+      "id": "D",
+      "label": "D",
+      "color": "d",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        11.25,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "S",
+      "label": "S",
+      "color": "s",
+      "pts": [
+       [
+        0,
+        1
+       ],
+       [
+        12,
+        10.6
+       ]
+      ]
+     }
+    ],
+    "points": [
+     {
+      "x": 5,
+      "y": 5,
+      "xTick": "Qe",
+      "yTick": "Pe"
+     }
+    ],
+    "regions": [
+     {
+      "id": "A",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        0,
+        5
+       ],
+       [
+        5,
+        5
+       ]
+      ],
+      "tag": "A"
+     },
+     {
+      "id": "B",
+      "pts": [
+       [
+        0,
+        5
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        5,
+        5
+       ]
+      ],
+      "tag": "B"
+     },
+     {
+      "id": "C",
+      "pts": [
+       [
+        5,
+        5
+       ],
+       [
+        8,
+        2.6
+       ],
+       [
+        8,
+        7.4
+       ]
+      ],
+      "tag": "C"
+     }
+    ]
+   },
+   "answer": [
+    "B"
+   ],
+   "explanation": "Producer surplus is the area above supply (the lowest price producers would accept) and below the price: triangle B."
+  },
+  {
+   "id": "E-2.3-07",
+   "type": "mcq",
+   "prompt": "Why is social surplus maximised at the competitive equilibrium (with no externalities)?",
+   "options": [
+    {
+     "text": "Because marginal benefit equals marginal cost at Qe",
+     "correct": true,
+     "why": "Each unit up to Qe adds more benefit than cost; units beyond cost more than they are worth."
+    },
+    {
+     "text": "Because consumer surplus is largest there",
+     "correct": false,
+     "why": "Consumer surplus alone would be larger at a lower price."
+    },
+    {
+     "text": "Because firms earn the highest possible profit there",
+     "correct": false,
+     "why": "A monopolist would restrict output for higher profit."
+    },
+    {
+     "text": "Because price is lowest there",
+     "correct": false,
+     "why": "Not true."
+    }
+   ]
+  },
+  {
+   "id": "E-2.3-08",
+   "type": "numeric",
+   "prompt": "Demand: **Qd = {a} − {b}P**. Supply: **Qs = {c} + {d}P**.",
+   "params": {
+    "a": [
+     80,
+     160,
+     10
+    ],
+    "b": [
+     1,
+     4,
+     1
+    ],
+    "c": [
+     -30,
+     0,
+     10
+    ],
+    "d": [
+     1,
+     5,
+     1
+    ]
+   },
+   "solution": "Set Qd = Qs: {a} − {b}P = {c} + {d}P → {=a-c} = {=b+d}P → **P = {=pe}**. Q = {a} − {b} × {=pe} = **{=qe}**.",
+   "hypothetical": true,
+   "derive": {
+    "pe": "(a - c)/(b + d)",
+    "qe": "a - b*(a - c)/(b + d)"
+   },
+   "parts": [
+    {
+     "label": "Equilibrium price",
+     "answer": "pe"
+    },
+    {
+     "label": "Equilibrium quantity",
+     "answer": "qe"
+    }
+   ]
+  },
+  {
+   "id": "E-2.3-09",
+   "type": "numeric",
+   "prompt": "Demand: **Qd = {a} − {b}P**. Supply: **Qs = {c} + {d}P**. Calculate consumer and producer surplus at equilibrium.",
+   "params": {
+    "a": [
+     80,
+     160,
+     10
+    ],
+    "b": [
+     1,
+     4,
+     1
+    ],
+    "c": [
+     -30,
+     -10,
+     10
+    ],
+    "d": [
+     1,
+     5,
+     1
+    ]
+   },
+   "solution": "Equilibrium: P = {=pe}, Q = {=qe}. Demand meets the price axis at P = {a} ÷ {b} = {=pmax}; supply at P = {=pmin}. CS = ½ × {=qe} × ({=pmax} − {=pe}) = **{=0.5*qe*(pmax-pe)}**. PS = ½ × {=qe} × ({=pe} − {=pmin}) = **{=0.5*qe*(pe-pmin)}**.",
+   "hypothetical": true,
+   "derive": {
+    "pe": "(a - c)/(b + d)",
+    "qe": "a - b*(a - c)/(b + d)",
+    "pmax": "a/b",
+    "pmin": "-c/d"
+   },
+   "parts": [
+    {
+     "label": "Consumer surplus",
+     "answer": "0.5*qe*(pmax - pe)"
+    },
+    {
+     "label": "Producer surplus",
+     "answer": "0.5*qe*(pe - pmin)"
+    }
+   ],
+   "hl": true
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-2.3-P1a",
+   "paper": "P1",
+   "kind": "p1a",
+   "marks": 10,
+   "minutes": 20,
+   "minWords": 250,
+   "diagram": true,
+   "title": "Paper 1 (a): the price mechanism",
+   "prompt": "Using a diagram, explain how the price mechanism allocates resources when demand for a good increases. [10]",
+   "keyTerms": [
+    "price mechanism",
+    "demand",
+    "excess demand|shortage",
+    "signal|signalling",
+    "incentive",
+    "rationing|ration",
+    "equilibrium",
+    "resources|allocation|allocate"
+   ],
+   "defineTerm": "price mechanism",
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define the price mechanism (and equilibrium)."
+    },
+    {
+     "id": "diag",
+     "text": "My diagram shows D shifting right, excess demand at the old price, and the new equilibrium (higher P and Q)."
+    },
+    {
+     "id": "three",
+     "text": "I explain all three functions: signalling, incentive and rationing, in this example."
+    },
+    {
+     "id": "res",
+     "text": "I explain how resources move into producing this good."
+    }
+   ],
+   "model": "The **price mechanism** is the system in which the forces of demand and supply determine prices, and those prices allocate resources between different uses. **Equilibrium** is where quantity demanded equals quantity supplied.\n\nSuppose tastes change and consumers want more electric scooters. In the diagram, demand shifts right from D1 to D2. At the original price P1, quantity demanded is now greater than quantity supplied: there is **excess demand**. Buyers compete for the limited scooters, and the price rises.\n\nThe rising price performs three functions. First, it is a **signal**: it tells producers that consumers value scooters more than before, and tells consumers that scooters have become scarcer. Second, it is an **incentive**: at the higher price, producing scooters is more profitable, so existing firms expand output and new firms may enter, a movement up the supply curve. At the same time the higher price gives consumers an incentive to economise, a movement up along D2. Third, the price **rations** the scooters: they go to the consumers who are most willing and able to pay.\n\nThe price keeps rising until the excess demand is removed at the new equilibrium P2 and Q2, where quantity demanded again equals quantity supplied. Both price and quantity are higher than before.\n\nIn this way, without any central decision, more labour, capital and materials are drawn into scooter production and away from goods consumers now value less. The price mechanism has reallocated resources to reflect consumers' preferences."
+  }
+ ]
+}

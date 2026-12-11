@@ -1,0 +1,1011 @@
+{
+ "id": "E-4.2",
+ "intro": "Tariffs, quotas, subsidies and administrative barriers, and their effects on stakeholders (HL calculations).",
+ "misconception": {
+  "wrong": "Tariffs are paid by foreign countries.",
+  "right": "Tariffs are paid when goods enter the country, and much of the cost falls on domestic consumers and firms through higher prices."
+ },
+ "notes": [
+  {
+   "id": "types",
+   "title": "Types of trade protection",
+   "body": "**Trade protection** means government restrictions on the free flow of international trade, usually to protect domestic producers.\n\n- **Tariff**: a tax on imported goods.\n- **Import quota**: a legal limit on the quantity of a good that can be imported.\n- **Production subsidy**: a payment to domestic producers that lowers their costs so they can compete with imports (or export subsidies).\n- **Administrative barriers**: complex customs procedures, strict health, safety or environmental standards, licensing requirements, used to make importing harder.\n- **Voluntary export restraints** and embargoes are other forms."
+  },
+  {
+   "id": "free",
+   "title": "The starting point: free trade",
+   "body": "With free trade a small country can buy unlimited quantities at the world price Pw.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity",
+     "yLabel": "Price",
+     "title": "Free trade: at the world price Pw, domestic producers supply Q1, consumers buy Q2, and Q2 − Q1 is imported",
+     "lines": [
+      {
+       "id": "D",
+       "label": "Dd",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "S",
+       "label": "Sd",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      },
+      {
+       "id": "Pw",
+       "label": "Pw (world supply)",
+       "color": "x",
+       "pts": [
+        [
+         0,
+         3
+        ],
+        [
+         10,
+         3
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 2.5,
+       "y": 3,
+       "xTick": "Q1",
+       "yTick": "Pw"
+      },
+      {
+       "x": 7.5,
+       "y": 3,
+       "xTick": "Q2"
+      }
+     ],
+     "marks": [
+      {
+       "x": 5,
+       "y": 2.4,
+       "text": "imports"
+      }
+     ],
+     "alt": "Free trade: at the world price Pw, domestic producers supply Q1, consumers buy Q2, and Q2 − Q1 is imported"
+    }
+   ]
+  },
+  {
+   "id": "tariff",
+   "title": "Tariffs",
+   "body": "A tariff raises the domestic price from Pw to Pw + t. Effects:\n\n- **Domestic producers**: produce more (Q1 → Q3), earn more; **producer surplus rises**.\n- **Consumers**: pay a higher price and buy less (Q2 → Q4); **consumer surplus falls**.\n- **Imports** fall from (Q2 − Q1) to (Q4 − Q3).\n- **Government** gains **tariff revenue** = tariff × imports.\n- **Foreign producers** sell less.\n- **Welfare loss** (two triangles): an inefficient expansion of high-cost domestic production, and lost consumption.\n- Possible **retaliation** by other countries.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity",
+     "yLabel": "Price",
+     "title": "A tariff raises the domestic price from Pw to Pw + t: domestic output rises, consumption and imports fall",
+     "lines": [
+      {
+       "id": "D",
+       "label": "Dd",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "S",
+       "label": "Sd",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      },
+      {
+       "id": "Pw",
+       "label": "Pw",
+       "color": "x",
+       "pts": [
+        [
+         0,
+         3
+        ],
+        [
+         10,
+         3
+        ]
+       ]
+      },
+      {
+       "id": "Pt",
+       "label": "Pw + tariff",
+       "color": "x",
+       "pts": [
+        [
+         0,
+         4
+        ],
+        [
+         10,
+         4
+        ]
+       ],
+       "dash": true
+      }
+     ],
+     "points": [
+      {
+       "x": 2.5,
+       "y": 3,
+       "xTick": "Q1",
+       "yTick": "Pw"
+      },
+      {
+       "x": 3.75,
+       "y": 4,
+       "xTick": "Q3",
+       "yTick": "Pw+t"
+      },
+      {
+       "x": 6.25,
+       "y": 4,
+       "xTick": "Q4"
+      },
+      {
+       "x": 7.5,
+       "y": 3,
+       "xTick": "Q2"
+      }
+     ],
+     "regions": [
+      {
+       "id": "REV",
+       "pts": [
+        [
+         3.75,
+         3
+        ],
+        [
+         6.25,
+         3
+        ],
+        [
+         6.25,
+         4
+        ],
+        [
+         3.75,
+         4
+        ]
+       ],
+       "fill": "b",
+       "tag": "Revenue",
+       "shade": true
+      },
+      {
+       "id": "PWL",
+       "pts": [
+        [
+         2.5,
+         3
+        ],
+        [
+         3.75,
+         3
+        ],
+        [
+         3.75,
+         4
+        ]
+       ],
+       "fill": "a",
+       "tag": "",
+       "shade": true
+      },
+      {
+       "id": "CWL",
+       "pts": [
+        [
+         6.25,
+         3
+        ],
+        [
+         7.5,
+         3
+        ],
+        [
+         6.25,
+         4
+        ]
+       ],
+       "fill": "a",
+       "tag": "",
+       "shade": true
+      },
+      {
+       "id": "PS",
+       "pts": [
+        [
+         0,
+         3
+        ],
+        [
+         2.5,
+         3
+        ],
+        [
+         3.75,
+         4
+        ],
+        [
+         0,
+         4
+        ]
+       ],
+       "fill": "d",
+       "tag": "PS gain",
+       "shade": false
+      }
+     ],
+     "alt": "A tariff raises the domestic price from Pw to Pw + t: domestic output rises, consumption and imports fall"
+    }
+   ]
+  },
+  {
+   "id": "quota",
+   "title": "Quotas, subsidies and administrative barriers",
+   "body": "**Quota**: limits imports to a fixed quantity, so the domestic price rises above Pw. Effects are similar to a tariff, but instead of government revenue, the gain from the higher price goes to **foreign exporters or importers who hold quota licences** (quota rent).\n\n**Production subsidy**: the domestic supply curve shifts down by the subsidy; domestic output rises, imports fall, but **consumers still pay Pw** (no loss to consumers). The government pays the subsidy (opportunity cost), and there is a welfare loss from inefficient domestic production.\n\n**Administrative barriers** raise the cost and difficulty of importing, reducing imports; they raise no revenue, are hard to identify and can be disguised as safety rules."
+  },
+  {
+   "id": "hl",
+   "hl": true,
+   "title": "HL: calculating the effects of a tariff",
+   "body": "Using the diagram's numbers (Hypothetical data, Q in millions of units, P in $): Pw = $3, tariff = $1.\n\n- Before: domestic supply 2.5, demand 7.5, imports 5.\n- After: domestic supply 3.75, demand 6.25, imports 2.5.\n- **Tariff revenue** = $1 × 2.5 = **$2.5m**.\n- **Change in producer surplus** = area between Pw and Pw + t to the left of supply = ½ × (2.5 + 3.75) × 1 = **+$3.125m**.\n- **Change in consumer surplus** = ½ × (7.5 + 6.25) × 1 = **−$6.875m**.\n- **Welfare loss** = 6.875 − 3.125 − 2.5 = **$1.25m** (two triangles of $0.625m each)."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Trade protection",
+   "def": "Government restrictions on the free flow of international trade, usually to protect domestic producers."
+  },
+  {
+   "term": "Tariff",
+   "def": "A tax on imported goods."
+  },
+  {
+   "term": "Import quota",
+   "def": "A legal limit on the quantity of a good that may be imported."
+  },
+  {
+   "term": "Production subsidy",
+   "def": "A payment by the government to domestic producers that lowers their costs of production."
+  },
+  {
+   "term": "Administrative barriers",
+   "def": "Bureaucratic rules and standards that make importing more difficult or costly."
+  },
+  {
+   "term": "World price",
+   "def": "The price at which a good is traded internationally; a small country can buy any quantity at this price."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-4.2-01",
+   "type": "classify",
+   "prompt": "Which type of protection?",
+   "categories": [
+    {
+     "id": "ta",
+     "label": "Tariff"
+    },
+    {
+     "id": "qu",
+     "label": "Quota"
+    },
+    {
+     "id": "su",
+     "label": "Subsidy"
+    },
+    {
+     "id": "ad",
+     "label": "Administrative barrier"
+    }
+   ],
+   "statements": [
+    {
+     "text": "A 20% tax on imported cars",
+     "cat": "ta",
+     "why": ""
+    },
+    {
+     "text": "A limit of 50,000 tonnes of imported sugar a year",
+     "cat": "qu",
+     "why": ""
+    },
+    {
+     "text": "Government payments to domestic steel makers",
+     "cat": "su",
+     "why": ""
+    },
+    {
+     "text": "Imported food must pass very slow, costly inspections",
+     "cat": "ad",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.2-02",
+   "type": "area",
+   "prompt": "Click the area showing the government's **tariff revenue**.",
+   "diagram": {
+    "w": 10,
+    "h": 10,
+    "xLabel": "Quantity",
+    "yLabel": "Price",
+    "title": "A tariff raises the domestic price from Pw to Pw + t: domestic output rises, consumption and imports fall",
+    "lines": [
+     {
+      "id": "D",
+      "label": "Dd",
+      "color": "d",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        11.25,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "S",
+      "label": "Sd",
+      "color": "s",
+      "pts": [
+       [
+        0,
+        1
+       ],
+       [
+        12,
+        10.6
+       ]
+      ]
+     },
+     {
+      "id": "Pw",
+      "label": "Pw",
+      "color": "x",
+      "pts": [
+       [
+        0,
+        3
+       ],
+       [
+        10,
+        3
+       ]
+      ]
+     },
+     {
+      "id": "Pt",
+      "label": "Pw + tariff",
+      "color": "x",
+      "pts": [
+       [
+        0,
+        4
+       ],
+       [
+        10,
+        4
+       ]
+      ],
+      "dash": true
+     }
+    ],
+    "points": [
+     {
+      "x": 2.5,
+      "y": 3,
+      "xTick": "Q1",
+      "yTick": "Pw"
+     },
+     {
+      "x": 3.75,
+      "y": 4,
+      "xTick": "Q3",
+      "yTick": "Pw+t"
+     },
+     {
+      "x": 6.25,
+      "y": 4,
+      "xTick": "Q4"
+     },
+     {
+      "x": 7.5,
+      "y": 3,
+      "xTick": "Q2"
+     }
+    ],
+    "regions": [
+     {
+      "id": "REV",
+      "pts": [
+       [
+        3.75,
+        3
+       ],
+       [
+        6.25,
+        3
+       ],
+       [
+        6.25,
+        4
+       ],
+       [
+        3.75,
+        4
+       ]
+      ],
+      "fill": "b",
+      "tag": "Revenue"
+     },
+     {
+      "id": "PWL",
+      "pts": [
+       [
+        2.5,
+        3
+       ],
+       [
+        3.75,
+        3
+       ],
+       [
+        3.75,
+        4
+       ]
+      ],
+      "fill": "a",
+      "tag": ""
+     },
+     {
+      "id": "CWL",
+      "pts": [
+       [
+        6.25,
+        3
+       ],
+       [
+        7.5,
+        3
+       ],
+       [
+        6.25,
+        4
+       ]
+      ],
+      "fill": "a",
+      "tag": ""
+     },
+     {
+      "id": "PS",
+      "pts": [
+       [
+        0,
+        3
+       ],
+       [
+        2.5,
+        3
+       ],
+       [
+        3.75,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "fill": "d",
+      "tag": "PS gain"
+     }
+    ],
+    "alt": "A tariff raises the domestic price from Pw to Pw + t: domestic output rises, consumption and imports fall"
+   },
+   "answer": [
+    "REV"
+   ],
+   "explanation": "Revenue = tariff per unit × quantity imported after the tariff (Q4 − Q3)."
+  },
+  {
+   "id": "E-4.2-03",
+   "type": "area",
+   "prompt": "Click **both** welfare-loss triangles caused by the tariff.",
+   "diagram": {
+    "w": 10,
+    "h": 10,
+    "xLabel": "Quantity",
+    "yLabel": "Price",
+    "title": "A tariff raises the domestic price from Pw to Pw + t: domestic output rises, consumption and imports fall",
+    "lines": [
+     {
+      "id": "D",
+      "label": "Dd",
+      "color": "d",
+      "pts": [
+       [
+        0,
+        9
+       ],
+       [
+        11.25,
+        0
+       ]
+      ]
+     },
+     {
+      "id": "S",
+      "label": "Sd",
+      "color": "s",
+      "pts": [
+       [
+        0,
+        1
+       ],
+       [
+        12,
+        10.6
+       ]
+      ]
+     },
+     {
+      "id": "Pw",
+      "label": "Pw",
+      "color": "x",
+      "pts": [
+       [
+        0,
+        3
+       ],
+       [
+        10,
+        3
+       ]
+      ]
+     },
+     {
+      "id": "Pt",
+      "label": "Pw + tariff",
+      "color": "x",
+      "pts": [
+       [
+        0,
+        4
+       ],
+       [
+        10,
+        4
+       ]
+      ],
+      "dash": true
+     }
+    ],
+    "points": [
+     {
+      "x": 2.5,
+      "y": 3,
+      "xTick": "Q1",
+      "yTick": "Pw"
+     },
+     {
+      "x": 3.75,
+      "y": 4,
+      "xTick": "Q3",
+      "yTick": "Pw+t"
+     },
+     {
+      "x": 6.25,
+      "y": 4,
+      "xTick": "Q4"
+     },
+     {
+      "x": 7.5,
+      "y": 3,
+      "xTick": "Q2"
+     }
+    ],
+    "regions": [
+     {
+      "id": "REV",
+      "pts": [
+       [
+        3.75,
+        3
+       ],
+       [
+        6.25,
+        3
+       ],
+       [
+        6.25,
+        4
+       ],
+       [
+        3.75,
+        4
+       ]
+      ],
+      "fill": "b",
+      "tag": "Revenue"
+     },
+     {
+      "id": "PWL",
+      "pts": [
+       [
+        2.5,
+        3
+       ],
+       [
+        3.75,
+        3
+       ],
+       [
+        3.75,
+        4
+       ]
+      ],
+      "fill": "a",
+      "tag": ""
+     },
+     {
+      "id": "CWL",
+      "pts": [
+       [
+        6.25,
+        3
+       ],
+       [
+        7.5,
+        3
+       ],
+       [
+        6.25,
+        4
+       ]
+      ],
+      "fill": "a",
+      "tag": ""
+     },
+     {
+      "id": "PS",
+      "pts": [
+       [
+        0,
+        3
+       ],
+       [
+        2.5,
+        3
+       ],
+       [
+        3.75,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "fill": "d",
+      "tag": "PS gain"
+     }
+    ],
+    "alt": "A tariff raises the domestic price from Pw to Pw + t: domestic output rises, consumption and imports fall"
+   },
+   "answer": [
+    "PWL",
+    "CWL"
+   ],
+   "explanation": "Left triangle: inefficient high-cost domestic production. Right triangle: consumption lost because of the higher price."
+  },
+  {
+   "id": "E-4.2-04",
+   "type": "classify",
+   "prompt": "Who gains and who loses from a tariff?",
+   "categories": [
+    {
+     "id": "g",
+     "label": "Gains"
+    },
+    {
+     "id": "l",
+     "label": "Loses"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Domestic producers",
+     "cat": "g",
+     "why": "Higher price and output."
+    },
+    {
+     "text": "Domestic consumers",
+     "cat": "l",
+     "why": "Higher price, less consumed."
+    },
+    {
+     "text": "The government",
+     "cat": "g",
+     "why": "Tariff revenue."
+    },
+    {
+     "text": "Foreign exporters",
+     "cat": "l",
+     "why": "Sell less."
+    },
+    {
+     "text": "Domestic firms that use the imported good as an input",
+     "cat": "l",
+     "why": "Their costs rise."
+    }
+   ]
+  },
+  {
+   "id": "E-4.2-05",
+   "type": "mcq",
+   "prompt": "How does a quota differ from a tariff?",
+   "options": [
+    {
+     "text": "A quota raises no government revenue; the extra revenue from the higher price goes to quota-holders",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "A quota lowers the domestic price",
+     "correct": false,
+     "why": "It raises it."
+    },
+    {
+     "text": "A quota increases imports",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "There is no welfare loss with a quota",
+     "correct": false,
+     "why": "There is."
+    }
+   ]
+  },
+  {
+   "id": "E-4.2-06",
+   "type": "numeric",
+   "prompt": "World price = ${pw}. A tariff of ${t} per unit is imposed. Afterwards, domestic consumers buy {qd} million units and domestic producers supply {qs} million units. Calculate tariff revenue ($ million).",
+   "params": {
+    "pw": [
+     2,
+     10,
+     1
+    ],
+    "t": [
+     0.5,
+     3,
+     0.5
+    ],
+    "qd": [
+     40,
+     80,
+     5
+    ],
+    "qs": [
+     10,
+     35,
+     5
+    ]
+   },
+   "solution": "Imports after tariff = {qd} − {qs} = {=qd-qs} million. Revenue = ${t} × {=qd-qs} = **${=t*(qd-qs)}m**.",
+   "hypothetical": true,
+   "answer": "t*(qd-qs)",
+   "dp": 2,
+   "unit": "$m",
+   "tol": {
+    "abs": 0.01
+   },
+   "hl": true
+  },
+  {
+   "id": "E-4.2-07",
+   "type": "mcq",
+   "prompt": "A production subsidy to domestic producers (instead of a tariff) means that consumers:",
+   "options": [
+    {
+     "text": "Still pay the world price",
+     "correct": true,
+     "why": "The subsidy lowers producers' costs; the market price stays at Pw."
+    },
+    {
+     "text": "Pay a higher price",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Cannot buy imports",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Pay the tariff",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-4.2-P3",
+   "paper": "P3",
+   "hl": true,
+   "marks": 20,
+   "marksLabel": "Paper 3 style · HL · 20 marks",
+   "minutes": 35,
+   "title": "Paper 3 (HL): a tariff on imported sugar in Country S",
+   "instructions": "Use the data to answer the calculation parts, then write the recommendation.",
+   "data": {
+    "hypothetical": true,
+    "note": "Hypothetical data written for practice. P in $ per kg, Q in thousand tonnes.",
+    "texts": [
+     {
+      "id": "Text A",
+      "body": "Country S imports most of its sugar at the world price of $2 per kg. Domestic sugar-beet farmers want protection. The government is considering a tariff of $1 per kg. Sugar is also an input for local food manufacturers."
+     }
+    ],
+    "tables": [
+     {
+      "title": "Table 1. The domestic sugar market",
+      "head": [
+       "Function",
+       "Equation"
+      ],
+      "rows": [
+       [
+        "Demand",
+        "Qd = 200 − 40P"
+       ],
+       [
+        "Supply",
+        "Qs = −20 + 30P"
+       ]
+      ]
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "a1",
+     "label": "(a) (i)",
+     "marks": 2,
+     "kind": "numeric",
+     "unit": "thousand tonnes",
+     "prompt": "Calculate the quantity imported at the world price of $2.",
+     "answer": 80,
+     "working": "Qd = 200 − 80 = 120; Qs = −20 + 60 = 40; imports = **80** thousand tonnes."
+    },
+    {
+     "id": "a2",
+     "label": "(a) (ii)",
+     "marks": 2,
+     "kind": "numeric",
+     "unit": "thousand tonnes",
+     "prompt": "Calculate imports after a $1 tariff.",
+     "answer": 10,
+     "working": "At P = $3: Qd = 200 − 120 = 80; Qs = −20 + 90 = 70; imports = **10** thousand tonnes."
+    },
+    {
+     "id": "a3",
+     "label": "(a) (iii)",
+     "marks": 2,
+     "kind": "numeric",
+     "unit": "$ thousand",
+     "prompt": "Calculate the government's tariff revenue. (Answer in $ thousand: $ per kg × thousand tonnes × 1,000 kg.)",
+     "answer": 10000,
+     "working": "Revenue = $1 per kg × 10 thousand tonnes = $1 × 10,000,000 kg = $10,000,000 = **$10,000 thousand** ($10m)."
+    },
+    {
+     "id": "a4",
+     "label": "(a) (iv)",
+     "marks": 2,
+     "kind": "numeric",
+     "unit": "$ thousand",
+     "prompt": "Calculate the welfare loss of the tariff (in $ thousand).",
+     "answer": 35000,
+     "working": "Production triangle = ½ × (70 − 40) × 1 = 15; consumption triangle = ½ × (120 − 80) × 1 = 20; total = 35 ($ × thousand tonnes) = $35m = **$35,000 thousand**."
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "marks": 10,
+     "kind": "p3rec",
+     "minWords": 350,
+     "minutes": 20,
+     "prompt": "Using the data and your knowledge of economics, recommend whether the government of Country S should impose the tariff.",
+     "keyTerms": [
+      "tariff",
+      "consumer surplus|consumers",
+      "producer surplus|producers|farmers",
+      "welfare loss",
+      "revenue",
+      "retaliation",
+      "input|manufacturers|costs",
+      "alternative|subsidy"
+     ],
+     "checklist": [
+      {
+       "id": "rec",
+       "text": "I state a clear recommendation at the start."
+      },
+      {
+       "id": "data",
+       "text": "I use my results: imports fall from 80 to 10, revenue $10m, welfare loss $35m."
+      },
+      {
+       "id": "stake",
+       "text": "I weigh effects on consumers, farmers, food manufacturers, government, foreign producers."
+      },
+      {
+       "id": "alt",
+       "text": "I consider an alternative (e.g. a production subsidy, retraining, or free trade)."
+      },
+      {
+       "id": "judge",
+       "text": "I justify the final judgement."
+      }
+     ],
+     "model": "I recommend that Country S **does not** impose the $1 tariff; if it wants to support farmers, a smaller, time-limited production subsidy linked to efficiency improvements would be better.\n\nThe tariff would raise the domestic price from $2 to $3 per kg. Domestic output would rise from 40 to 70 thousand tonnes, so farmers gain higher revenue and producer surplus, and imports would fall from 80 to only 10 thousand tonnes. The government would collect $10m in tariff revenue.\n\nHowever, consumers would pay 50% more for sugar and buy 40 thousand tonnes less. Local food manufacturers would face higher input costs, making their products less competitive, which could cost jobs in that industry. The total welfare loss is $35m, much larger than the $10m of revenue: society loses because high-cost domestic production replaces cheaper imports and consumption falls. Sugar exporters might also persuade their governments to retaliate against Country S's exports.\n\nA production subsidy would raise domestic output without raising the price to consumers or manufacturers, though it would cost the government money and still create some welfare loss through inefficient production. Linking support to productivity improvements and making it temporary would limit these costs.\n\nOverall, the tariff's large welfare loss and its harm to consumers and manufacturers outweigh the gains to farmers, so it should not be introduced."
+    }
+   ]
+  }
+ ]
+}

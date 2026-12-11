@@ -1,0 +1,65 @@
+{
+ "schema": "dp28econ.assessments.v1",
+ "note": "Class assessments. The papers themselves are never in the app.",
+ "assessments": [
+  {
+   "id": "SA2",
+   "title": "SA2 (Summative 2)",
+   "date": "2026-12-18",
+   "time": "10:05",
+   "levels": [
+    "SL",
+    "HL"
+   ],
+   "scope": {
+    "SL": "Whole SL microeconomics: 2.1–2.9.",
+    "HL": "Shared section on 2.1–2.9, plus an HL section on 2.10 asymmetric information and 2.11.1–2.11.2 (market structures introduction)."
+   },
+   "sections": {
+    "SL": [
+     "E-2.1",
+     "E-2.2",
+     "E-2.3",
+     "E-2.5",
+     "E-2.6",
+     "E-2.7",
+     "E-2.8",
+     "E-2.9"
+    ],
+    "HL": [
+     "E-2.1",
+     "E-2.2",
+     "E-2.3",
+     "E-2.4",
+     "E-2.5",
+     "E-2.6",
+     "E-2.7",
+     "E-2.8",
+     "E-2.9",
+     "E-2.10",
+     "E-2.11"
+    ]
+   },
+   "format": "Expect questions in the style of the IB papers: definitions, diagrams with explanation, calculations from data, and extended answers that explain and evaluate. HL students answer a separate HL section."
+  },
+  {
+   "id": "HLMICRO",
+   "title": "HL microeconomics test",
+   "date": "2027-02-15",
+   "time": "10:05",
+   "levels": [
+    "HL"
+   ],
+   "scope": {
+    "HL": "2.11 market power and 2.12 equity, in the style of Paper 3."
+   },
+   "sections": {
+    "HL": [
+     "E-2.11",
+     "E-2.12"
+    ]
+   },
+   "format": "Paper 3 style: calculations from data, then a policy recommendation."
+  }
+ ]
+}

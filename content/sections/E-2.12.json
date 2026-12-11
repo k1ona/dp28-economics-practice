@@ -1,0 +1,166 @@
+{
+ "id": "E-2.12",
+ "intro": "Why markets, even efficient ones, can produce outcomes that are not fair, and what governments can do about it.",
+ "misconception": {
+  "wrong": "Equity means everyone should have the same income.",
+  "right": "Equity means fairness. A fair distribution may still be unequal; the debate is about how much inequality is acceptable and how to reduce unfair inequality of opportunity."
+ },
+ "notes": [
+  {
+   "id": "why",
+   "title": "Why free markets do not deliver equity",
+   "body": "Markets allocate goods to those **willing and able to pay**. Incomes come from the **factors of production** people own: wages from labour, rent from land, interest from capital and profit from enterprise. Because ownership of these factors is very unequal (education, skills, inherited wealth, property), market incomes are unequal too.\n\n**Equity** means fairness; it is not the same as equality. Free markets can be **efficient** and still produce outcomes that many people consider **unfair**: some households cannot afford education, healthcare or housing, while others hold most of the wealth. This is why the inability to achieve equity is treated as a **market failure** in the IB course.\n\nInequality can also reinforce itself: children from low-income households have less access to good education and health care, so they earn less as adults (low **intergenerational mobility**)."
+  },
+  {
+   "id": "links",
+   "title": "What governments do (links to 3.4)",
+   "body": "- **Progressive taxation** and **transfer payments** (pensions, child benefits, targeted social assistance in Kazakhstan).\n- **Direct provision** of merit goods such as education and healthcare, free or subsidised.\n- **Minimum wages** and labour-market policies.\n- These policies have **opportunity costs** and may affect incentives to work and invest; the debate is about the balance between **equity and efficiency**. Unit 3.4 studies measures of inequality (Lorenz curve, Gini coefficient) and policies in detail."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Equity",
+   "def": "Fairness in the distribution of income, wealth and opportunities; not the same as equality."
+  },
+  {
+   "term": "Equality",
+   "def": "A state in which everyone has the same income, wealth or opportunities."
+  },
+  {
+   "term": "Factor incomes",
+   "def": "Incomes earned from owning factors of production: wages, rent, interest and profit."
+  },
+  {
+   "term": "Transfer payments",
+   "def": "Payments from the government to individuals, such as pensions or unemployment benefits, with no good or service given in return."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-2.12-01",
+   "type": "mcq",
+   "prompt": "Why do free markets tend to produce unequal incomes?",
+   "options": [
+    {
+     "text": "Incomes depend on the factors of production people own, and ownership is unequal",
+     "correct": true,
+     "why": "Skills, education, land and capital are unequally distributed."
+    },
+    {
+     "text": "Because markets are always inefficient",
+     "correct": false,
+     "why": "Markets can be efficient and still unequal."
+    },
+    {
+     "text": "Because prices are set by the government",
+     "correct": false,
+     "why": "In free markets they are not."
+    },
+    {
+     "text": "Because everyone earns the same wage",
+     "correct": false,
+     "why": "No."
+    }
+   ]
+  },
+  {
+   "id": "E-2.12-02",
+   "type": "classify",
+   "prompt": "Equity or equality?",
+   "categories": [
+    {
+     "id": "eq",
+     "label": "Equity (fairness)"
+    },
+    {
+     "id": "el",
+     "label": "Equality (the same for everyone)"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Every household receives exactly the same income",
+     "cat": "el",
+     "why": ""
+    },
+    {
+     "text": "Children from all backgrounds have a fair chance of a good education",
+     "cat": "eq",
+     "why": ""
+    },
+    {
+     "text": "Higher-income earners pay a larger share of their income in tax",
+     "cat": "eq",
+     "why": "A judgement about fairness."
+    },
+    {
+     "text": "Everyone owns the same amount of wealth",
+     "cat": "el",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-2.12-03",
+   "type": "mcq",
+   "prompt": "Which is an example of a government policy to make market outcomes more equitable?",
+   "options": [
+    {
+     "text": "Free public education funded by progressive taxes",
+     "correct": true,
+     "why": "It gives opportunities regardless of income."
+    },
+    {
+     "text": "Removing all taxes on high incomes",
+     "correct": false,
+     "why": "That would increase inequality."
+    },
+    {
+     "text": "Abolishing pensions",
+     "correct": false,
+     "why": "Pensions are transfers that reduce poverty in old age."
+    },
+    {
+     "text": "Letting the market decide who receives healthcare",
+     "correct": false,
+     "why": "That is the outcome policy tries to change."
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-2.12-SQ",
+   "paper": "P1",
+   "kind": "short",
+   "marks": 4,
+   "minutes": 8,
+   "minWords": 80,
+   "diagram": false,
+   "title": "Short answer: equity and the market",
+   "prompt": "Explain why the market's inability to achieve equity is considered a market failure. [4]",
+   "keyTerms": [
+    "equity",
+    "factors of production|factor",
+    "income",
+    "willing and able|ability to pay",
+    "unequal|inequality"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define equity (fairness, not equality)."
+    },
+    {
+     "id": "mech",
+     "text": "I explain that market incomes depend on factor ownership, which is unequal."
+    },
+    {
+     "id": "fail",
+     "text": "I explain why the result can be judged unfair even if efficient."
+    }
+   ],
+   "model": "**Equity** means fairness in how income and opportunities are distributed. In a free market, goods go to those willing and able to pay, and people's incomes depend on the factors of production they own. Because skills, education, land and capital are distributed very unequally, market incomes are unequal, and low-income households may be unable to afford essentials such as healthcare or education. Even if the market allocates resources efficiently, this distribution may be judged unfair, so it is treated as a market failure that may justify intervention."
+  }
+ ]
+}

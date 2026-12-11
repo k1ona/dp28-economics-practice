@@ -1,0 +1,222 @@
+{
+ "id": "E-4.3",
+ "intro": "The arguments for and against trade protection, and how to weigh them.",
+ "misconception": {
+  "wrong": "Protection always saves jobs overall.",
+  "right": "It may save jobs in the protected industry but cost jobs elsewhere through higher input costs and retaliation."
+ },
+ "notes": [
+  {
+   "id": "for",
+   "title": "Arguments for trade protection",
+   "body": "- **Protecting infant industries**: new industries may need temporary protection until they grow and achieve economies of scale.\n- **National security**: strategic goods (food, energy, defence) should not depend on imports.\n- **Health, safety and environmental standards**: keeping out goods that do not meet domestic standards.\n- **Anti-dumping**: **dumping** is selling exports below their cost of production (or below the home-market price); protection can counter it.\n- **Unfair competition** from countries with very low wages or weak labour standards.\n- **Protecting domestic jobs** in industries hit by imports.\n- **Overcoming a current account deficit**.\n- **Government revenue** from tariffs (important in some low-income countries).\n- **Economic diversification**: avoiding over-specialisation in a few commodities (relevant to oil- and metal-dependent economies like Kazakhstan)."
+  },
+  {
+   "id": "against",
+   "title": "Arguments against trade protection",
+   "body": "- **Misallocation of resources** and **welfare loss**: inefficient domestic production replaces cheaper imports.\n- **Higher prices and less choice** for consumers.\n- **Higher costs** for firms that use imported inputs, reducing their competitiveness.\n- **Retaliation** and trade wars: other countries respond with their own barriers, hurting exporters.\n- **Less competition**, so protected firms have less incentive to become efficient and innovate; infant industries may never 'grow up'.\n- **Reduced export earnings** for other countries, including developing ones.\n- Jobs saved in protected industries may be fewer than jobs lost elsewhere; protection can encourage **corruption** and lobbying."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Infant industry",
+   "def": "A new domestic industry that may need temporary protection until it is able to compete internationally."
+  },
+  {
+   "term": "Dumping",
+   "def": "Selling a good abroad at a price below its cost of production or below the price in the home market."
+  },
+  {
+   "term": "Retaliation",
+   "def": "Trade barriers imposed by a country in response to another country's protection."
+  },
+  {
+   "term": "Trade war",
+   "def": "A situation where countries repeatedly raise trade barriers against each other."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-4.3-01",
+   "type": "classify",
+   "prompt": "Argument for or against protection?",
+   "categories": [
+    {
+     "id": "f",
+     "label": "For"
+    },
+    {
+     "id": "a",
+     "label": "Against"
+    }
+   ],
+   "statements": [
+    {
+     "text": "A new electronics industry needs time to reach economies of scale",
+     "cat": "f",
+     "why": "Infant industry."
+    },
+    {
+     "text": "Consumers pay higher prices",
+     "cat": "a",
+     "why": ""
+    },
+    {
+     "text": "Other countries may retaliate against our exports",
+     "cat": "a",
+     "why": ""
+    },
+    {
+     "text": "Foreign firms sell below cost to drive out local producers",
+     "cat": "f",
+     "why": "Anti-dumping."
+    },
+    {
+     "text": "Protected firms have little incentive to become efficient",
+     "cat": "a",
+     "why": ""
+    },
+    {
+     "text": "Food supply should not depend on imports in a crisis",
+     "cat": "f",
+     "why": "Strategic / national security."
+    }
+   ]
+  },
+  {
+   "id": "E-4.3-02",
+   "type": "mcq",
+   "prompt": "What is the main weakness of the infant-industry argument?",
+   "options": [
+    {
+     "text": "Protection may become permanent because the industry never becomes competitive",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Infant industries never exist",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "It always reduces government revenue",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "It increases imports",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.3-03",
+   "type": "mcq",
+   "prompt": "Dumping means:",
+   "options": [
+    {
+     "text": "Selling exports below cost of production or below the home-market price",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Disposing of waste in another country",
+     "correct": false,
+     "why": "Not the economic meaning."
+    },
+    {
+     "text": "Imposing a tariff",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Lowering the exchange rate",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.3-04",
+   "type": "mcq",
+   "prompt": "Why might protecting jobs in one industry cost jobs elsewhere?",
+   "options": [
+    {
+     "text": "Higher input prices and retaliation hurt other domestic firms and exporters",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Because protection increases imports",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Because protection lowers prices",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "It cannot",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-4.3-P1b",
+   "paper": "P1",
+   "kind": "p1b",
+   "marks": 15,
+   "minutes": 30,
+   "minWords": 450,
+   "diagram": true,
+   "title": "Paper 1 (b): should countries protect their industries?",
+   "prompt": "Using real-world examples, evaluate the arguments for trade protection. [15]",
+   "keyTerms": [
+    "trade protection|protection",
+    "tariff",
+    "infant industr",
+    "dumping",
+    "national security|strategic",
+    "welfare loss",
+    "retaliation",
+    "consumers",
+    "efficien",
+    "however|on the other hand",
+    "in conclusion|overall"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define trade protection."
+    },
+    {
+     "id": "diag",
+     "text": "I include a tariff diagram showing price, imports and welfare loss."
+    },
+    {
+     "id": "args",
+     "text": "I explain at least three arguments for protection."
+    },
+    {
+     "id": "ex",
+     "text": "I use real examples with detail."
+    },
+    {
+     "id": "counter",
+     "text": "I weigh each argument against the costs: welfare loss, retaliation, inefficiency, higher input costs."
+    },
+    {
+     "id": "judge",
+     "text": "I reach a justified conclusion."
+    }
+   ],
+   "model": "**Trade protection** means government restrictions on imports, such as tariffs, quotas and subsidies, to protect domestic producers.\n\nA **tariff** raises the domestic price from Pw to Pw + t. In the diagram, domestic production rises, consumption falls and imports fall, while the government earns revenue. But two triangles of **welfare loss** appear: high-cost domestic producers replace cheaper imports, and consumers lose consumption. Any argument for protection must therefore be weighed against these costs.\n\n**Infant industries.** A new industry may be unable to compete with established foreign firms that enjoy economies of scale. Temporary protection lets it grow. Several East Asian economies supported new industries this way before opening them to competition. However, protection often becomes permanent, and without competition firms have little incentive to become efficient. The argument is strongest when protection is temporary, conditional on performance and combined with exporting.\n\n**Anti-dumping.** If foreign firms sell below cost to drive out local producers, anti-dumping duties restore fair competition; WTO rules allow them. The difficulty is proving dumping, and anti-dumping cases are sometimes used as disguised protection.\n\n**Strategic industries and diversification.** Countries may want domestic food or energy supply for security, and commodity exporters such as Kazakhstan want to diversify away from oil and metals. Protection may help build new sectors, but it raises costs for consumers and firms, and other tools, such as investment in education and infrastructure, may achieve diversification more efficiently.\n\n**Protecting jobs.** Tariffs may save jobs in the protected industry, but higher input costs and **retaliation** against exports can destroy jobs elsewhere, as trade disputes between large economies have shown. [Add one verified, recent example.]\n\n**In conclusion**, some arguments, such as anti-dumping measures and temporary, conditional support for genuine infant industries, can justify limited protection. However, the general case is weak, because welfare losses, higher prices, retaliation and reduced efficiency usually outweigh the benefits; other policies normally achieve the same goals at lower cost.",
+   "defineTerm": "trade protection"
+  }
+ ]
+}

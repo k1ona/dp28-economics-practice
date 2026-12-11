@@ -1,0 +1,215 @@
+{
+ "id": "E-4.8",
+ "intro": "Single and composite indicators of development (GNI per capita, HDI, IHDI, GII, MPI) and their limits.",
+ "misconception": {
+  "wrong": "The country with the highest GDP per capita is the most developed.",
+  "right": "Development has several dimensions; composite indicators such as the HDI can rank countries differently from income alone."
+ },
+ "notes": [
+  {
+   "id": "single",
+   "title": "Single indicators",
+   "body": "- **GDP per capita** and **GNI per capita** at **PPP**: average income, adjusted for the cost of living. GNI is often better for countries where foreign firms send large profits home.\n- **Health**: life expectancy at birth, infant mortality, maternal mortality.\n- **Education**: mean and expected years of schooling, literacy rates.\n- Others: access to clean water and sanitation, electricity, internet; share of the labour force in agriculture; energy use.\n\nSingle indicators capture one dimension only."
+  },
+  {
+   "id": "comp",
+   "title": "Composite indicators",
+   "body": "- **Human Development Index (HDI)** (UNDP): combines **health** (life expectancy), **education** (mean and expected years of schooling) and **standard of living** (GNI per capita, PPP) into a value between 0 and 1. Recent UNDP Human Development Reports place Kazakhstan in the 'very high human development' group (check the latest report for its current rank).\n- **Inequality-adjusted HDI (IHDI)**: lowers the HDI to account for inequality in each dimension.\n- **Gender Inequality Index (GII)**: reproductive health, empowerment and labour-market participation.\n- **Multidimensional Poverty Index (MPI)**: deprivations in health, education and living standards.\n- **Happy Planet Index**, **OECD Better Life Index**, **World Happiness Report** scores.\n\nComparing indicators is informative: a country whose GNI per capita rank is much higher than its HDI rank (often oil exporters) turns income into health and education less effectively than countries where the HDI rank is higher than the income rank."
+  },
+  {
+   "id": "limits",
+   "title": "Strengths and limitations",
+   "body": "**Strengths**: composite indicators capture more than income; they allow comparisons across countries and over time.\n\n**Limitations**: the choice of dimensions and weights is a value judgement; averages hide inequality (hence the IHDI); data quality differs between countries; they leave out freedom, the environment and the informal economy."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Human Development Index (HDI)",
+   "def": "A composite index of development combining life expectancy, education (years of schooling) and GNI per capita (PPP)."
+  },
+  {
+   "term": "Inequality-adjusted HDI (IHDI)",
+   "def": "The HDI adjusted for inequality in the distribution of each dimension across the population."
+  },
+  {
+   "term": "Gender Inequality Index (GII)",
+   "def": "A composite index measuring gender inequality in reproductive health, empowerment and labour-market participation."
+  },
+  {
+   "term": "Composite indicator",
+   "def": "A measure that combines several indicators into a single number."
+  },
+  {
+   "term": "Life expectancy",
+   "def": "The average number of years a person born in a given year is expected to live."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-4.8-01",
+   "type": "classify",
+   "prompt": "Single or composite indicator?",
+   "categories": [
+    {
+     "id": "s",
+     "label": "Single"
+    },
+    {
+     "id": "c",
+     "label": "Composite"
+    }
+   ],
+   "statements": [
+    {
+     "text": "GNI per capita (PPP)",
+     "cat": "s",
+     "why": ""
+    },
+    {
+     "text": "Human Development Index",
+     "cat": "c",
+     "why": ""
+    },
+    {
+     "text": "Infant mortality rate",
+     "cat": "s",
+     "why": ""
+    },
+    {
+     "text": "Multidimensional Poverty Index",
+     "cat": "c",
+     "why": ""
+    },
+    {
+     "text": "Gender Inequality Index",
+     "cat": "c",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.8-02",
+   "type": "multi",
+   "prompt": "Which dimensions does the HDI include? Choose all that apply.",
+   "options": [
+    {
+     "text": "Health (life expectancy)",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Education (years of schooling)",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Standard of living (GNI per capita, PPP)",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Carbon emissions",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-4.8-03",
+   "type": "mcq",
+   "prompt": "A country's GNI per capita rank is much higher than its HDI rank. This suggests:",
+   "options": [
+    {
+     "text": "It converts income into health and education less effectively than countries with similar incomes",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "It has very low incomes",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Its HDI is miscalculated",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Its people are healthier than average for its income",
+     "correct": false,
+     "why": "That would mean the opposite gap."
+    }
+   ]
+  },
+  {
+   "id": "E-4.8-04",
+   "type": "mcq",
+   "prompt": "Why was the inequality-adjusted HDI introduced?",
+   "options": [
+    {
+     "text": "Because averages hide how unequally health, education and income are distributed",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Because the HDI ignores income",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "To measure gender gaps only",
+     "correct": false,
+     "why": "That is the GII."
+    },
+    {
+     "text": "To replace GDP",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-4.8-P1a",
+   "paper": "P1",
+   "kind": "p1a",
+   "marks": 10,
+   "minutes": 20,
+   "minWords": 250,
+   "diagram": false,
+   "title": "Paper 1 (a): measuring development",
+   "prompt": "Explain why composite indicators such as the HDI may give a better picture of economic development than GDP per capita. [10]",
+   "keyTerms": [
+    "Human Development Index|HDI",
+    "GDP per capita|GNI per capita",
+    "life expectancy",
+    "education|schooling",
+    "composite",
+    "PPP",
+    "inequality|IHDI",
+    "development"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define economic development and the HDI."
+    },
+    {
+     "id": "gdp",
+     "text": "I explain the limits of GDP per capita as a measure of development."
+    },
+    {
+     "id": "hdi",
+     "text": "I explain how the HDI's dimensions address these."
+    },
+    {
+     "id": "lim",
+     "text": "I note a limitation of the HDI (weights, averages) and the IHDI."
+    }
+   ],
+   "model": "**Economic development** is a broad improvement in living standards, including health, education, freedom and the reduction of poverty. **GDP per capita** measures average output, and therefore income, per person. It shows one dimension of development but leaves out others.\n\nTwo countries with similar GDP per capita can have very different life expectancy and education levels if income is spent differently or distributed unequally. GDP per capita also ignores whether people can read, how long they live and whether children attend school.\n\nThe **Human Development Index (HDI)** combines three dimensions: a long and healthy life (life expectancy at birth), knowledge (mean and expected years of schooling) and a decent standard of living (GNI per capita at PPP). Because it includes health and education outcomes, it captures whether income is being converted into well-being. Comparing a country's HDI rank with its GNI rank shows this: some resource-rich countries rank much lower on the HDI than on income.\n\nComposite indicators have limits too: the weights given to each dimension are a value judgement, and as averages they hide inequality. The inequality-adjusted HDI and the Multidimensional Poverty Index partly address this. Even so, they give a more complete picture of development than GDP per capita alone.",
+   "defineTerm": "Human Development Index"
+  }
+ ]
+}

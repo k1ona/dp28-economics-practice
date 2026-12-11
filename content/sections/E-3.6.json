@@ -1,0 +1,407 @@
+{
+ "id": "E-3.6",
+ "intro": "How governments use spending and taxes to manage the economy, automatic stabilisers, and the limits of fiscal policy.",
+ "misconception": {
+  "wrong": "A budget deficit and public debt are the same thing.",
+  "right": "A deficit is a yearly flow (spending above revenue this year); debt is the accumulated stock of past borrowing."
+ },
+ "notes": [
+  {
+   "id": "budget",
+   "title": "The government budget",
+   "body": "**Fiscal policy** is the use of **government spending and taxation** to influence aggregate demand (and, in the long run, potential output).\n\n**Revenue**: direct taxes, indirect taxes, sale of state assets, profits of state firms. In Kazakhstan, oil revenues flow to the **National Fund**, and transfers from it support the budget.\n\n**Spending**: **current** spending (wages of public employees, supplies), **capital** spending (roads, schools, hospitals: adds to potential output), and **transfer payments** (pensions, benefits).\n\n**Budget deficit**: spending > revenue in a year (financed by borrowing). **Budget surplus**: revenue > spending. **Public (government) debt** is the total accumulated stock of borrowing; it is often expressed as a % of GDP."
+  },
+  {
+   "id": "tools",
+   "title": "Expansionary and contractionary fiscal policy",
+   "body": "- **Expansionary** (in a recession): raise G and/or cut taxes → AD shifts right → higher real GDP and employment.\n- **Contractionary** (against demand-pull inflation): cut G and/or raise taxes → AD shifts left.\n\n**Automatic stabilisers** work without any decision: in a recession, tax revenue falls automatically (incomes and spending fall) and spending on unemployment benefits rises, cushioning the fall in AD; in a boom the opposite happens. **Discretionary** fiscal policy is a deliberate change in spending or tax rates.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Real GDP",
+     "yLabel": "Price level",
+     "title": "Expansionary fiscal policy: more government spending or lower taxes shift AD right",
+     "lines": [
+      {
+       "id": "AD",
+       "label": "AD",
+       "color": "d",
+       "pts": [
+        [
+         -1.2,
+         9
+        ],
+        [
+         10.05,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "AD2",
+       "label": "AD2",
+       "color": "d",
+       "pts": [
+        [
+         0.4,
+         9
+        ],
+        [
+         11.65,
+         0
+        ]
+       ],
+       "dash": true
+      },
+      {
+       "id": "SRAS",
+       "label": "SRAS",
+       "color": "s",
+       "pts": [
+        [
+         0,
+         1
+        ],
+        [
+         12,
+         10.6
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 4.333,
+       "y": 4.467,
+       "xTick": "Y1",
+       "yTick": "PL1"
+      },
+      {
+       "x": 5.222,
+       "y": 5.178,
+       "xTick": "Y2",
+       "yTick": "PL2"
+      }
+     ],
+     "alt": "Expansionary fiscal policy: more government spending or lower taxes shift AD right"
+    }
+   ]
+  },
+  {
+   "id": "eval",
+   "title": "Strengths and limitations",
+   "body": "**Strengths**: can target specific sectors and regions; effective in a deep recession when monetary policy is stuck near zero interest rates (government spending directly adds to AD); capital spending also raises **potential output** (LRAS) in the long run; automatic stabilisers act quickly.\n\n**Limitations**:\n\n- **Time lags**: recognising the problem, passing the budget, and carrying out projects takes time.\n- **Crowding out**: government borrowing may raise interest rates and reduce private investment.\n- **Political constraints**: tax rises and spending cuts are unpopular; spending is hard to reverse.\n- **Public debt**: deficits add to debt; high debt raises interest costs (an opportunity cost) and may worry lenders, raising borrowing costs.\n- **Ricardian equivalence**: people may save tax cuts, expecting higher taxes later."
+  },
+  {
+   "id": "mult",
+   "hl": true,
+   "title": "HL: fiscal policy and the multiplier",
+   "body": "An increase in government spending has a **multiplied** effect on real GDP: ΔY = multiplier × ΔG, where multiplier = 1 ÷ (1 − MPC). With a multiplier of 2.5, $4bn of extra spending can raise real GDP by up to $10bn. The government can therefore close a deflationary gap with a smaller change in G than the size of the gap: **required ΔG = output gap ÷ multiplier**. The more of extra income that leaks into saving, taxes and imports, the smaller the multiplier."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Fiscal policy",
+   "def": "The use of government spending and taxation to influence the economy."
+  },
+  {
+   "term": "Budget deficit",
+   "def": "When government spending exceeds government revenue in a given year."
+  },
+  {
+   "term": "Budget surplus",
+   "def": "When government revenue exceeds government spending in a given year."
+  },
+  {
+   "term": "Public debt",
+   "def": "The total accumulated amount the government owes as a result of past borrowing."
+  },
+  {
+   "term": "Current expenditure",
+   "def": "Government spending on day-to-day items such as public-sector wages and supplies."
+  },
+  {
+   "term": "Capital expenditure",
+   "def": "Government spending on long-lasting assets such as roads, schools and hospitals."
+  },
+  {
+   "term": "Automatic stabilisers",
+   "def": "Taxes and transfer payments that change automatically with the business cycle, reducing its fluctuations."
+  },
+  {
+   "term": "Discretionary fiscal policy",
+   "def": "Deliberate changes in government spending or tax rates."
+  },
+  {
+   "term": "Crowding out",
+   "def": "A fall in private investment caused by higher interest rates resulting from government borrowing."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-3.6-01",
+   "type": "classify",
+   "prompt": "Current spending, capital spending or transfer payment?",
+   "categories": [
+    {
+     "id": "cu",
+     "label": "Current"
+    },
+    {
+     "id": "ca",
+     "label": "Capital"
+    },
+    {
+     "id": "tr",
+     "label": "Transfer"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Building a new highway",
+     "cat": "ca",
+     "why": ""
+    },
+    {
+     "text": "Paying nurses' salaries",
+     "cat": "cu",
+     "why": ""
+    },
+    {
+     "text": "State pensions",
+     "cat": "tr",
+     "why": ""
+    },
+    {
+     "text": "Buying medicines for public hospitals",
+     "cat": "cu",
+     "why": ""
+    },
+    {
+     "text": "Constructing new schools",
+     "cat": "ca",
+     "why": ""
+    },
+    {
+     "text": "Unemployment benefits",
+     "cat": "tr",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-3.6-02",
+   "type": "numeric",
+   "prompt": "Government revenue is ${r}bn and government spending is ${g}bn. Calculate the budget balance (use a minus sign for a deficit).",
+   "params": {
+    "r": [
+     40,
+     90,
+     5
+    ],
+    "g": [
+     40,
+     100,
+     5
+    ]
+   },
+   "solution": "Budget balance = revenue − spending = {r} − {g} = **{=r-g}** (negative = deficit, positive = surplus).",
+   "hypothetical": true,
+   "answer": "r-g",
+   "dp": 2,
+   "unit": "$bn",
+   "tol": {
+    "abs": 0.01
+   }
+  },
+  {
+   "id": "E-3.6-03",
+   "type": "mcq",
+   "prompt": "Which is an automatic stabiliser?",
+   "options": [
+    {
+     "text": "Unemployment benefit payments rising in a recession",
+     "correct": true,
+     "why": "They rise without any new decision."
+    },
+    {
+     "text": "A new infrastructure programme announced by parliament",
+     "correct": false,
+     "why": "That is discretionary."
+    },
+    {
+     "text": "An interest-rate cut",
+     "correct": false,
+     "why": "That is monetary policy."
+    },
+    {
+     "text": "A one-off tax rebate",
+     "correct": false,
+     "why": "Discretionary."
+    }
+   ]
+  },
+  {
+   "id": "E-3.6-04",
+   "type": "mcq",
+   "prompt": "Crowding out happens when:",
+   "options": [
+    {
+     "text": "Government borrowing raises interest rates and reduces private investment",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Too many people use public services",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "The central bank prints money",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Private firms provide public goods",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-3.6-05",
+   "type": "multi",
+   "prompt": "Which are limitations of expansionary fiscal policy? Choose all that apply.",
+   "options": [
+    {
+     "text": "Time lags in planning and carrying out projects",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "It may increase public debt",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Possible crowding out",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "It cannot affect AD at all",
+     "correct": false,
+     "why": "It does affect AD."
+    }
+   ]
+  },
+  {
+   "id": "E-3.6-06",
+   "type": "numeric",
+   "prompt": "Real GDP is ${gap}bn below potential output. The multiplier is {k}. Calculate the increase in government spending needed to close the gap.",
+   "params": {
+    "gap": [
+     10,
+     60,
+     5
+    ],
+    "k": [
+     1.5,
+     4,
+     0.5
+    ]
+   },
+   "solution": "ΔG = gap ÷ multiplier = {gap} ÷ {k} = **${=gap/k|1}bn**.",
+   "hypothetical": true,
+   "answer": "gap/k",
+   "dp": 1,
+   "unit": "$bn",
+   "tol": {
+    "abs": 0.06
+   },
+   "hl": true
+  },
+  {
+   "id": "E-3.6-07",
+   "type": "mcq",
+   "prompt": "Why can fiscal policy be more effective than monetary policy in a deep recession?",
+   "options": [
+    {
+     "text": "Government spending adds directly to AD even when low confidence stops private borrowing",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "It has no time lags",
+     "correct": false,
+     "why": "It often has long lags."
+    },
+    {
+     "text": "It never increases debt",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "It is decided by an independent central bank",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-3.6-P1b",
+   "paper": "P1",
+   "kind": "p1b",
+   "marks": 15,
+   "minutes": 30,
+   "minWords": 450,
+   "diagram": true,
+   "title": "Paper 1 (b): fiscal policy in a recession",
+   "prompt": "Using real-world examples, evaluate the effectiveness of expansionary fiscal policy in reducing unemployment during a recession. [15]",
+   "keyTerms": [
+    "fiscal policy",
+    "government spending",
+    "taxes|tax cut",
+    "aggregate demand|AD",
+    "multiplier",
+    "cyclical",
+    "time lag",
+    "crowding out",
+    "debt|deficit",
+    "however|on the other hand",
+    "in conclusion|overall"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define fiscal policy and cyclical unemployment."
+    },
+    {
+     "id": "diag",
+     "text": "I show AD shifting right closing a deflationary gap (Keynesian AS is a good choice)."
+    },
+    {
+     "id": "mech",
+     "text": "I explain the chain from G/T to AD to output and employment (and the multiplier)."
+    },
+    {
+     "id": "ex",
+     "text": "I use real examples (e.g. Kazakhstan's anti-crisis spending funded from the National Fund, other countries in 2008–09 or 2020)."
+    },
+    {
+     "id": "eval",
+     "text": "I evaluate: lags, crowding out, debt, size of multiplier, structural vs cyclical unemployment, supply-side benefits of capital spending."
+    },
+    {
+     "id": "judge",
+     "text": "I reach a justified conclusion."
+    }
+   ],
+   "model": "**Fiscal policy** is the use of government spending and taxation to influence aggregate demand. In a recession, AD falls and firms need fewer workers, so **cyclical (demand-deficient) unemployment** rises.\n\n**How it works.** Expansionary fiscal policy means higher government spending (G) and/or lower taxes. Higher G adds directly to AD; lower income taxes raise disposable income and consumption. AD shifts right and, in the Keynesian range of AS where there is spare capacity, real GDP rises with little inflation. Firms hire more workers and cyclical unemployment falls. Through the **multiplier**, the final rise in real GDP is larger than the initial injection, as one person's spending becomes another's income.\n\n**Examples.** During the 2008–09 global financial crisis and again in 2020, many governments, including Kazakhstan's, launched anti-crisis programmes; Kazakhstan financed much of its spending with transfers from the oil-funded National Fund rather than new debt. [Add verified details from official sources.]\n\n**Evaluation.** First, **time lags**: large infrastructure projects take months or years to start, and the recession may be over by then. Second, **financing**: deficits increase public debt, and governments with high debt or limited savings may face rising borrowing costs; Kazakhstan's National Fund gave it more room than many countries. Third, **crowding out**: if government borrowing raises interest rates, private investment may fall, weakening the effect. Fourth, the **multiplier** may be small in an open economy where much extra income is spent on imports. Fifth, fiscal policy reduces **cyclical** unemployment but not **structural** unemployment, which needs supply-side policies. On the positive side, capital spending on roads or schools also raises potential output in the long run, and in a deep recession, when interest rates are near zero and confidence is low, fiscal policy may be the only effective tool.\n\n**In conclusion**, expansionary fiscal policy is effective at reducing cyclical unemployment in a deep recession, especially when it is timely, targeted at projects that can start quickly, and financed without excessive debt; its effectiveness is lower when lags are long, the multiplier is small or the unemployment is mainly structural.",
+   "defineTerm": "fiscal policy"
+  }
+ ]
+}

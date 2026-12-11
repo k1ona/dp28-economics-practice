@@ -1,0 +1,461 @@
+{
+ "id": "E-1.1",
+ "intro": "Scarcity, choice and opportunity cost, the production possibilities curve, the circular flow of income and the key concepts.",
+ "misconception": {
+  "wrong": "A fall in unemployment shifts the PPC outwards.",
+  "right": "Using unemployed resources moves the economy from inside the PPC towards it. Only more or better resources, or better technology, shift the curve."
+ },
+ "notes": [
+  {
+   "id": "scarcity",
+   "title": "Scarcity, choice and opportunity cost",
+   "body": "**Economics** studies how societies use **scarce** resources to satisfy unlimited wants. **Scarcity** means resources are limited relative to wants, so societies and individuals must make **choices**.\n\nEvery choice has an **opportunity cost**: the value of the next best alternative given up. A government that spends on a new stadium gives up, say, a new hospital.\n\n**Factors of production** (resources): **land** (natural resources), **labour** (human effort), **capital** (man-made goods used in production, such as machines and buildings) and **entrepreneurship** (organising the other factors and taking risks). Their rewards: rent, wages, interest and profit."
+  },
+  {
+   "id": "ppc",
+   "title": "The production possibilities curve (PPC)",
+   "body": "A **PPC** shows the maximum combinations of two goods an economy can produce with all its resources fully and efficiently employed, with given technology.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Good X",
+     "yLabel": "Good Y",
+     "title": "Production possibilities curve (PPC)",
+     "lines": [
+      {
+       "id": "a",
+       "label": "",
+       "color": "x",
+       "pts": [
+        [
+         0,
+         8
+        ],
+        [
+         3,
+         7.5
+        ]
+       ]
+      },
+      {
+       "id": "b",
+       "label": "",
+       "color": "x",
+       "pts": [
+        [
+         3,
+         7.5
+        ],
+        [
+         5.5,
+         5.8
+        ]
+       ]
+      },
+      {
+       "id": "c",
+       "label": "",
+       "color": "x",
+       "pts": [
+        [
+         5.5,
+         5.8
+        ],
+        [
+         7.3,
+         3
+        ]
+       ]
+      },
+      {
+       "id": "d",
+       "label": "PPC",
+       "color": "x",
+       "pts": [
+        [
+         7.3,
+         3
+        ],
+        [
+         8,
+         0
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 3,
+       "y": 7.5,
+       "label": "A",
+       "guide": false
+      },
+      {
+       "x": 5.5,
+       "y": 5.8,
+       "label": "B",
+       "guide": false
+      },
+      {
+       "x": 3.5,
+       "y": 3.5,
+       "label": "C (unemployment)",
+       "guide": false
+      },
+      {
+       "x": 7.5,
+       "y": 7,
+       "label": "D (unattainable)",
+       "guide": false
+      }
+     ],
+     "alt": "Concave PPC with points on, inside and outside the curve"
+    }
+   ],
+   "after": "- Points **on** the curve (A, B): productive efficiency, full employment of resources. Moving from A to B means producing more X and less Y: the **opportunity cost** of the extra X is the Y given up.\n- A point **inside** (C): **unemployment** or inefficient use of resources.\n- A point **outside** (D): unattainable now.\n- The curve is usually **concave** (bowed out): **increasing opportunity cost**, because resources are not equally suited to producing both goods. A straight-line PPC shows **constant opportunity cost**.\n- **Actual growth**: a move from inside towards the curve (using unemployed resources). **Growth in production possibilities** (potential growth): an outward shift of the whole curve, from more or better resources or technology."
+  },
+  {
+   "id": "questions",
+   "title": "The basic economic questions and economic systems",
+   "body": "Every society must answer: **what** to produce, **how** to produce it, and **for whom**.\n\n- In a **free market economy**, prices and private decisions answer these questions.\n- In a **planned (command) economy**, the government decides (for example the Soviet economy, which included Kazakhstan until 1991).\n- **Mixed economies** combine the two; all real economies are mixed, with different balances.\n\nKazakhstan's move from central planning towards a market economy after 1991 is a large real-world example of changing how these questions are answered."
+  },
+  {
+   "id": "flow",
+   "title": "The circular flow of income",
+   "body": "In the simple **circular flow**, households supply factors of production to firms and receive incomes; households spend these incomes on firms' goods and services. Money flows one way, real goods and factor services the other.\n\n**Leakages (withdrawals)** take income out of the flow: **saving, taxes and imports**. **Injections** add to it: **investment, government spending and exports**. If injections exceed leakages, national income grows; if leakages exceed injections, it shrinks. This model returns in Unit 3."
+  },
+  {
+   "id": "sust",
+   "title": "Sustainability and the key concepts",
+   "body": "**Sustainability** means meeting present needs without compromising the ability of future generations to meet theirs. Economics also studies **economic well-being**, **equity**, **efficiency**, **change**, **interdependence** and **intervention**: the nine key concepts are scarcity, choice, efficiency, equity, economic well-being, sustainability, change, interdependence and intervention. They are the lenses used in the IA."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Scarcity",
+   "def": "The condition in which resources are limited relative to unlimited human wants."
+  },
+  {
+   "term": "Opportunity cost",
+   "def": "The value of the next best alternative given up when a choice is made."
+  },
+  {
+   "term": "Factors of production",
+   "def": "The resources used to produce goods and services: land, labour, capital and entrepreneurship."
+  },
+  {
+   "term": "Capital",
+   "def": "Man-made goods used to produce other goods, such as machinery, tools and buildings."
+  },
+  {
+   "term": "Production possibilities curve (PPC)",
+   "def": "A curve showing the maximum combinations of two goods an economy can produce with full and efficient use of its resources and given technology."
+  },
+  {
+   "term": "Free market economy",
+   "def": "An economy in which resource allocation is decided by prices and private individuals and firms."
+  },
+  {
+   "term": "Planned economy",
+   "def": "An economy in which the government decides what, how and for whom to produce."
+  },
+  {
+   "term": "Mixed economy",
+   "def": "An economy that combines market allocation with government intervention."
+  },
+  {
+   "term": "Circular flow of income",
+   "def": "A model of how income, spending and factor services flow between households, firms and other sectors."
+  },
+  {
+   "term": "Sustainability",
+   "def": "Meeting present needs without compromising the ability of future generations to meet their own needs."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-1.1-01",
+   "type": "mcq",
+   "prompt": "A student chooses to study on Saturday instead of working a shift that pays 10,000 ₸ or going to a football match. If the football match was the next best alternative, the opportunity cost is:",
+   "options": [
+    {
+     "text": "The football match",
+     "correct": true,
+     "why": "Opportunity cost is the next best alternative only."
+    },
+    {
+     "text": "10,000 ₸ plus the football match",
+     "correct": false,
+     "why": "Only the single next best alternative counts."
+    },
+    {
+     "text": "Zero, because studying is free",
+     "correct": false,
+     "why": "Every choice has an opportunity cost."
+    },
+    {
+     "text": "The study time",
+     "correct": false,
+     "why": "That is what was chosen."
+    }
+   ]
+  },
+  {
+   "id": "E-1.1-02",
+   "type": "classify",
+   "prompt": "Classify each as a factor of production.",
+   "categories": [
+    {
+     "id": "land",
+     "label": "Land"
+    },
+    {
+     "id": "labour",
+     "label": "Labour"
+    },
+    {
+     "id": "capital",
+     "label": "Capital"
+    },
+    {
+     "id": "ent",
+     "label": "Entrepreneurship"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Oil reserves under the Caspian Sea",
+     "cat": "land",
+     "why": "A natural resource."
+    },
+    {
+     "text": "A combine harvester on a wheat farm",
+     "cat": "capital",
+     "why": "A man-made good used to produce."
+    },
+    {
+     "text": "A teacher's work in a classroom",
+     "cat": "labour",
+     "why": "Human effort."
+    },
+    {
+     "text": "Someone who starts a delivery business and takes the risk",
+     "cat": "ent",
+     "why": "Organising and risk-taking."
+    },
+    {
+     "text": "A factory building",
+     "cat": "capital",
+     "why": ""
+    },
+    {
+     "text": "Fertile farmland",
+     "cat": "land",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-1.1-03",
+   "type": "classify",
+   "prompt": "What does each point on a PPC diagram represent?",
+   "categories": [
+    {
+     "id": "on",
+     "label": "Efficient: on the curve"
+    },
+    {
+     "id": "in",
+     "label": "Unemployment: inside"
+    },
+    {
+     "id": "out",
+     "label": "Unattainable now: outside"
+    }
+   ],
+   "statements": [
+    {
+     "text": "An economy in recession with many unemployed workers",
+     "cat": "in",
+     "why": ""
+    },
+    {
+     "text": "An economy using all resources efficiently",
+     "cat": "on",
+     "why": ""
+    },
+    {
+     "text": "Output the economy could produce only with more resources or better technology",
+     "cat": "out",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-1.1-04",
+   "type": "mcq",
+   "prompt": "Why is a PPC usually drawn bowed outwards (concave)?",
+   "options": [
+    {
+     "text": "Resources are not equally suited to producing both goods, so opportunity cost increases",
+     "correct": true,
+     "why": "Moving resources that are less suited raises the cost of each extra unit."
+    },
+    {
+     "text": "Because the economy has unemployment",
+     "correct": false,
+     "why": "Unemployment is a point inside."
+    },
+    {
+     "text": "Because technology improves over time",
+     "correct": false,
+     "why": "That shifts the curve."
+    },
+    {
+     "text": "Because opportunity cost is constant",
+     "correct": false,
+     "why": "Constant opportunity cost gives a straight line."
+    }
+   ]
+  },
+  {
+   "id": "E-1.1-05",
+   "type": "multi",
+   "prompt": "Which would shift a country's PPC outwards? Choose all that apply.",
+   "options": [
+    {
+     "text": "A rise in the size of the labour force",
+     "correct": true,
+     "why": "More resources."
+    },
+    {
+     "text": "Better technology",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Investment in new capital",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "A fall in unemployment",
+     "correct": false,
+     "why": "That moves a point from inside towards the curve (actual growth), not the curve."
+    },
+    {
+     "text": "Improved education and training",
+     "correct": true,
+     "why": "Better-quality labour (human capital)."
+    }
+   ]
+  },
+  {
+   "id": "E-1.1-06",
+   "type": "classify",
+   "prompt": "Leakage or injection in the circular flow?",
+   "categories": [
+    {
+     "id": "leak",
+     "label": "Leakage"
+    },
+    {
+     "id": "inj",
+     "label": "Injection"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Saving",
+     "cat": "leak",
+     "why": ""
+    },
+    {
+     "text": "Taxes",
+     "cat": "leak",
+     "why": ""
+    },
+    {
+     "text": "Imports",
+     "cat": "leak",
+     "why": ""
+    },
+    {
+     "text": "Investment",
+     "cat": "inj",
+     "why": ""
+    },
+    {
+     "text": "Government spending",
+     "cat": "inj",
+     "why": ""
+    },
+    {
+     "text": "Exports",
+     "cat": "inj",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-1.1-07",
+   "type": "numeric",
+   "prompt": "On a straight-line PPC, an economy can produce either {x} tonnes of wheat or {y} computers. What is the opportunity cost of 1 tonne of wheat, in computers?",
+   "params": {
+    "x": [
+     100,
+     500,
+     50
+    ],
+    "y": [
+     200,
+     2000,
+     100
+    ]
+   },
+   "solution": "With constant opportunity cost: {y} computers ÷ {x} tonnes = **{=y/x}** computers per tonne of wheat.",
+   "hypothetical": true,
+   "answer": "y/x",
+   "dp": 2
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-1.1-P1a",
+   "paper": "P1",
+   "kind": "p1a",
+   "marks": 10,
+   "minutes": 20,
+   "minWords": 250,
+   "diagram": true,
+   "title": "Paper 1 (a): the PPC",
+   "prompt": "Using a production possibilities curve, explain the concepts of scarcity, choice and opportunity cost. [10]",
+   "keyTerms": [
+    "production possibilities curve|PPC",
+    "scarcity|scarce",
+    "choice",
+    "opportunity cost",
+    "resources|factors of production",
+    "efficient|efficiency",
+    "unemployment|unemployed"
+   ],
+   "defineTerm": "scarcity",
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define scarcity, choice and opportunity cost."
+    },
+    {
+     "id": "diag",
+     "text": "My PPC diagram has labelled axes, a concave curve, a point inside and outside, and a movement along the curve."
+    },
+    {
+     "id": "expl",
+     "text": "I explain each concept using points on the diagram (e.g. A → B shows the opportunity cost of extra X)."
+    }
+   ],
+   "model": "**Scarcity** is the condition in which resources are limited relative to unlimited human wants. Because of scarcity, societies must make **choices** about how to use resources, and every choice has an **opportunity cost**: the value of the next best alternative forgone.\n\nA **production possibilities curve** (PPC) shows the maximum combinations of two goods, here consumer goods and capital goods, that an economy can produce when all its resources are fully and efficiently employed, with given technology.\n\nScarcity is shown by the curve itself: points outside it, such as D, are unattainable with current resources. However much a society wants, it cannot produce beyond its PPC.\n\nChoice is shown by the fact that the economy must choose one point on (or inside) the curve. It can produce at A, with many capital goods and few consumer goods, or at B, with more consumer goods and fewer capital goods, but not both.\n\nOpportunity cost is shown by moving along the curve. Moving from A to B increases the output of consumer goods, but only by moving resources out of capital goods: the fall in capital goods is the opportunity cost of the extra consumer goods. Because the PPC is concave, each extra unit of consumer goods costs more capital goods than the one before, since the resources transferred are less and less suited to producing consumer goods: **increasing opportunity cost**.\n\nA point inside the curve, such as C, shows unemployed or inefficiently used resources: the economy could produce more of both goods at no opportunity cost by using them, which shows that scarcity makes waste costly."
+  }
+ ]
+}

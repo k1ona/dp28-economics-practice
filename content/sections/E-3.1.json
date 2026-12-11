@@ -1,0 +1,754 @@
+{
+ "id": "E-3.1",
+ "intro": "How economic activity is measured (GDP, GNI, real and per capita), the business cycle, and what GDP does and does not tell us about well-being.",
+ "misconception": {
+  "wrong": "If nominal GDP rises, the economy produced more.",
+  "right": "Nominal GDP can rise just because prices rose. Only real GDP, adjusted for inflation, shows whether output grew."
+ },
+ "notes": [
+  {
+   "id": "flow",
+   "title": "The circular flow of income",
+   "body": "In the simplest model, **households** own the factors of production and sell them to **firms**, receiving **factor incomes** (wages, rent, interest, profit). Households spend this income on firms' goods and services. Income, output and expenditure flow round the economy and are equal in value.\n\nIn a real economy some income leaves the flow (**leakages / withdrawals**): **saving (S)**, **taxes (T)** and spending on **imports (M)**. Other spending enters it (**injections**): **investment (I)**, **government spending (G)** and **exports (X)**.\n\n- If **injections > leakages**, the flow of income grows (economic activity expands).\n- If **leakages > injections**, it shrinks.\n- It is in equilibrium when **I + G + X = S + T + M**."
+  },
+  {
+   "id": "gdp",
+   "title": "Measuring economic activity: GDP and GNI",
+   "body": "**Gross domestic product (GDP)** is the total value of all final goods and services produced **within a country** in a given period (usually a year). It can be measured three ways, which in principle give the same answer:\n\n- **Output method**: the value added by every industry.\n- **Income method**: the sum of all factor incomes.\n- **Expenditure method**: **C + I + G + (X − M)**.\n\n**Gross national income (GNI)** = GDP + income earned abroad by the country's residents − income earned in the country by foreign residents (**net factor income from abroad**). For Kazakhstan, GNI is below GDP because foreign investors in oil and mining send large profits home.\n\n- **Nominal GDP** is measured at current prices; **real GDP** removes the effect of inflation (measured at constant prices).\n- **GDP per capita** = GDP ÷ population: a rough measure of average living standards.\n- **Purchasing power parity (PPP)** adjusts for differences in the cost of living, so that incomes can be compared across countries.\n\nKazakhstan's official national accounts are published by the Bureau of National Statistics (stat.gov.kz)."
+  },
+  {
+   "id": "hlcalc",
+   "hl": true,
+   "title": "HL: calculations",
+   "body": "- **Real GDP = nominal GDP ÷ GDP deflator × 100** (the deflator is a price index, base year = 100).\n- **GDP per capita = GDP ÷ population.**\n- **GNI = GDP + net income from abroad.**\n- **Growth rate of real GDP = (this year − last year) ÷ last year × 100.**"
+  },
+  {
+   "id": "cycle",
+   "title": "The business cycle",
+   "body": "Real GDP grows over time (the **trend**, or **potential output**), but actual output fluctuates around it: **expansion → peak → contraction (recession: two consecutive quarters of falling real GDP) → trough → recovery**.\n\n- Actual output **below** potential: a **deflationary (recessionary) gap**: unemployment rises.\n- Actual output **above** potential: an **inflationary gap**: inflation rises.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Time",
+     "yLabel": "Real GDP",
+     "title": "The business cycle: actual output fluctuates around the long-term growth trend",
+     "lines": [
+      {
+       "id": "trend",
+       "label": "Trend",
+       "color": "x",
+       "pts": [
+        [
+         0,
+         2
+        ],
+        [
+         10,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "actual",
+       "label": "Actual real GDP",
+       "color": "d",
+       "pts": [
+        [
+         0.0,
+         2.0
+        ],
+        [
+         0.12,
+         2.231
+        ],
+        [
+         0.24,
+         2.458
+        ],
+        [
+         0.36,
+         2.676
+        ],
+        [
+         0.48,
+         2.883
+        ],
+        [
+         0.6,
+         3.074
+        ],
+        [
+         0.72,
+         3.246
+        ],
+        [
+         0.84,
+         3.396
+        ],
+        [
+         0.96,
+         3.523
+        ],
+        [
+         1.08,
+         3.625
+        ],
+        [
+         1.2,
+         3.7
+        ],
+        [
+         1.32,
+         3.748
+        ],
+        [
+         1.44,
+         3.77
+        ],
+        [
+         1.56,
+         3.767
+        ],
+        [
+         1.68,
+         3.74
+        ],
+        [
+         1.8,
+         3.69
+        ],
+        [
+         1.92,
+         3.622
+        ],
+        [
+         2.04,
+         3.537
+        ],
+        [
+         2.16,
+         3.44
+        ],
+        [
+         2.28,
+         3.334
+        ],
+        [
+         2.4,
+         3.224
+        ],
+        [
+         2.52,
+         3.113
+        ],
+        [
+         2.64,
+         3.005
+        ],
+        [
+         2.76,
+         2.905
+        ],
+        [
+         2.88,
+         2.817
+        ],
+        [
+         3.0,
+         2.743
+        ],
+        [
+         3.12,
+         2.689
+        ],
+        [
+         3.24,
+         2.655
+        ],
+        [
+         3.36,
+         2.645
+        ],
+        [
+         3.48,
+         2.659
+        ],
+        [
+         3.6,
+         2.701
+        ],
+        [
+         3.72,
+         2.768
+        ],
+        [
+         3.84,
+         2.863
+        ],
+        [
+         3.96,
+         2.983
+        ],
+        [
+         4.08,
+         3.127
+        ],
+        [
+         4.2,
+         3.293
+        ],
+        [
+         4.32,
+         3.479
+        ],
+        [
+         4.44,
+         3.682
+        ],
+        [
+         4.56,
+         3.897
+        ],
+        [
+         4.68,
+         4.122
+        ],
+        [
+         4.8,
+         4.353
+        ],
+        [
+         4.92,
+         4.584
+        ],
+        [
+         5.04,
+         4.812
+        ],
+        [
+         5.16,
+         5.033
+        ],
+        [
+         5.28,
+         5.244
+        ],
+        [
+         5.4,
+         5.439
+        ],
+        [
+         5.52,
+         5.617
+        ],
+        [
+         5.64,
+         5.774
+        ],
+        [
+         5.76,
+         5.907
+        ],
+        [
+         5.88,
+         6.016
+        ],
+        [
+         6.0,
+         6.098
+        ],
+        [
+         6.12,
+         6.154
+        ],
+        [
+         6.24,
+         6.184
+        ],
+        [
+         6.36,
+         6.187
+        ],
+        [
+         6.48,
+         6.166
+        ],
+        [
+         6.6,
+         6.123
+        ],
+        [
+         6.72,
+         6.059
+        ],
+        [
+         6.84,
+         5.979
+        ],
+        [
+         6.96,
+         5.885
+        ],
+        [
+         7.08,
+         5.781
+        ],
+        [
+         7.2,
+         5.671
+        ],
+        [
+         7.32,
+         5.56
+        ],
+        [
+         7.44,
+         5.451
+        ],
+        [
+         7.56,
+         5.348
+        ],
+        [
+         7.68,
+         5.256
+        ],
+        [
+         7.8,
+         5.179
+        ],
+        [
+         7.92,
+         5.118
+        ],
+        [
+         8.04,
+         5.079
+        ],
+        [
+         8.16,
+         5.062
+        ],
+        [
+         8.28,
+         5.069
+        ],
+        [
+         8.4,
+         5.103
+        ],
+        [
+         8.52,
+         5.164
+        ],
+        [
+         8.64,
+         5.251
+        ],
+        [
+         8.76,
+         5.364
+        ],
+        [
+         8.88,
+         5.501
+        ],
+        [
+         9.0,
+         5.662
+        ],
+        [
+         9.12,
+         5.843
+        ],
+        [
+         9.24,
+         6.041
+        ],
+        [
+         9.36,
+         6.253
+        ],
+        [
+         9.48,
+         6.476
+        ],
+        [
+         9.6,
+         6.705
+        ]
+       ],
+       "labelAt": [
+        9.6,
+        5.7
+       ]
+      }
+     ],
+     "marks": [
+      {
+       "x": 1.21,
+       "y": 4.2,
+       "text": "peak"
+      },
+      {
+       "x": 3.62,
+       "y": 2.0,
+       "text": "trough"
+      }
+     ],
+     "alt": "The business cycle: actual output fluctuates around the long-term growth trend"
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limitations of GDP as a measure of well-being",
+   "body": "- **Inequality**: GDP per capita is an average and says nothing about distribution.\n- **Unrecorded output**: the informal economy and unpaid work (caring, housework) are left out.\n- **Quality of life**: leisure, health, education, happiness and freedom are not measured.\n- **Environment**: depletion of resources and pollution are not subtracted; clean-up spending even *adds* to GDP.\n- **Composition of output**: spending on weapons counts the same as spending on schools.\n- **International comparisons** need PPP and are affected by exchange rates.\n\n**Alternatives**: the **Happiness Index** (World Happiness Report), the **OECD Better Life Index**, the **Happy Planet Index**, and green GDP. The **Human Development Index (HDI)** is studied in 4.8."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Circular flow of income",
+   "def": "A model showing how income, output and expenditure flow between households, firms, the government and the rest of the world."
+  },
+  {
+   "term": "Leakages (withdrawals)",
+   "def": "Income that leaves the circular flow: saving, taxes and imports."
+  },
+  {
+   "term": "Injections",
+   "def": "Spending that enters the circular flow: investment, government spending and exports."
+  },
+  {
+   "term": "Gross domestic product (GDP)",
+   "def": "The total value of all final goods and services produced within a country in a given period."
+  },
+  {
+   "term": "Gross national income (GNI)",
+   "def": "GDP plus net factor income from abroad: the income earned by a country's residents."
+  },
+  {
+   "term": "Real GDP",
+   "def": "GDP adjusted for inflation, measured at constant prices."
+  },
+  {
+   "term": "Nominal GDP",
+   "def": "GDP measured at current prices."
+  },
+  {
+   "term": "GDP deflator",
+   "def": "A price index used to convert nominal GDP into real GDP.",
+   "hl": true
+  },
+  {
+   "term": "Purchasing power parity (PPP)",
+   "def": "An adjustment that converts figures to a common currency so they buy the same basket of goods in each country."
+  },
+  {
+   "term": "Business cycle",
+   "def": "Fluctuations of real GDP around its long-term trend: expansion, peak, contraction and trough."
+  },
+  {
+   "term": "Recession",
+   "def": "A fall in real GDP for two consecutive quarters."
+  },
+  {
+   "term": "Potential output",
+   "def": "The level of real GDP the economy can produce when all resources are fully employed (at the natural rate of unemployment)."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-3.1-01",
+   "type": "classify",
+   "prompt": "Leakage or injection?",
+   "categories": [
+    {
+     "id": "l",
+     "label": "Leakage"
+    },
+    {
+     "id": "i",
+     "label": "Injection"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Households put part of their income into savings accounts",
+     "cat": "l",
+     "why": ""
+    },
+    {
+     "text": "A firm builds a new factory",
+     "cat": "i",
+     "why": "Investment."
+    },
+    {
+     "text": "The government pays teachers' salaries",
+     "cat": "i",
+     "why": "Government spending."
+    },
+    {
+     "text": "Kazakh households buy imported cars",
+     "cat": "l",
+     "why": "Imports."
+    },
+    {
+     "text": "Foreign buyers purchase Kazakh wheat",
+     "cat": "i",
+     "why": "Exports."
+    },
+    {
+     "text": "Income tax paid by workers",
+     "cat": "l",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-3.1-02",
+   "type": "numeric",
+   "prompt": "C = ${c}bn, I = ${i}bn, G = ${g}bn, X = ${x}bn and M = ${m}bn. Calculate GDP using the expenditure method.",
+   "params": {
+    "c": [
+     60,
+     120,
+     5
+    ],
+    "i": [
+     10,
+     40,
+     5
+    ],
+    "g": [
+     15,
+     40,
+     5
+    ],
+    "x": [
+     20,
+     60,
+     5
+    ],
+    "m": [
+     20,
+     60,
+     5
+    ]
+   },
+   "solution": "GDP = C + I + G + (X − M) = {c} + {i} + {g} + ({x} − {m}) = **${=c+i+g+x-m}bn**.",
+   "hypothetical": true,
+   "answer": "c+i+g+x-m",
+   "dp": 2,
+   "unit": "$bn",
+   "tol": {
+    "abs": 0.01
+   }
+  },
+  {
+   "id": "E-3.1-03",
+   "type": "numeric",
+   "prompt": "Nominal GDP is ${n}bn and the GDP deflator is {d} (base year = 100). Calculate real GDP.",
+   "params": {
+    "n": [
+     100,
+     400,
+     10
+    ],
+    "d": [
+     105,
+     160,
+     5
+    ]
+   },
+   "solution": "Real GDP = nominal ÷ deflator × 100 = {n} ÷ {d} × 100 = **${=n/d*100|1}bn**.",
+   "hypothetical": true,
+   "answer": "n/d*100",
+   "dp": 1,
+   "unit": "$bn",
+   "tol": {
+    "abs": 0.06
+   },
+   "hl": true
+  },
+  {
+   "id": "E-3.1-04",
+   "type": "numeric",
+   "prompt": "Real GDP grew from ${a}bn last year to ${b}bn this year. Calculate the growth rate (%).",
+   "params": {
+    "a": [
+     100,
+     300,
+     10
+    ],
+    "g": [
+     -4,
+     8,
+     0.5
+    ]
+   },
+   "solution": "Growth = ({=b|1} − {a}) ÷ {a} × 100 = **{g}%**.",
+   "hypothetical": true,
+   "derive": {
+    "b": "a*(1+g/100)"
+   },
+   "answer": "g",
+   "dp": 1,
+   "unit": "%",
+   "tol": {
+    "abs": 0.06
+   }
+  },
+  {
+   "id": "E-3.1-05",
+   "type": "numeric",
+   "prompt": "A country's GDP is ${gdp}bn. Its residents earn ${inc}bn abroad, and foreign residents earn ${out}bn in the country. Calculate GNI.",
+   "params": {
+    "gdp": [
+     150,
+     300,
+     10
+    ],
+    "inc": [
+     2,
+     10,
+     1
+    ],
+    "out": [
+     10,
+     30,
+     2
+    ]
+   },
+   "solution": "GNI = GDP + income from abroad − income paid abroad = {gdp} + {inc} − {out} = **${=gdp+inc-out}bn**. Countries with large foreign-owned oil and mining sectors often have GNI below GDP.",
+   "hypothetical": true,
+   "answer": "gdp+inc-out",
+   "dp": 2,
+   "unit": "$bn",
+   "tol": {
+    "abs": 0.01
+   },
+   "hl": true
+  },
+  {
+   "id": "E-3.1-06",
+   "type": "mcq",
+   "prompt": "Why might real GDP per capita be a poor measure of living standards?",
+   "options": [
+    {
+     "text": "It ignores the distribution of income, unpaid work and environmental damage",
+     "correct": true,
+     "why": "An average can hide large inequality, and GDP leaves out many things that affect well-being."
+    },
+    {
+     "text": "Because it includes inflation",
+     "correct": false,
+     "why": "Real GDP removes inflation."
+    },
+    {
+     "text": "Because it is divided by population",
+     "correct": false,
+     "why": "That is what makes it useful as an average."
+    },
+    {
+     "text": "Because it measures only exports",
+     "correct": false,
+     "why": "It measures all final output."
+    }
+   ]
+  },
+  {
+   "id": "E-3.1-07",
+   "type": "match",
+   "prompt": "Match each stage of the business cycle with what usually happens.",
+   "pairs": [
+    {
+     "left": "Expansion",
+     "right": "Real GDP rising, unemployment falling"
+    },
+    {
+     "left": "Peak",
+     "right": "Output above trend; inflationary pressure"
+    },
+    {
+     "left": "Contraction",
+     "right": "Real GDP falling, unemployment rising"
+    },
+    {
+     "left": "Trough",
+     "right": "Lowest point of output before recovery"
+    }
+   ]
+  },
+  {
+   "id": "E-3.1-08",
+   "type": "mcq",
+   "prompt": "Which statement about the circular flow is correct?",
+   "options": [
+    {
+     "text": "If injections exceed leakages, the level of national income rises",
+     "correct": true,
+     "why": "More is being added to the flow than taken out."
+    },
+    {
+     "text": "Saving is an injection",
+     "correct": false,
+     "why": "Saving is a leakage."
+    },
+    {
+     "text": "Exports are a leakage",
+     "correct": false,
+     "why": "Exports are an injection: foreigners' spending enters the flow."
+    },
+    {
+     "text": "Income, output and expenditure are always different",
+     "correct": false,
+     "why": "In the model they are equal."
+    }
+   ]
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-3.1-P1a",
+   "paper": "P1",
+   "kind": "p1a",
+   "marks": 10,
+   "minutes": 20,
+   "minWords": 250,
+   "diagram": false,
+   "title": "Paper 1 (a): GDP and living standards",
+   "prompt": "Explain why GDP per capita may not be an accurate measure of the standard of living in a country. [10]",
+   "keyTerms": [
+    "GDP per capita",
+    "real",
+    "inequality|distribution",
+    "informal|unrecorded|unpaid",
+    "environment|pollution|sustainab",
+    "purchasing power parity|PPP",
+    "quality of life|well-being|leisure"
+   ],
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define GDP (and per capita)."
+    },
+    {
+     "id": "lim",
+     "text": "I explain at least three limitations, each with its consequence for measuring living standards."
+    },
+    {
+     "id": "ex",
+     "text": "I include an example for at least one limitation."
+    },
+    {
+     "id": "alt",
+     "text": "I mention a better or complementary measure."
+    }
+   ],
+   "model": "**Gross domestic product (GDP)** is the total value of final goods and services produced within a country in a year; **GDP per capita** divides this by the population and is often used as an indicator of average living standards. However, it has several limitations.\n\nFirst, it is an **average**. If income is very unequally distributed, GDP per capita can rise while most households' incomes stay the same, so it can overstate the living standards of the typical person.\n\nSecond, it leaves out **unrecorded activity**. Work in the informal economy and unpaid work such as caring for children or elderly relatives are not counted, although they add to well-being. In countries with a large informal sector, GDP understates actual output.\n\nThird, it ignores **quality of life**: leisure time, health, education, safety and political freedom all affect living standards but are not measured. A country where people work very long hours may have high GDP per capita but a lower quality of life.\n\nFourth, it does not account for the **environment**. Pollution and the depletion of resources such as oil are not subtracted, and spending to clean up damage is even added to GDP, so growth can be overstated in terms of sustainable well-being.\n\nFinally, international comparisons must be adjusted for differences in the cost of living using **purchasing power parity (PPP)**, otherwise exchange-rate movements distort them.\n\nFor these reasons, GDP per capita is usually combined with other measures such as the Human Development Index or the OECD Better Life Index.",
+   "defineTerm": "GDP"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "E-1.2",
+ "intro": "How economists think: models and assumptions, positive and normative statements, micro and macro, and how economic ideas have changed.",
+ "notes": [
+  {
+   "id": "social",
+   "title": "Economics as a social science",
+   "body": "Economics is a **social science**: it studies human behaviour, which is less predictable than the behaviour of particles. Economists build **models**, simplified representations of reality, and test **theories** against evidence.\n\n- **Positive economics** describes and explains what *is* and can be tested with evidence ('a rise in the minimum wage reduced youth employment by 2%').\n- **Normative economics** involves value judgements about what *ought* to be ('the minimum wage should be raised').\n\n**Ceteris paribus** (all other things equal) lets economists study the effect of one variable at a time. Economists use **assumptions** to simplify, then test whether the model's predictions hold."
+  },
+  {
+   "id": "micro",
+   "title": "Microeconomics and macroeconomics",
+   "body": "- **Microeconomics** studies individual consumers, firms and markets (Unit 2).\n- **Macroeconomics** studies the economy as a whole: total output, unemployment, inflation, growth (Unit 3).\n- **The global economy** studies trade, exchange rates and development (Unit 4)."
+  },
+  {
+   "id": "history",
+   "title": "How economic thinking has changed",
+   "body": "- **Adam Smith** (1776): self-interest and competition, guided by the 'invisible hand' of the market, can promote the good of society.\n- **Classical and neoclassical economists**: markets tend towards equilibrium; rational individuals maximise utility and profit.\n- **Karl Marx**: capitalism leads to inequality and conflict between workers and owners.\n- **John Maynard Keynes** (1930s): markets can stay in deep recession; governments should manage total demand.\n- **Monetarists and new classical economists** (from the 1970s): emphasis on controlling inflation and on free markets.\n- **Behavioural economics** (from the 1970s): people are not always rational.\n- **Circular economy and sustainability**: newer models that treat the environment as a limit on growth.\n\nEconomic thinking changes as the world changes and as evidence accumulates."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Positive economics",
+   "def": "Statements about what is, which can be tested with evidence."
+  },
+  {
+   "term": "Normative economics",
+   "def": "Statements involving value judgements about what ought to be."
+  },
+  {
+   "term": "Ceteris paribus",
+   "def": "All other things being equal; holding other variables constant."
+  },
+  {
+   "term": "Economic model",
+   "def": "A simplified representation of reality used to explain and predict economic behaviour."
+  },
+  {
+   "term": "Microeconomics",
+   "def": "The study of individual consumers, firms and markets."
+  },
+  {
+   "term": "Macroeconomics",
+   "def": "The study of the economy as a whole."
+  }
+ ],
+ "items": [
+  {
+   "id": "E-1.2-01",
+   "type": "classify",
+   "prompt": "Positive or normative statement?",
+   "categories": [
+    {
+     "id": "pos",
+     "label": "Positive"
+    },
+    {
+     "id": "norm",
+     "label": "Normative"
+    }
+   ],
+   "statements": [
+    {
+     "text": "Kazakhstan's population was larger in 2025 than in 2015",
+     "cat": "pos",
+     "why": "Can be checked with data."
+    },
+    {
+     "text": "The government should spend more on public transport",
+     "cat": "norm",
+     "why": "'Should' signals a value judgement."
+    },
+    {
+     "text": "A tax on sugary drinks reduces their consumption",
+     "cat": "pos",
+     "why": "Testable claim, even if it turns out false."
+    },
+    {
+     "text": "Income inequality is too high",
+     "cat": "norm",
+     "why": "'Too high' is a judgement."
+    },
+    {
+     "text": "Raising interest rates will lower inflation",
+     "cat": "pos",
+     "why": "A testable prediction."
+    }
+   ]
+  },
+  {
+   "id": "E-1.2-02",
+   "type": "mcq",
+   "prompt": "Why do economists use the assumption of ceteris paribus?",
+   "options": [
+    {
+     "text": "To isolate the effect of one variable by holding others constant",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Because other variables never change",
+     "correct": false,
+     "why": "They do; the assumption is a tool."
+    },
+    {
+     "text": "To make normative judgements",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Because economics is an exact science",
+     "correct": false,
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-1.2-03",
+   "type": "classify",
+   "prompt": "Microeconomics or macroeconomics?",
+   "categories": [
+    {
+     "id": "mi",
+     "label": "Microeconomics"
+    },
+    {
+     "id": "ma",
+     "label": "Macroeconomics"
+    }
+   ],
+   "statements": [
+    {
+     "text": "The effect of a tax on the price of cigarettes",
+     "cat": "mi",
+     "why": ""
+    },
+    {
+     "text": "The national rate of inflation",
+     "cat": "ma",
+     "why": ""
+    },
+    {
+     "text": "Why a firm raises its prices",
+     "cat": "mi",
+     "why": ""
+    },
+    {
+     "text": "Total unemployment in Kazakhstan",
+     "cat": "ma",
+     "why": ""
+    },
+    {
+     "text": "The market for apartments in Almaty",
+     "cat": "mi",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "E-1.2-04",
+   "type": "match",
+   "prompt": "Match the economist or school to the idea.",
+   "pairs": [
+    {
+     "left": "Adam Smith",
+     "right": "The invisible hand of the market"
+    },
+    {
+     "left": "John Maynard Keynes",
+     "right": "Governments should manage total demand in a recession"
+    },
+    {
+     "left": "Karl Marx",
+     "right": "Conflict between workers and owners of capital"
+    },
+    {
+     "left": "Behavioural economists",
+     "right": "People use biases and rules of thumb"
+    }
+   ]
+  }
+ ],
+ "exam": []
+}

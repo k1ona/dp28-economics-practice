@@ -1,0 +1,442 @@
+{
+ "id": "E-2.1",
+ "intro": "What determines how much consumers buy, and the difference between a movement along and a shift of the demand curve.",
+ "misconception": {
+  "wrong": "A fall in a good's price shifts its demand curve to the right.",
+  "right": "A change in the good's own price moves you along the curve (quantity demanded). Only non-price factors shift the curve."
+ },
+ "notes": [
+  {
+   "id": "law",
+   "title": "The law of demand",
+   "body": "**Demand** is the quantity of a good that consumers are **willing and able** to buy at different prices, over a period of time, ceteris paribus (all other things equal).\n\nThe **law of demand**: as the price of a good falls, the quantity demanded rises, and as the price rises, the quantity demanded falls, ceteris paribus. So the demand curve slopes **downward**.\n\n**Market demand** is the sum of all the individual demands at each price (add quantities horizontally)."
+  },
+  {
+   "id": "move",
+   "title": "Movements along vs shifts of the demand curve",
+   "body": "This is the most tested idea in the unit.\n\n- A change in the **good's own price** causes a **movement along** the demand curve: a change in **quantity demanded** (A → B).\n- A change in **any other factor** causes a **shift** of the whole curve: a change in **demand**.",
+   "diagrams": [
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity demanded",
+     "yLabel": "Price",
+     "title": "A movement along the demand curve: a change in the good's own price",
+     "lines": [
+      {
+       "id": "D",
+       "label": "D",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "x": 3,
+       "y": 6.6,
+       "xTick": "Q1",
+       "yTick": "P1",
+       "label": "A"
+      },
+      {
+       "x": 7,
+       "y": 3.4,
+       "xTick": "Q2",
+       "yTick": "P2",
+       "label": "B"
+      }
+     ]
+    },
+    {
+     "w": 10,
+     "h": 10,
+     "xLabel": "Quantity demanded",
+     "yLabel": "Price",
+     "title": "A shift of the demand curve: a change in a non-price determinant",
+     "lines": [
+      {
+       "id": "D",
+       "label": "D1",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         7
+        ],
+        [
+         8.75,
+         0
+        ]
+       ]
+      },
+      {
+       "id": "D2",
+       "label": "D2",
+       "color": "d",
+       "pts": [
+        [
+         0,
+         9
+        ],
+        [
+         11.25,
+         0
+        ]
+       ],
+       "dash": true
+      }
+     ],
+     "points": [
+      {
+       "x": 3,
+       "y": 4.6,
+       "xTick": "Q1",
+       "yTick": "P1"
+      },
+      {
+       "x": 5.5,
+       "y": 4.6,
+       "xTick": "Q2"
+      }
+     ],
+     "marks": [
+      {
+       "x": 6.2,
+       "y": 6.2,
+       "text": "→ increase in demand"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "det",
+   "title": "Non-price determinants of demand",
+   "body": "These shift the demand curve:\n\n- **Income**: for a **normal good**, higher income → demand rises (shift right); for an **inferior good** (cheap instant noodles, bus travel in some places), higher income → demand falls.\n- **Prices of related goods**: **substitutes** (tea and coffee): if the price of coffee rises, demand for tea rises. **Complements** (cars and petrol): if the price of cars falls, demand for petrol rises.\n- **Tastes and preferences** (fashion, advertising, health information).\n- **Future price expectations**: if consumers expect prices to rise, demand rises now.\n- **Number of consumers** (population, tourism)."
+  },
+  {
+   "id": "hl",
+   "hl": true,
+   "title": "HL: why the demand curve slopes down",
+   "body": "- **Income effect**: when the price falls, consumers' **real income** (purchasing power) rises, so they can buy more.\n- **Substitution effect**: when the price falls, the good becomes cheaper **relative to substitutes**, so consumers switch towards it.\n- **Law of diminishing marginal utility**: each extra unit consumed gives less additional satisfaction (marginal utility) than the one before, so consumers will buy more only if the price falls."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Demand",
+   "def": "The quantity of a good consumers are willing and able to buy at different prices over a period of time, ceteris paribus."
+  },
+  {
+   "term": "Law of demand",
+   "def": "Quantity demanded varies inversely with price, ceteris paribus."
+  },
+  {
+   "term": "Ceteris paribus",
+   "def": "All other things being equal: only the factor being studied changes."
+  },
+  {
+   "term": "Normal good",
+   "def": "A good whose demand rises when income rises."
+  },
+  {
+   "term": "Inferior good",
+   "def": "A good whose demand falls when income rises."
+  },
+  {
+   "term": "Substitutes",
+   "def": "Goods that can be used in place of each other; a rise in the price of one raises demand for the other."
+  },
+  {
+   "term": "Complements",
+   "def": "Goods used together; a rise in the price of one lowers demand for the other."
+  },
+  {
+   "term": "Marginal utility",
+   "def": "The extra satisfaction from consuming one more unit of a good.",
+   "hl": true
+  }
+ ],
+ "items": [
+  {
+   "id": "E-2.1-01",
+   "type": "shift",
+   "prompt": "What happens in this market? Choose, then watch the diagram.",
+   "event": "The price of mobile phones falls. Think about the market for mobile phones.",
+   "market": {
+    "a": 8,
+    "b": 0.8,
+    "c": 2,
+    "d": 0.8,
+    "w": 10,
+    "h": 10
+   },
+   "answer": {
+    "curve": "none",
+    "dir": null
+   },
+   "explanation": "A change in the good's **own price** causes a movement along the demand curve (quantity demanded rises), not a shift.",
+   "by": 1.6,
+   "labels": {
+    "D": "D",
+    "S": "S"
+   }
+  },
+  {
+   "id": "E-2.1-02",
+   "type": "shift",
+   "prompt": "What happens in this market? Choose, then watch the diagram.",
+   "event": "Incomes rise, and restaurant meals are a normal good. Think about the market for restaurant meals.",
+   "market": {
+    "a": 8,
+    "b": 0.8,
+    "c": 2,
+    "d": 0.8,
+    "w": 10,
+    "h": 10
+   },
+   "answer": {
+    "curve": "D",
+    "dir": "right"
+   },
+   "explanation": "For a normal good, higher income raises demand at every price: the demand curve shifts right.",
+   "by": 1.6
+  },
+  {
+   "id": "E-2.1-03",
+   "type": "shift",
+   "prompt": "What happens in this market? Choose, then watch the diagram.",
+   "event": "The price of coffee rises sharply. Think about the market for tea (a substitute).",
+   "market": {
+    "a": 8,
+    "b": 0.8,
+    "c": 2,
+    "d": 0.8,
+    "w": 10,
+    "h": 10
+   },
+   "answer": {
+    "curve": "D",
+    "dir": "right"
+   },
+   "explanation": "Consumers switch from coffee to tea, so demand for tea rises at every price.",
+   "by": 1.6
+  },
+  {
+   "id": "E-2.1-04",
+   "type": "shift",
+   "prompt": "What happens in this market? Choose, then watch the diagram.",
+   "event": "The price of petrol rises sharply. Think about the market for large cars (a complement).",
+   "market": {
+    "a": 8,
+    "b": 0.8,
+    "c": 2,
+    "d": 0.8,
+    "w": 10,
+    "h": 10
+   },
+   "answer": {
+    "curve": "D",
+    "dir": "left"
+   },
+   "explanation": "Cars and petrol are used together; more expensive petrol lowers demand for large cars.",
+   "by": 1.6
+  },
+  {
+   "id": "E-2.1-05",
+   "type": "classify",
+   "prompt": "Does each event cause a movement along or a shift of the demand curve for bread?",
+   "categories": [
+    {
+     "id": "mv",
+     "label": "Movement along"
+    },
+    {
+     "id": "sh",
+     "label": "Shift"
+    }
+   ],
+   "statements": [
+    {
+     "text": "The price of bread rises",
+     "cat": "mv",
+     "why": "Own price → change in quantity demanded."
+    },
+    {
+     "text": "A health report says bread is good for you",
+     "cat": "sh",
+     "why": "Tastes change → demand shifts right."
+    },
+    {
+     "text": "The population of the city grows",
+     "cat": "sh",
+     "why": "More consumers → demand shifts right."
+    },
+    {
+     "text": "A bakery cuts the price of bread",
+     "cat": "mv",
+     "why": "Own price → movement."
+    },
+    {
+     "text": "Consumers expect bread prices to rise next month",
+     "cat": "sh",
+     "why": "Expectations → demand shifts right now."
+    }
+   ]
+  },
+  {
+   "id": "E-2.1-06",
+   "type": "mcq",
+   "prompt": "When incomes rise, demand for an inferior good:",
+   "options": [
+    {
+     "text": "Falls",
+     "correct": true,
+     "why": "Consumers switch to better alternatives."
+    },
+    {
+     "text": "Rises",
+     "correct": false,
+     "why": "That is a normal good."
+    },
+    {
+     "text": "Is unchanged",
+     "correct": false,
+     "why": "Income affects demand."
+    },
+    {
+     "text": "Becomes perfectly elastic",
+     "correct": false,
+     "why": "Elasticity is not the point here."
+    }
+   ]
+  },
+  {
+   "id": "E-2.1-07",
+   "type": "mcq",
+   "prompt": "Which is the best explanation of the substitution effect of a price fall?",
+   "options": [
+    {
+     "text": "The good becomes cheaper relative to substitutes, so consumers switch towards it",
+     "correct": true,
+     "why": "Relative price changes."
+    },
+    {
+     "text": "Consumers' real income rises, so they can buy more",
+     "correct": false,
+     "why": "That is the income effect."
+    },
+    {
+     "text": "Each extra unit gives less satisfaction",
+     "correct": false,
+     "why": "That is diminishing marginal utility."
+    },
+    {
+     "text": "The supply curve shifts right",
+     "correct": false,
+     "why": "Demand theory, not supply."
+    }
+   ],
+   "hl": true
+  },
+  {
+   "id": "E-2.1-08",
+   "type": "numeric",
+   "prompt": "Three consumers make up a market. At a price of ${p}, Aigerim buys {a} units, Bolat buys {b} units and Dana buys {c} units. Calculate market demand at this price.",
+   "params": {
+    "p": [
+     2,
+     9,
+     1
+    ],
+    "a": [
+     1,
+     8,
+     1
+    ],
+    "b": [
+     0,
+     6,
+     1
+    ],
+    "c": [
+     2,
+     10,
+     1
+    ]
+   },
+   "solution": "Market demand is the horizontal sum of individual demands: {a} + {b} + {c} = **{=a+b+c|0}** units.",
+   "hypothetical": true,
+   "answer": "a+b+c",
+   "dp": 0
+  },
+  {
+   "id": "E-2.1-09",
+   "type": "numeric",
+   "prompt": "Demand is **Qd = {a} − {b}P**. Calculate the quantity demanded when P = {p}.",
+   "params": {
+    "a": [
+     60,
+     200,
+     10
+    ],
+    "b": [
+     2,
+     8,
+     1
+    ],
+    "p": [
+     2,
+     6,
+     1
+    ]
+   },
+   "solution": "Qd = {a} − {b} × {p} = **{=a-b*p|0}**.",
+   "hypothetical": true,
+   "require": [
+    "a - b*p > 0"
+   ],
+   "answer": "a - b*p",
+   "dp": 0
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-2.1-P2a",
+   "paper": "short",
+   "kind": "short",
+   "marks": 4,
+   "diagram": true,
+   "minWords": 60,
+   "title": "Short answer: movement or shift?",
+   "prompt": "Using a diagram, explain the difference between a change in quantity demanded and a change in demand. [4]",
+   "keyTerms": [
+    "quantity demanded",
+    "demand",
+    "price",
+    "movement",
+    "shift",
+    "determinant|income|tastes|substitute|complement"
+   ],
+   "checklist": [
+    {
+     "id": "c1",
+     "text": "My diagram(s) show a movement along D (price change) and a shift of D (non-price change)."
+    },
+    {
+     "id": "c2",
+     "text": "I state that a change in the good's own price changes quantity demanded, and give an example of a non-price determinant that shifts demand."
+    }
+   ],
+   "model": "A **change in quantity demanded** is caused only by a change in the good's own price and is shown as a **movement along** the demand curve: a fall in price from P1 to P2 raises quantity demanded from Q1 to Q2. A **change in demand** is caused by a change in a non-price determinant, such as income, tastes or the price of a substitute, and is shown as a **shift** of the whole curve: for example, higher income shifts demand for a normal good from D1 to D2, so more is bought at every price."
+  }
+ ]
+}

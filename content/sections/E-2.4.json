@@ -1,0 +1,308 @@
+{
+ "id": "E-2.4",
+ "intro": "HL only. How real consumers and firms depart from the 'rational' assumptions of standard theory, and how choice architecture and nudges use this.",
+ "misconception": {
+  "wrong": "Behavioural economics proves that standard demand and supply theory is wrong.",
+  "right": "It shows where the assumptions fail and why. The standard model is still useful; behavioural insights refine it and suggest new policies.",
+  "hl": true
+ },
+ "notes": [
+  {
+   "id": "rational",
+   "title": "Rational consumer choice",
+   "body": "Standard (neoclassical) theory assumes consumers are **rational**: they have **consistent preferences** (if they prefer A to B and B to C, they prefer A to C), they have **perfect information**, and they aim to **maximise utility** (satisfaction). Firms are assumed to maximise profit. These assumptions make demand and supply models simple and testable.",
+   "hl": true
+  },
+  {
+   "id": "limits",
+   "title": "Why real people are not perfectly rational",
+   "body": "**Behavioural economics** combines economics and psychology to study how people actually decide.\n\n- **Imperfect information**: people rarely know every price, quality and risk.\n- **Bounded rationality**: people have limited time and mental capacity, so they use shortcuts and settle for 'good enough'.\n- **Bounded self-control**: people know what is good for them but still overeat, under-save or procrastinate.\n- **Bounded selfishness**: people care about others and about fairness, giving to charity and rejecting unfair offers.\n\n**Biases (rules of thumb)**:\n\n- **Anchoring and framing**: the first number seen ('was 20,000 ₸, now 12,000 ₸') or the way a choice is presented ('90% fat-free' vs '10% fat') changes decisions.\n- **Availability**: judging likelihood by how easily examples come to mind (fear of flying after a crash in the news).\n- **Social conformity (herd behaviour)**: doing what others do.\n- **Status quo bias / inertia**: sticking with the default option.",
+   "hl": true
+  },
+  {
+   "id": "choice",
+   "title": "Choice architecture and nudges",
+   "body": "**Choice architecture** is the way options are presented. Governments and firms can design it to steer behaviour:\n\n- **Default choice**: automatic enrolment in pension schemes (people can opt out, but most do not).\n- **Restricted choice**: limiting options to make decisions easier (a small number of pension funds to choose from).\n- **Mandated choice**: people must make an active decision (for example, stating whether they want to be an organ donor when getting a driving licence).\n\nA **nudge** changes behaviour without banning options or significantly changing prices. Strengths: cheap, preserves freedom of choice. Limits: effects can be small or temporary; questions of who decides what is 'good'; firms also use nudges in their own interest.",
+   "hl": true
+  },
+  {
+   "id": "obj",
+   "title": "Business objectives",
+   "body": "Firms do not always maximise profit:\n\n- **Profit maximisation**: the standard assumption.\n- **Corporate social responsibility (CSR)**: acting ethically towards workers, communities and the environment, which may build reputation and long-run profit.\n- **Market share**: becoming the largest firm, for economies of scale and market power.\n- **Satisficing**: aiming for satisfactory rather than maximum results, often because managers and owners have different goals.\n- **Growth**: maximising size or revenue, sometimes to reduce risk or raise managers' status.",
+   "hl": true
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Rational consumer choice",
+   "def": "The assumption that consumers have consistent preferences and full information and maximise utility.",
+   "hl": true
+  },
+  {
+   "term": "Behavioural economics",
+   "def": "The study of how psychological, social and cognitive factors affect economic decisions.",
+   "hl": true
+  },
+  {
+   "term": "Bounded rationality",
+   "def": "People are rational within the limits of the information, time and mental capacity they have.",
+   "hl": true
+  },
+  {
+   "term": "Bounded self-control",
+   "def": "People lack the self-control to always act in their own long-run interest.",
+   "hl": true
+  },
+  {
+   "term": "Bounded selfishness",
+   "def": "People care about others and fairness, not only about themselves.",
+   "hl": true
+  },
+  {
+   "term": "Anchoring",
+   "def": "Relying too heavily on the first piece of information seen when making a decision.",
+   "hl": true
+  },
+  {
+   "term": "Choice architecture",
+   "def": "The design of the way choices are presented, which influences decisions.",
+   "hl": true
+  },
+  {
+   "term": "Default choice",
+   "def": "The option that applies automatically unless a person actively chooses otherwise.",
+   "hl": true
+  },
+  {
+   "term": "Satisficing",
+   "def": "Aiming for a satisfactory outcome rather than the maximum.",
+   "hl": true
+  },
+  {
+   "term": "Corporate social responsibility",
+   "def": "A firm's commitment to act ethically towards workers, society and the environment.",
+   "hl": true
+  }
+ ],
+ "items": [
+  {
+   "id": "E-2.4-01",
+   "type": "classify",
+   "prompt": "Which bias or limit is shown?",
+   "categories": [
+    {
+     "id": "anc",
+     "label": "Anchoring"
+    },
+    {
+     "id": "frm",
+     "label": "Framing"
+    },
+    {
+     "id": "avl",
+     "label": "Availability"
+    },
+    {
+     "id": "sc",
+     "label": "Bounded self-control"
+    },
+    {
+     "id": "herd",
+     "label": "Social conformity"
+    }
+   ],
+   "statements": [
+    {
+     "text": "A shop shows 'Was 40,000 ₸, now 25,000 ₸', and shoppers feel 25,000 ₸ is cheap",
+     "cat": "anc",
+     "why": "The first price seen becomes the reference."
+    },
+    {
+     "text": "Patients prefer a treatment with a '90% survival rate' to one with a '10% death rate'",
+     "cat": "frm",
+     "why": "Same facts, different presentation."
+    },
+    {
+     "text": "After news of a plane crash, people drive instead of flying",
+     "cat": "avl",
+     "why": "Recent, vivid events seem more likely."
+    },
+    {
+     "text": "A student plans to revise every evening but watches series instead",
+     "cat": "sc",
+     "why": "Knows what is best but does not do it."
+    },
+    {
+     "text": "Students buy the same brand of trainers as their friends",
+     "cat": "herd",
+     "why": "Following the group."
+    }
+   ],
+   "hl": true
+  },
+  {
+   "id": "E-2.4-02",
+   "type": "mcq",
+   "prompt": "A company automatically enrols every worker in a pension plan, with the option to leave. This is:",
+   "options": [
+    {
+     "text": "A default choice (nudge)",
+     "correct": true,
+     "why": "Uses inertia: most people stay in the default."
+    },
+    {
+     "text": "Mandated choice",
+     "correct": false,
+     "why": "Workers are not forced to choose actively."
+    },
+    {
+     "text": "A subsidy",
+     "correct": false,
+     "why": "No payment changes."
+    },
+    {
+     "text": "Command and control",
+     "correct": false,
+     "why": "Leaving is allowed."
+    }
+   ],
+   "hl": true
+  },
+  {
+   "id": "E-2.4-03",
+   "type": "mcq",
+   "prompt": "Which business objective is described: 'The firm aims for profits that keep shareholders content rather than the highest possible profit'?",
+   "options": [
+    {
+     "text": "Satisficing",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Profit maximisation",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Market share",
+     "correct": false,
+     "why": ""
+    },
+    {
+     "text": "Corporate social responsibility",
+     "correct": false,
+     "why": ""
+    }
+   ],
+   "hl": true
+  },
+  {
+   "id": "E-2.4-04",
+   "type": "multi",
+   "prompt": "Which are assumptions of rational consumer choice? Choose all that apply.",
+   "options": [
+    {
+     "text": "Consistent preferences",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Perfect information",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Utility maximisation",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "Concern for fairness",
+     "correct": false,
+     "why": "That is bounded selfishness, a behavioural idea."
+    }
+   ],
+   "hl": true
+  },
+  {
+   "id": "E-2.4-05",
+   "type": "mcq",
+   "prompt": "A criticism of nudges is that:",
+   "options": [
+    {
+     "text": "Their effects may be small or fade, and someone must decide what behaviour is 'good'",
+     "correct": true,
+     "why": ""
+    },
+    {
+     "text": "They are always very expensive",
+     "correct": false,
+     "why": "They are usually cheap."
+    },
+    {
+     "text": "They remove consumers' freedom of choice",
+     "correct": false,
+     "why": "They keep choice."
+    },
+    {
+     "text": "They always raise prices",
+     "correct": false,
+     "why": "They do not change prices much."
+    }
+   ],
+   "hl": true
+  }
+ ],
+ "exam": [
+  {
+   "id": "E-2.4-P1b",
+   "paper": "P1",
+   "hl": true,
+   "kind": "p1b",
+   "marks": 15,
+   "minutes": 30,
+   "minWords": 450,
+   "diagram": false,
+   "title": "Paper 1 (b) HL: nudges vs traditional policy",
+   "prompt": "Using real-world examples, evaluate the use of nudges by governments to change consumer behaviour. [15]",
+   "keyTerms": [
+    "nudge|nudges",
+    "behavioural economics",
+    "choice architecture",
+    "default",
+    "bounded rationality|bounded self-control",
+    "rational|rationality",
+    "tax|regulation|ban",
+    "freedom|choice"
+   ],
+   "defineTerm": "nudge",
+   "checklist": [
+    {
+     "id": "def",
+     "text": "I define nudges and choice architecture, and explain the behavioural limits they work on."
+    },
+    {
+     "id": "ex",
+     "text": "I develop at least one real example (e.g. pension auto-enrolment, organ-donation defaults, food placement)."
+    },
+    {
+     "id": "pro",
+     "text": "I explain strengths: low cost, freedom of choice preserved, can be effective."
+    },
+    {
+     "id": "con",
+     "text": "I explain limits: small or fading effects, ethics (who decides), firms' counter-nudges, not enough for large externalities."
+    },
+    {
+     "id": "alt",
+     "text": "I compare with taxes, subsidies or regulation."
+    },
+    {
+     "id": "judge",
+     "text": "I reach a supported judgement."
+    }
+   ],
+   "model": "A **nudge** is a change in **choice architecture**, the way options are presented, that steers behaviour without banning any option or significantly changing prices. Nudges are based on **behavioural economics**, which shows that people are not perfectly rational: they have **bounded rationality** and **bounded self-control**, and they rely on rules of thumb such as sticking with the default.\n\nThe best-known example is **pension auto-enrolment**. When workers must actively choose to join a pension plan, many never do, although they intend to save. When enrolment is the default and workers can opt out, participation rises sharply because of inertia. The United Kingdom made auto-enrolment a legal duty for employers from 2012, and participation in workplace pensions rose substantially afterwards. Similar defaults are used for organ donation in several European countries.\n\nNudges have clear strengths. They are **cheap**, because no taxes or subsidies are needed. They **preserve freedom of choice**, so people who really prefer another option can still choose it, which avoids the welfare loss that bans can cause. And they work with how people actually behave, rather than assuming perfect rationality.\n\nHowever, there are limits. The effects of some nudges, such as information labels, are small and may fade as people get used to them. Nudges raise an **ethical** question: who decides which behaviour is 'good', and is it acceptable to influence people without their noticing? Firms also use choice architecture, often to sell more of exactly the products governments want to discourage, so a government nudge may be outweighed. Finally, where a behaviour causes large **external costs**, such as heavy pollution, a gentle nudge is unlikely to be enough: a Pigouvian tax or regulation may be needed to change behaviour on the scale required.\n\nNudges therefore work best as a **complement** to traditional policy. For problems that are mainly about self-control and inertia, such as saving for retirement, they can be very effective at low cost. For problems involving large externalities or addiction, such as tobacco, they should support taxes and regulation rather than replace them.\n\nOn balance, nudges are a valuable and low-cost tool where poor decisions come from inertia or limited attention, but they cannot replace price-based or legal policies when the stakes for third parties are high."
+  }
+ ]
+}
