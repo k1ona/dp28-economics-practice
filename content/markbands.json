@@ -3,77 +3,112 @@
   "bands": [
    {
     "marks": "9–10",
-    "text": "Answers exactly what was asked. The theory is fully explained step by step, economic terms are used accurately all the way through, and any diagram is correct, labelled and fully explained in the text."
+    "text": "Answers exactly what was asked. Every step of the theory is explained, terms are accurate all the way through, and where a diagram fits it is correct, labelled and fully explained in your text."
    },
    {
     "marks": "7–8",
-    "text": "Answers what was asked. The theory is explained, terms are mostly used well, and the diagram is included and explained, with small gaps."
+    "text": "Answers what was asked. The theory is explained (reasons and causes, not just what happens), terms are mostly used well, and a fitting diagram is included and explained."
    },
    {
     "marks": "5–6",
-    "text": "Understands the question but answers only part of it. The theory is partly explained; some terms are used correctly; a diagram may be there but is not really explained."
+    "text": "Understands the question but answers only part of it, for example one of the two ways asked for, or a diagram that is drawn but not explained. The theory is partly explained."
    },
    {
     "marks": "3–4",
-    "text": "Some understanding. Relevant theory is described rather than explained; a few relevant terms appear."
+    "text": "Some understanding. Relevant theory is described (what it is) rather than explained (why and how). A few relevant terms."
    },
    {
     "marks": "1–2",
-    "text": "Little understanding. Theory and terms are stated but are not relevant to the question."
+    "text": "Little understanding. Theory and terms are mentioned but are not relevant to the question."
    }
   ],
-  "note": "Plain-language paraphrase of the IB markbands, written for this class. Examiners choose the level that fits best overall."
+  "rules": [
+   "\"Explain two …\": only one point explained well caps the answer at 5–6.",
+   "Describing tools or effects without the cause-and-effect chain keeps the answer at 3–4.",
+   "A diagram is needed only where it fits the question. Some questions (for example on asymmetric information) need none; where one is expected and missing, the answer stays below 7.",
+   "A diagram that the text never refers to counts as included, not explained."
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class and checked against the IB specimen markschemes. Examiners pick the level that fits best overall, then the top or bottom mark of that level.",
+  "strands": [
+   "Definition",
+   "Explanation (theory)",
+   "Diagram where it fits",
+   "Economic terms"
+  ]
  },
  "p1b": {
   "bands": [
    {
     "marks": "13–15",
-    "text": "Everything in 9–10 of part (a), plus effective and balanced evaluation (both sides weighed, ending in a supported judgement) and a real-world example that is fully developed to support the argument."
+    "text": "Theory fully explained, terms accurate throughout, any diagram fully explained; evaluation is effective and balanced, ending in a judgement that answers the question; the real-world example is fully developed and used as evidence."
    },
    {
     "marks": "10–12",
-    "text": "Theory explained, terms mostly accurate, diagram included and explained. Evaluation is appropriate and mostly balanced. The real-world example is developed in the context of the question."
+    "text": "Theory explained, terms mostly accurate, diagram included and explained; evaluation is appropriate and mostly balanced; the example is developed in the context of the question."
    },
    {
     "marks": "7–9",
-    "text": "Only part of the question is addressed. Theory partly explained. Evaluation is there but one-sided. The example is identified and only partly developed."
+    "text": "Only part of the question is addressed; theory partly explained; evaluation is there but one-sided; the example is named and only partly developed."
    },
    {
     "marks": "4–6",
-    "text": "Some understanding. Theory described, not explained. Evaluation is superficial. A relevant example is only named."
+    "text": "Some understanding; theory described, not explained; evaluation is superficial; a relevant example is only named."
    },
    {
     "marks": "1–3",
-    "text": "Little understanding. No evaluation. Any example is irrelevant."
+    "text": "Little understanding; no evaluation; any example is irrelevant."
    }
   ],
-  "note": "Plain-language paraphrase of the IB markbands, written for this class. Examiners choose the level that fits best overall."
+  "rules": [
+   "Definitions, theory and examples from part (a) that you refer to in part (b) still earn credit in (b).",
+   "A one-sided answer, however good its theory and examples, stays at 7–9.",
+   "A country named in passing (\"e.g. Japan\") is an identified example (4–6 strand). Developed means: what was done, when, how big, what happened, linked to the theory.",
+   "13–15 needs a final judgement that answers the question and says what it depends on."
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class and checked against the IB specimen markschemes. Examiners pick the level that fits best overall, then the top or bottom mark of that level.",
+  "strands": [
+   "Theory",
+   "Terms",
+   "Diagram",
+   "Evaluation (synthesis)",
+   "Real-world example"
+  ]
  },
  "p2def": {
   "bands": [
    {
     "marks": "2",
-    "text": "An accurate definition: the precise meaning, using the right economic terms."
+    "text": "An accurate definition: the precise meaning in economic terms, with any condition the term needs (for example, depreciation: a fall in the value of a currency against another, in a floating system / through market forces)."
    },
    {
     "marks": "1",
-    "text": "A vague or partly correct definition, or an example in place of a definition."
+    "text": "A vague definition that has the idea but not the precise meaning (\"the economy grows\", \"exports minus imports\"), or an example instead of a definition."
    }
   ],
-  "note": "Plain-language paraphrase of the IB markbands, written for this class. Examiners choose the level that fits best overall."
+  "rules": [
+   "Do not use the word you are defining as the definition.",
+   "An example alone is not a definition."
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class and checked against the IB specimen markschemes. Examiners pick the level that fits best overall, then the top or bottom mark of that level."
  },
  "p2diag": {
   "bands": [
    {
     "marks": "3–4",
-    "text": "A correct, fully labelled diagram AND a written explanation that uses the information in the text."
+    "text": "A correct, fully labelled diagram AND a written explanation of the cause-and-effect chain, using the information in the text (name the figure or paragraph)."
    },
    {
     "marks": "1–2",
-    "text": "A correct diagram OR an accurate written explanation, but not both. A wrongly labelled diagram caps the answer at 3."
+    "text": "A correct diagram OR an accurate written explanation, but not both."
    }
   ],
-  "note": "Plain-language paraphrase of the IB markbands, written for this class. Examiners choose the level that fits best overall."
+  "rules": [
+   "A wrongly labelled diagram caps the answer at 3.",
+   "Accepted axes: P and Q for markets; average/general price level and real output/real GDP for AD/AS; price of the currency (in another currency) and quantity of the currency for exchange rates; cumulative % of income and cumulative % of population for a Lorenz curve; wage and number of workers for labour markets.",
+   "No title is needed.",
+   "A different but valid diagram or mechanism, fully explained, earns full credit."
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class and checked against the IB specimen markschemes. Examiners pick the level that fits best overall, then the top or bottom mark of that level."
  },
  "p2eval": {
   "bands": [
@@ -98,40 +133,194 @@
     "text": "Theory not relevant, no evaluation, no use of the text/data."
    }
   ],
-  "note": "Plain-language paraphrase of the IB markbands, written for this class. Examiners choose the level that fits best overall."
+  "rules": [
+   "Balance in practice: pair each argument with a \"however\" taken from the text/data (for example, a policy the government cannot fund because revenue is falling).",
+   "Quoting figures without using them in the argument counts as limited use.",
+   "Name the figure, text or paragraph you are using.",
+   "On a shortened version with fewer marks, the same levels apply in proportion."
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class and checked against the IB specimen markschemes. Examiners pick the level that fits best overall, then the top or bottom mark of that level.",
+  "strands": [
+   "Theory",
+   "Terms",
+   "Diagram",
+   "Evaluation (synthesis)",
+   "Use of text/data"
+  ]
  },
  "p3rec": {
   "bands": [
    {
     "marks": "9–10",
-    "text": "Names an appropriate policy and fully explains it, uses theory effectively to support the recommendation, uses the text/data well, and weighs it in a balanced way (costs, risks, alternatives, stakeholders)."
+    "text": "An appropriate policy, fully explained; theory used effectively to support it; the data and your calculations support the analysis and evaluation; effective, balanced weighing (costs, risks, stakeholders, alternatives)."
    },
    {
     "marks": "7–8",
-    "text": "Appropriate policy fully explained, theory supports it, data used correctly, evaluation mostly balanced."
+    "text": "Appropriate policy fully explained; theory supports it; data applied correctly; evaluation mostly balanced."
    },
    {
     "marks": "5–6",
-    "text": "Policy explained, theory partly supports it, some data used, evaluation one-sided."
+    "text": "Policy explained; theory partly supports it; some relevant data; evaluation one-sided."
    },
    {
     "marks": "3–4",
-    "text": "An appropriate policy named with superficial theory and no use of the data."
+    "text": "An appropriate policy named, superficial theory, no use of the data."
    },
    {
     "marks": "1–2",
     "text": "A policy named with no theory, data or evaluation."
    }
   ],
-  "note": "Plain-language paraphrase of the IB markbands, written for this class. Examiners choose the level that fits best overall."
+  "rules": [
+   "Without using the data provided the answer cannot go above 3–4.",
+   "Any valid policy or combination of policies is accepted; what matters is the support.",
+   "Recommend means: say what should be done, for this country, and why, with evidence."
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class and checked against the IB specimen markschemes. Examiners pick the level that fits best overall, then the top or bottom mark of that level.",
+  "strands": [
+   "Policy identified and explained",
+   "Theory",
+   "Terms",
+   "Use of text/data and calculations",
+   "Evaluation (synthesis)"
+  ]
+ },
+ "p34": {
+  "bands": [
+   {
+    "marks": "3–4",
+    "text": "Accurate: the full explanation, with every link in the chain and every element the question asks for (the example, or the items of data)."
+   },
+   {
+    "marks": "1–2",
+    "text": "Limited: the right idea, or one reason, without the full explanation."
+   }
+  ],
+  "rules": [
+   "\"Using an example\" with no example: maximum 3.",
+   "\"Using at least two items of information\" with fewer: maximum 3.",
+   "\"Comment on\" data: refer to the data directly and say how far it supports the view (for example, a link is not proof of cause). Without this: maximum 3.",
+   "A different valid approach earns full credit."
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class and checked against the IB specimen markschemes. Examiners pick the level that fits best overall, then the top or bottom mark of that level."
  },
  "short": {
   "bands": [
    {
-    "marks": "—",
-    "text": "Short answers are marked point by point: each correct, relevant point or step earns credit."
+    "marks": "2",
+    "text": "Accurate: a precise point with its reason (\"the tax system became less progressive\")."
+   },
+   {
+    "marks": "1",
+    "text": "Limited: the right area without the reason (\"the tax system\")."
    }
   ],
-  "note": "Plain-language paraphrase of the IB markbands, written for this class. Examiners choose the level that fits best overall."
+  "rules": [
+   "Short answers are marked point by point. For calculations: valid working earns a mark even if the final answer is wrong; a correct answer with no working loses one mark; a wrong figure used correctly later is not penalised again; rounding or units are penalised once per question."
+  ],
+  "note": "Plain-language paraphrase of the IB markbands, written for this class and checked against the IB specimen markschemes. Examiners pick the level that fits best overall, then the top or bottom mark of that level."
+ },
+ "commandTerms": {
+  "_note": "IB command terms, condensed. AO1 knowledge, AO2 application and analysis, AO3 synthesis and evaluation, AO4 skills.",
+  "define": [
+   "AO1",
+   "Give the precise meaning of the term."
+  ],
+  "describe": [
+   "AO1",
+   "Give a detailed account of what happens."
+  ],
+  "list": [
+   "AO1",
+   "Give brief answers with no explanation."
+  ],
+  "outline": [
+   "AO1",
+   "Give a brief account: the point and its reason in a sentence or two."
+  ],
+  "state": [
+   "AO1",
+   "Give a name, value or brief answer, without explanation."
+  ],
+  "analyse": [
+   "AO2",
+   "Break the issue into its parts and show how they connect."
+  ],
+  "apply": [
+   "AO2",
+   "Use a theory or model on the given case."
+  ],
+  "comment": [
+   "AO2",
+   "Give a judgement on a statement or a calculated result."
+  ],
+  "distinguish": [
+   "AO2",
+   "Make the differences clear."
+  ],
+  "explain": [
+   "AO2",
+   "Give a detailed account with reasons or causes: the full cause-and-effect chain."
+  ],
+  "suggest": [
+   "AO2",
+   "Propose a solution or possible answer."
+  ],
+  "compare": [
+   "AO3",
+   "Give the similarities, referring to both throughout."
+  ],
+  "contrast": [
+   "AO3",
+   "Give the differences, referring to both throughout."
+  ],
+  "discuss": [
+   "AO3",
+   "A balanced review of a range of arguments, ending in a conclusion supported by evidence."
+  ],
+  "evaluate": [
+   "AO3",
+   "Weigh strengths and limitations, then judge."
+  ],
+  "examine": [
+   "AO3",
+   "Bring out the assumptions and how the parts of the issue interact."
+  ],
+  "justify": [
+   "AO3",
+   "Give valid reasons or evidence for the conclusion."
+  ],
+  "recommend": [
+   "AO3",
+   "Say what should be done in this situation, supported by evidence and reasons."
+  ],
+  "to what extent": [
+   "AO3",
+   "Weigh the merits of the view and reach a clear, supported conclusion about how far it holds."
+  ],
+  "calculate": [
+   "AO4",
+   "Give the numerical answer and show the working."
+  ],
+  "draw": [
+   "AO4",
+   "An accurate, labelled diagram."
+  ],
+  "sketch": [
+   "AO4",
+   "A diagram showing the general shape and the relevant features, labelled."
+  ],
+  "identify": [
+   "AO4",
+   "Pick the answer from the possibilities."
+  ],
+  "label": [
+   "AO4",
+   "Add labels to a diagram."
+  ],
+  "plot": [
+   "AO4",
+   "Mark points on a diagram."
+  ]
  }
 }

@@ -255,7 +255,7 @@ exam = [
   "Price controls are also poorly targeted. A maximum price lowers the price for every buyer, so richer households, who often consume more fuel, gain more in absolute terms than poor ones. A **targeted transfer or voucher** for low-income households would protect them without creating a shortage, because the market price still signals scarcity to producers. Kazakhstan's stated plan to move from direct price regulation of socially significant foods towards targeted digital food vouchers reflects this trade-off.\n\n"
   "Minimum wages show the same tension. A wage above equilibrium raises the income of low-paid workers who keep their jobs, but where labour demand is elastic it can reduce employment for the least skilled, harming some of the people it aims to help.\n\n"
   "On balance, price controls can protect low-income households only in the short run and only where shortages are small. Because they cause shortages, parallel markets and long-run falls in supply, and because they help rich and poor alike, targeted income support is usually a more effective and more equitable way to protect living standards."},
- {"id": "E-2.7-P2", "paper": "P2", "marks": 33, "marksLabel": "Paper 2 style · parts (a)–(e) and (g) · 33 marks", "minutes": 75,
+ {"id": "E-2.7-P2", "paper": "P2", "marks": 31, "marksLabel": "Paper 2 style · parts (a)–(e) and (g) · 31 marks", "minutes": 75,
   "title": "Paper 2: a tax on sugary drinks in Country Q",
   "instructions": "Read the text and data, then answer every part. Calculation parts are checked straight away; written parts get feedback.",
   "data": {"hypothetical": True, "note": "Hypothetical data written for practice.",
@@ -309,9 +309,9 @@ exam = [
     "Alternatives such as education campaigns or labelling avoid the regressive burden but act slowly and are easy to ignore.\n\n"
     "On balance, the tax is a sensible decision. Its direct effect on consumption is small because demand is inelastic, but combined with reformulation, the water subsidy and the use of the revenue, it is likely to reduce sugar intake over time. Its success depends on whether the revenue and the substitute reach the low-income households who carry most of the burden."}
   ]},
- {"id": "E-2.7-P3", "paper": "P3", "hl": True, "marks": 30, "marksLabel": "Paper 3 style · HL · 30 marks", "minutes": 50,
+ {"id": "E-2.7-P3", "paper": "P3", "hl": True, "marks": 25, "marksLabel": "Paper 3 style · HL · 25 marks", "minutes": 56,
   "title": "Paper 3 (HL): keeping flour affordable in Country Z",
-  "instructions": "Use the data to answer the calculation parts, then write the policy recommendation.",
+  "instructions": "Use the data to answer the calculation parts (show your working), then the explanation part, then write the policy recommendation.",
   "data": {"hypothetical": True, "note": "Hypothetical data written for practice. P = price in $ per bag; Q = thousands of bags per week.",
    "texts": [{"id": "Text B", "body": "After a drought, the price of flour in Country Z has risen sharply, and the government wants to keep it affordable for low-income families. The market for flour is described by the functions in Table 1. The ministry is considering two options: a maximum price of $9 per bag, or a subsidy to flour mills large enough to bring the market price down to $9."}],
    "tables": [{"title": "Table 1. The market for flour in Country Z", "head": ["Function", "Equation"], "rows": [["Demand", "Qd = 400 − 20P"], ["Supply", "Qs = −50 + 25P"]]}]},
@@ -328,6 +328,14 @@ exam = [
     "working": "At P = 9, Qd = 220. Producers supply 220 when −50 + 25P = 220 → P = $10.80. Subsidy = 10.80 − 9 = **$1.80** per bag."},
    {"id": "a6", "label": "(a) (vi)", "marks": 2, "kind": "numeric", "unit": "$ thousand", "prompt": "Calculate the weekly cost of this subsidy to the government.", "answer": 396,
     "working": "Cost = $1.80 × 220 thousand bags = **$396 thousand** per week."},
+   {"id": "a7", "label": "(a) (vii)", "marks": 4, "kind": "p34", "minWords": 70, "minutes": 6,
+    "prompt": "Using at least two items of information from your answers above, explain why a maximum price of $9 might harm some of the low-income families it is meant to help.",
+    "dataItems": ["45", "175", "220", "28"],
+    "keyTerms": ["shortage|excess demand", "quantity supplied|supply", "quantity demanded|demand", "parallel market|black market|queue|rationing", "low-income"],
+    "checklist": [check("items", "I use two items from my calculations, e.g. quantity supplied falls to 175 thousand while 220 thousand are demanded, a shortage of 45 thousand."),
+                  check("chain", "I explain the chain: price held below equilibrium → less supplied, more demanded → shortage → rationing by queues or parallel markets."),
+                  check("who", "I explain why low-income families in particular may lose (cannot queue, pay parallel-market prices, lose to better-connected buyers).")],
+    "model": "At $9, below the equilibrium of $10, mills supply only 175 thousand bags a week while families want 220 thousand, a shortage of 45 thousand bags. Because price can no longer ration flour, it is rationed by queues, by sellers' favour or on a parallel market at prices above $9. Low-income families, who cannot spend hours queuing or pay parallel-market prices, are among those most likely to go without, so some of them end up worse off than at the free-market price of $10."},
    {"id": "b", "label": "(b)", "marks": 10, "kind": "p3rec", "minWords": 350, "minutes": 20,
     "prompt": "Using the data and your knowledge of economics, recommend a policy the government of Country Z could use to keep flour affordable for low-income families.",
     "keyTerms": ["maximum price|price ceiling", "subsidy", "shortage", "welfare loss", "opportunity cost", "equity|low-income", "price elasticity|inelastic|elastic", "stakeholders|consumers|producers"],

@@ -143,7 +143,7 @@ i42 = [
  mcq("E-4.2-07", "A production subsidy to domestic producers (instead of a tariff) means that consumers:", [
    ("Still pay the world price", True, "The subsidy lowers producers' costs; the market price stays at Pw."), ("Pay a higher price", False, ""), ("Cannot buy imports", False, ""), ("Pay the tariff", False, "")]),
 ]
-e42 = [{"id": "E-4.2-P3", "paper": "P3", "hl": True, "marks": 20, "marksLabel": "Paper 3 style · HL · 20 marks", "minutes": 35,
+e42 = [{"id": "E-4.2-P3", "paper": "P3", "hl": True, "marks": 22, "marksLabel": "Paper 3 style · HL · 22 marks", "minutes": 41,
   "title": "Paper 3 (HL): a tariff on imported sugar in Country S",
   "instructions": "Use the data to answer the calculation parts, then write the recommendation.",
   "data": {"hypothetical": True, "note": "Hypothetical data written for practice. P in $ per kg, Q in thousand tonnes.",
@@ -158,6 +158,14 @@ e42 = [{"id": "E-4.2-P3", "paper": "P3", "hl": True, "marks": 20, "marksLabel": 
     "working": "Revenue = $1 per kg × 10 thousand tonnes = $1 × 10,000,000 kg = $10,000,000 = **$10,000 thousand** ($10m)."},
    {"id": "a4", "label": "(a) (iv)", "marks": 2, "kind": "numeric", "unit": "$ thousand", "prompt": "Calculate the welfare loss of the tariff (in $ thousand).", "answer": 35000,
     "working": "Production triangle = ½ × (70 − 40) × 1 = 15; consumption triangle = ½ × (120 − 80) × 1 = 20; total = 35 ($ × thousand tonnes) = $35m = **$35,000 thousand**."},
+   {"id": "a5", "label": "(a) (v)", "marks": 4, "kind": "p34", "minWords": 70, "minutes": 6,
+    "prompt": "Using your answers above and Text A, comment on the view that the tariff will protect jobs in Country S.",
+    "dataItems": ["40", "70", "80", "10", "35"],
+    "keyTerms": ["domestic output|domestic production|domestic producers|farmers", "imports", "employment|jobs", "manufacturers|input|costs", "retaliation|exports"],
+    "checklist": [check("for", "I use the data for the view: domestic output rises from 40 to 70 thousand tonnes, so farm jobs may rise."),
+                  check("against", "I use Text A against it: sugar is an input for food manufacturers, whose costs rise, so jobs there may fall (and exporters may face retaliation)."),
+                  check("judge", "I give a judgement on how far the view holds.")],
+    "model": "The data support the view for sugar-beet farming: at the $3 tariff-inclusive price, domestic output rises from 40 to 70 thousand tonnes and imports fall from 80 to 10, so farms are likely to hire more workers. However, Text A says sugar is an input for local food manufacturers. Their costs rise by $1 per kg, which makes their products dearer and less competitive, so jobs may be lost there, and exporters could lose jobs if trading partners retaliate. The view is therefore only partly true: the tariff protects jobs in one industry, possibly at the cost of jobs in others."},
    {"id": "b", "label": "(b)", "marks": 10, "kind": "p3rec", "minWords": 350, "minutes": 20,
     "prompt": "Using the data and your knowledge of economics, recommend whether the government of Country S should impose the tariff.",
     "keyTerms": ["tariff", "consumer surplus|consumers", "producer surplus|producers|farmers", "welfare loss", "revenue", "retaliation", "input|manufacturers|costs", "alternative|subsidy"],

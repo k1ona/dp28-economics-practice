@@ -1819,8 +1819,8 @@
   {
    "id": "E-2.7-P2",
    "paper": "P2",
-   "marks": 33,
-   "marksLabel": "Paper 2 style · parts (a)–(e) and (g) · 33 marks",
+   "marks": 31,
+   "marksLabel": "Paper 2 style · parts (a)–(e) and (g) · 31 marks",
    "minutes": 75,
    "title": "Paper 2: a tax on sugary drinks in Country Q",
    "instructions": "Read the text and data, then answer every part. Calculation parts are checked straight away; written parts get feedback.",
@@ -2011,11 +2011,11 @@
    "id": "E-2.7-P3",
    "paper": "P3",
    "hl": true,
-   "marks": 30,
-   "marksLabel": "Paper 3 style · HL · 30 marks",
-   "minutes": 50,
+   "marks": 25,
+   "marksLabel": "Paper 3 style · HL · 25 marks",
+   "minutes": 56,
    "title": "Paper 3 (HL): keeping flour affordable in Country Z",
-   "instructions": "Use the data to answer the calculation parts, then write the policy recommendation.",
+   "instructions": "Use the data to answer the calculation parts (show your working), then the explanation part, then write the policy recommendation.",
    "data": {
     "hypothetical": true,
     "note": "Hypothetical data written for practice. P = price in $ per bag; Q = thousands of bags per week.",
@@ -2106,6 +2106,43 @@
      "prompt": "Calculate the weekly cost of this subsidy to the government.",
      "answer": 396,
      "working": "Cost = $1.80 × 220 thousand bags = **$396 thousand** per week."
+    },
+    {
+     "id": "a7",
+     "label": "(a) (vii)",
+     "marks": 4,
+     "kind": "p34",
+     "minWords": 70,
+     "minutes": 6,
+     "prompt": "Using at least two items of information from your answers above, explain why a maximum price of $9 might harm some of the low-income families it is meant to help.",
+     "dataItems": [
+      "45",
+      "175",
+      "220",
+      "28"
+     ],
+     "keyTerms": [
+      "shortage|excess demand",
+      "quantity supplied|supply",
+      "quantity demanded|demand",
+      "parallel market|black market|queue|rationing",
+      "low-income"
+     ],
+     "checklist": [
+      {
+       "id": "items",
+       "text": "I use two items from my calculations, e.g. quantity supplied falls to 175 thousand while 220 thousand are demanded, a shortage of 45 thousand."
+      },
+      {
+       "id": "chain",
+       "text": "I explain the chain: price held below equilibrium → less supplied, more demanded → shortage → rationing by queues or parallel markets."
+      },
+      {
+       "id": "who",
+       "text": "I explain why low-income families in particular may lose (cannot queue, pay parallel-market prices, lose to better-connected buyers)."
+      }
+     ],
+     "model": "At $9, below the equilibrium of $10, mills supply only 175 thousand bags a week while families want 220 thousand, a shortage of 45 thousand bags. Because price can no longer ration flour, it is rationed by queues, by sellers' favour or on a parallel market at prices above $9. Low-income families, who cannot spend hours queuing or pay parallel-market prices, are among those most likely to go without, so some of them end up worse off than at the free-market price of $10."
     },
     {
      "id": "b",

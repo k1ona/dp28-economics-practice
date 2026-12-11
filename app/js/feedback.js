@@ -4,12 +4,12 @@
 // It never gives a mark: the score shown is a checklist score.
 import { wordCount } from "./util.js";
 
-const CAUSAL = /\b(because|therefore|so that|as a result|leads? to|led to|causing|causes|which means|this means|meaning that|consequently|thus|hence|results? in|due to)\b/gi;
-const EVAL = /\b(however|on the other hand|although|whereas|depends on|it depends|in the short run|in the long run|short[- ]run|long[- ]run|stakeholders?|unintended|assum(e|es|ption|ptions)|ceteris paribus|drawback|limitation|risk|trade-?off|opportunity cost)\b/gi;
+const CAUSAL = /(\b(because|therefore|so that|so|as a result|leads? to|led to|causing|causes|which means|this means|meaning that|consequently|thus|hence|results? in|due to|in turn|which (raises|lowers|increases|reduces|shifts|makes|encourages|discourages)|this (raises|lowers|increases|reduces|shifts|makes|encourages|discourages))\b|→)/gi;
+const EVAL = /\b(however|but|yet|on the other hand|although|whereas|depends on|it depends|in the short run|in the long run|short[- ]run|long[- ]run|short term|long term|stakeholders?|unintended|assum(e|es|ption|ptions)|ceteris paribus|drawback|limitation|weakness|strength|risk|trade-?off|opportunity cost|unless|only if|whether|time lags?|may not|might not|the extent|magnitude)\b/gi;
 const JUDGE = /\b(overall|on balance|in conclusion|to conclude|to a (large|great|limited|certain) extent|the most (effective|important|appropriate)|more (effective|important) than|i (would )?recommend|should (therefore )?be)\b/i;
 const DEFINE = /\b(is defined as|refers to|is the|are the|means|is when|occurs when|is a|are)\b/i;
 const DIAGRAM = /\b(diagram|figure|fig\.|graph)\b/i;
-const CURVE = /\b(shifts?|shifted|curve|axis|axes|equilibrium|MSC|MSB|MPC|MPB|S\d|D\d|S\s?\+\s?tax|Pe|Qe|P1|P2|Q1|Q2|welfare loss|shaded)\b/i;
+const CURVE = /\b(shifts?|shifted|curve|axis|axes|equilibrium|MSC|MSB|MPC|MPB|S\d|D\d|S\s?\+\s?tax|Pe|Qe|P1|P2|Q1|Q2|welfare loss|shaded|AD\d?|SRAS\d?|LRAS|AS|price level|PL\d|real GDP|real output|Y\d|Yf|MC|MR|AC|ATC|AR|Lorenz|line of equality|PPC|PPF)\b/
 const EXAMPLE_HINT = /\b(for example|for instance|e\.g\.|such as|in (19|20)\d\d|in kazakhstan|in astana|in almaty)\b/i;
 const PLACES = /\b(Kazakhstan|Astana|Almaty|Shymkent|Russia|China|India|Japan|Korea|Germany|France|Italy|Spain|UK|United Kingdom|Britain|England|USA|United States|US|America|Canada|Mexico|Brazil|Argentina|Chile|Australia|New Zealand|Norway|Sweden|Denmark|Finland|Netherlands|Ireland|Singapore|Indonesia|Nigeria|Kenya|Egypt|Turkey|Uzbekistan|Kyrgyzstan|Iran|Saudi Arabia|EU|European Union|London|Paris|Stockholm|Berlin|New York|Mexico City|Beijing|Tokyo|Seoul|Bangladesh|Pakistan|Vietnam|Thailand|Philippines|Ghana|South Africa|Ethiopia|Venezuela|Colombia|Peru|Ukraine|Poland)\b/;
 
@@ -36,8 +36,37 @@ export const PROFILES = {
   p2diag: { label: "Paper 2 diagram question · 4 marks", checks: ["terms", "chain", "diagram", "data"] },
   p2eval: { label: "Paper 2 (g) · 15 marks", checks: ["length", "terms", "define", "chain", "diagram", "data", "evaluate", "judge"] },
   p3rec: { label: "Paper 3 (b) recommendation · 10 marks", checks: ["length", "terms", "chain", "data", "evaluate", "judge", "recommend"] },
+  p34: { label: "Paper 3 explain / comment · 4 marks", checks: ["terms", "chain", "data", "asked"] },
   short: { label: "Short answer", checks: ["terms", "chain"] },
 };
+
+/**
+ * The command term of a question (the first one in the prompt; the longer one wins a tie, so "to what extent"
+ * beats "extent"). terms: the commandTerms block of markbands.json. Returns { term, ao, means } or null.
+ */
+export function commandTerm(prompt, terms) {
+  if (!prompt || !terms) return null;
+  const low = String(prompt).toLowerCase();
+  let best = null;
+  for (const [term, v] of Object.entries(terms)) {
+    if (term.startsWith("_")) continue;
+    const m = new RegExp(`\\b${term}\\b`).exec(low);
+    if (m && (!best || m.index < best.index || (m.index === best.index && term.length > best.term.length))) best = { term, index: m.index, ao: v[0], means: v[1] };
+  }
+  if (!best) return null;
+  return { term: best.term.charAt(0).toUpperCase() + best.term.slice(1), ao: best.ao, means: best.means };
+}
+
+/** What the prompt itself demands that markschemes cap on: "two" points, "an example", "two items of information". */
+function demands(prompt) {
+  const low = String(prompt || "").toLowerCase();
+  return {
+    two: /\b(explain|outline|describe|identify|discuss|state) two\b/.test(low),
+    example: /\busing (an|one|a real-world) example\b/.test(low),
+    twoItems: /\b(at least )?two (items|pieces) of (information|data)\b/.test(low),
+  };
+}
+const SIGNPOST = /\b(first(ly)?|second(ly)?|another|a second|the other|in addition|also|one (way|reason|tool|factor|cause|method))\b/gi;
 
 /**
  * Run the automatic checks.
@@ -50,9 +79,31 @@ export function autoChecks(task, text) {
   const words = wordCount(text);
   const sents = sentences(text);
   const want = new Set(prof.checks);
-  if (task.diagramExpected === false) want.delete("diagram");
-  if (task.diagramExpected === true) want.add("diagram");
+  // IB markbands ask for a diagram only "where appropriate": check it only when the question expects one.
+  if (task.diagramExpected === true) want.add("diagram"); else want.delete("diagram");
 
+  const need = demands(task.prompt);
+  if (need.two && ["p1a", "p1b", "p34", "short"].includes(task.kind)) {
+    const n = countMatches(SIGNPOST, text);
+    out.push({ id: "two", met: n >= 2, label: "Two separate points, as the question asks",
+      detail: n >= 2 ? "Your two points are signposted." : "The question asks for two; markschemes treat one well-explained point as answering only part of the question.",
+      action: "Make the two points easy to see: start them \"The first …\" and \"The second …\", and explain each fully." });
+  }
+  if (want.has("asked")) {
+    if (need.example) {
+      const met = EXAMPLE_HINT.test(text) || PLACES.test(text) || /\$?\d/.test(text);
+      out.push({ id: "asked-example", met, label: "The example the question asks for",
+        detail: met ? "You include an example." : "\"Using an example\" with no example cannot reach full marks.",
+        action: "Add a worked example (numbers or a named case) that shows the point." });
+    }
+    if (need.twoItems) {
+      const nums = task.dataNumbers || [];
+      const used = nums.filter((n) => String(text).includes(n)).length;
+      out.push({ id: "asked-items", met: used >= 2, label: `At least two items of information (${used} found)`,
+        detail: used >= 2 ? "You use two or more items from the data." : "Fewer than two items of the data: maximum 3 marks.",
+        action: "Quote two figures from the data and say what each shows." });
+    }
+  }
   if (want.has("length")) {
     const min = task.minWords || 0;
     out.push({ id: "length", met: words >= min, label: `Length (${words} words; aim for at least ${min})`,
@@ -76,13 +127,15 @@ export function autoChecks(task, text) {
   }
   if (want.has("chain")) {
     const n = countMatches(CAUSAL, text);
-    const need = task.kind === "p2diag" || task.kind === "short" ? 1 : Math.max(3, Math.round(words / 90));
+    const need = ["p2diag", "short", "p34"].includes(task.kind) ? 1 : Math.max(3, Math.round(words / 110));
     out.push({ id: "chain", met: n >= need, label: `Chains of reasoning (${n} cause-and-effect links)`,
       detail: n >= need ? "You explain mechanisms, not just outcomes." : "Points are stated rather than explained.",
       action: "Turn each claim into a chain: event → what changes for buyers or sellers → effect on price and quantity → why it matters for the question." });
   }
   if (want.has("diagram")) {
-    const met = DIAGRAM.test(text) && CURVE.test(text);
+    // Credit a text that walks through the diagram (curves, shifts, equilibria) even without the word "diagram".
+    const curveTalk = (String(text).match(new RegExp(CURVE.source, "gi")) || []).length;
+    const met = (DIAGRAM.test(text) && CURVE.test(text)) || curveTalk >= 3;
     out.push({ id: "diagram", met, label: "Diagram referred to and explained in the text",
       detail: met ? "Your text walks through the diagram." : "The text does not refer to a diagram or explain what moves on it.",
       action: "Refer to your diagram by name and explain it: which curve shifts and why, the new price and quantity, and what any shaded area shows." });
@@ -135,7 +188,7 @@ export function buildFeedback(task, text, selfChecks = {}) {
     action: c.action || `Make sure your answer does this: ${c.text.charAt(0).toLowerCase()}${c.text.slice(1)}` }));
   const all = [...auto, ...self];
   const met = all.filter((c) => c.met).length;
-  const order = ["length", "terms", "define", "diagram", "chain", "data", "example", "evaluate", "judge", "recommend"];
+  const order = ["two", "asked-example", "asked-items", "length", "terms", "define", "diagram", "chain", "data", "example", "evaluate", "judge", "recommend"];
   const missing = all.filter((c) => !c.met)
     .sort((a, b) => (a.self ? 50 : order.indexOf(a.id)) - (b.self ? 50 : order.indexOf(b.id)));
   const steps = missing.slice(0, 3).map((c) => ({ id: c.id, label: c.label, action: c.action, detail: c.detail }));

@@ -7,7 +7,7 @@ import { getProfile, visibleFor } from "../schedule.js";
 import { openSection } from "./section.js";
 import { renderDiagram } from "../diagrams.js";
 import { parseNumber, fmtNum } from "../items.js";
-import { buildFeedback, fixedBetween, copiedShare, PROFILES } from "../feedback.js";
+import { buildFeedback, fixedBetween, copiedShare, PROFILES, commandTerm } from "../feedback.js";
 import { onlineEnabled, signedIn, requestFeedback, explain } from "../ai.js";
 
 const DIAGRAM_CHECKS = [
@@ -37,7 +37,7 @@ export function taskFor(q, partId) {
     diagramExpected: src.diagram,
     checklist: src.checklist || [],
     model: src.model || "",
-    dataNumbers: dataNumbers(q),
+    dataNumbers: src.dataItems || dataNumbers(q),
     minutes: src.minutes,
     label: part ? `${q.title || ""} ${part.label}` : q.title || "",
   };
@@ -134,6 +134,8 @@ async function writer(sectionId, q, partId, parentId = null) {
   const prof = PROFILES[task.kind] || PROFILES.short;
   const box = el("div", { class: "writer card" });
   box.append(el("div", { class: "small muted" }, `${prof.label}${task.minWords ? ` · aim for ${task.minWords}+ words` : ""}${task.minutes ? ` · about ${task.minutes} minutes` : ""}`));
+  const ct = commandTerm(task.prompt, (await content.markbands()).commandTerms);
+  if (ct) box.append(el("div", { class: "small" }, el("strong", {}, `Command term: ${ct.term}`), ` (${ct.ao}). ${ct.means}`));
   const draftKey = `draft:${q.id}:${partId || ""}`;
   const saved = parent ? parent.text : ((await db.get("meta", draftKey))?.text || "");
   const ta = el("textarea", { rows: 16, class: "answer", "aria-label": "Your answer", spellcheck: "true" }, saved);
@@ -229,6 +231,7 @@ export async function feedbackScreen(submissionId) {
   if (bands) {
     wrap.append(el("details", { class: "card" }, el("summary", {}, "What examiners look for (markbands in plain language)"),
       el("table", { class: "bands" }, el("tbody", {}, ...bands.bands.map((b) => el("tr", {}, el("th", { scope: "row" }, b.marks), el("td", {}, b.text))))),
+      bands.rules?.length ? el("div", {}, el("strong", {}, "How examiners apply it"), el("ul", {}, ...bands.rules.map((r) => el("li", {}, r)))) : null,
       el("p", { class: "small muted" }, bands.note || "Plain-language paraphrase of the IB markbands.")));
   }
 

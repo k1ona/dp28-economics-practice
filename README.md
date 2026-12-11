@@ -21,3 +21,7 @@ give section and page only.
 - Delay a section: change its `opens` date in `content/course.json`.
 - Next class assessment on the home screen: `content/assessments.json`.
 - Online feedback (optional): `apps_script/` plus `feedbackEndpoint` in `app/config.json`. Empty = off.
+- Feedback calibration: `content/markbands.json` holds the paraphrased markbands, examiner rules (caps such as
+  "one of two points", "no example", mislabelled diagram) and the command terms. Both the offline checks
+  (`app/js/feedback.js`) and the online prompt (`apps_script/Code.gs`) read it, so edit it there. After changing
+  `Code.gs`, paste it into the Apps Script project again and redeploy.
