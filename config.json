@@ -1,7 +1,7 @@
 {
-  "appVersion": "0.1.0",
+  "appVersion": "0.2.0",
   "classLabel": "IB DP Economics HL-SL G2",
-  "feedbackEndpoint": "",
+  "feedbackEndpoint": "https://script.google.com/macros/s/AKfycbzfzI0m1Yp0LmSPb0dMR55vvs-t4QHScsRhxm2JCV2uopiI6-cUh_4Ii-A4F5gRuzMp/exec",
   "teacherPinSalt": "e12bf7c2f64f255dc5fc2f24a206ac6e",
   "teacherPinHash": "ec743aa38d60c3ef982a2030b3b9eee815c72ef79a67bcf34b24fc88f0f66713"
 }

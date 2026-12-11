@@ -1,10 +1,10 @@
 {
- "version": "740f1edbefdd",
+ "version": "3e8610e85b45",
  "files": [
   {
    "path": "config.json",
-   "bytes": 241,
-   "sha256": "4eb79c71090c1962e5a0f38650944a115a6dc2627e5c668d68ced67f4d7a4dba"
+   "bytes": 353,
+   "sha256": "5aed133133372d9b4ef06c866c0c3e5f22c342447eab36f0ee3b43cfcb99bd65"
   },
   {
    "path": "content/assessments.json",
