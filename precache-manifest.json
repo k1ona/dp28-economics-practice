@@ -1,5 +1,5 @@
 {
- "version": "bf71200aa1a4",
+ "version": "740f1edbefdd",
  "files": [
   {
    "path": "config.json",
@@ -28,8 +28,8 @@
   },
   {
    "path": "content/markbands.json",
-   "bytes": 5279,
-   "sha256": "0ebd4f65ca47686218a69bb1996b217f557515a75254445de884313fba1db948"
+   "bytes": 12610,
+   "sha256": "86d8758c1f664ab3da542333c5c9f4ccbe80bbb692bad5de9a63bda4881e6f6e"
   },
   {
    "path": "content/sections/E-1.1.json",
@@ -88,8 +88,8 @@
   },
   {
    "path": "content/sections/E-2.7.json",
-   "bytes": 65260,
-   "sha256": "4c56cda60d7e766ecd54a3afed1446917d4405e822ab0230e12c3e7b3175169c"
+   "bytes": 67000,
+   "sha256": "4f32b6c169b9ed9e22b62ec801a80c2687ec7fa10245bde68f1e76a846f406f1"
   },
   {
    "path": "content/sections/E-2.8.json",
@@ -148,8 +148,8 @@
   },
   {
    "path": "content/sections/E-4.2.json",
-   "bytes": 22156,
-   "sha256": "14bf19d019d4ec8140f659cbf460b66a69acf4421a0e8fa05fdfd845fda0071c"
+   "bytes": 23786,
+   "sha256": "c1b0c1dc2616b37fd746a2a39fc4e1d08400e088fe9651ea535e30c81bf3d463"
   },
   {
    "path": "content/sections/E-4.3.json",
@@ -238,8 +238,8 @@
   },
   {
    "path": "js/feedback.js",
-   "bytes": 11107,
-   "sha256": "eceb8d7c622590e7d97ee9119c6e013915e0f264f2297ae442649a4fe8c27d14"
+   "bytes": 14802,
+   "sha256": "2999f14591e649139f4ea6ce3e5839b652be9f06646a0a16b0e90e13b46a9b73"
   },
   {
    "path": "js/items.js",
@@ -298,8 +298,8 @@
   },
   {
    "path": "js/screens/written.js",
-   "bytes": 16716,
-   "sha256": "dce5de86190356dd95566cb5ca5653a9b06f0679891fb9851d6027a15eda1a0a"
+   "bytes": 17106,
+   "sha256": "e2a0124d2095ff5807b0eb16833fc17f3cb3d62cac24375148d0c908d419cf1c"
   },
   {
    "path": "js/util.js",
