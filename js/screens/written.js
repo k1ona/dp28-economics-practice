@@ -2,6 +2,7 @@
 // the answer writer, and the feedback screen (offline generator, model answer, redraft, optional online feedback).
 import { el, richText, uuid, wordCount, toast, fmtDate, LABEL } from "../util.js";
 import { db } from "../db.js";
+import { logEvent, sectionOf } from "../track.js";
 import { content, findQuestion } from "../content.js";
 import { getProfile, visibleFor } from "../schedule.js";
 import { openSection } from "./section.js";
@@ -107,6 +108,7 @@ function numericPart(q, part) {
     res.replaceChildren(ok ? "Correct." : `Not correct. Answer: ${fmtNum(part.answer, part.dp ?? 2)}${part.unit ? ` ${part.unit}` : ""}.`,
       el("div", { class: "small expl-block", html: richText(part.working || "") }));
     await db.put("itemResults", { best: ok ? 1 : 0, last: ok ? 1 : 0, history: [], response: input.value }, `${q.id}-${part.id}`);
+    logEvent("item", { sectionId: sectionOf(q.id), itemId: `${q.id}-${part.id}`, score: ok ? 1 : 0 });
   });
   box.append(el("div", { class: "num-row" }, input, part.unit ? el("span", { class: "unit" }, part.unit) : null, btn), work, res);
   return box;
@@ -189,6 +191,8 @@ async function writer(sectionId, q, partId, parentId = null) {
       draft: parent ? (parent.draft || 1) + 1 : 1, parentId: parent ? parent.submissionId : null, selfChecks, diagram, feedback: fb,
       copied, at: new Date().toISOString() };
     await db.put("attempts", attempt);
+    logEvent("written", { sectionId, itemId: partId ? `${q.id}-${partId}` : q.id, kind: task.kind, words: fb.words, draft: attempt.draft,
+      score: fb.total ? Math.round((fb.met / fb.total) * 100) / 100 : "" });
     await db.del("meta", draftKey);
     location.hash = `#/fb/${attempt.submissionId}`;
   });

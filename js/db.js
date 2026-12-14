@@ -1,8 +1,8 @@
-// IndexedDB storage. All student work lives here; nothing is kept in localStorage except the theme choice.
+// IndexedDB storage. All student work lives here (only the practice log in syncQueue is sent on); nothing is kept in localStorage except the theme choice.
 
 const DB_NAME = "dp28-economics";
-const DB_VERSION = 1;
-export const STORES = ["profile", "reading", "itemResults", "attempts", "leitner", "ia", "feedback", "meta"];
+const DB_VERSION = 2; // 2: syncQueue (practice log waiting to be sent)
+export const STORES = ["profile", "reading", "itemResults", "attempts", "leitner", "ia", "feedback", "meta", "syncQueue"];
 
 let dbPromise = null;
 
@@ -54,6 +54,7 @@ export const db = {
   async dumpAll() {
     const out = {};
     for (const name of STORES) {
+      if (name === "syncQueue") continue; // the unsent practice log is not part of a backup
       const keys = await db.keys(name);
       const vals = await db.all(name);
       out[name] = keys.map((k, i) => ({ k, v: vals[i] }));

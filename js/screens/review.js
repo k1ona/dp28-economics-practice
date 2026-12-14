@@ -1,6 +1,7 @@
 // Spaced review of key terms from every open section (boxes 1–5: due after 1, 3, 7, 14, 30 days).
 import { el } from "../util.js";
 import { db } from "../db.js";
+import { logEvent, sectionOf } from "../track.js";
 import { content } from "../content.js";
 import { getProfile, visibleFor, sectionStates, todayISO } from "../schedule.js";
 
@@ -66,6 +67,7 @@ export async function reviewScreen() {
       const box = ok ? Math.min(5, (c.box || 0) + 1) : 1;
       if (ok) known++;
       await db.put("leitner", { box, due: addDays(today, GAPS[box]) }, c.id);
+      logEvent("term", { sectionId: sectionOf(c.id), itemId: c.id, score: ok ? 1 : 0 });
       i++; show();
     };
     reveal.addEventListener("click", () => { def.hidden = false; reveal.hidden = true; yes.hidden = false; no.hidden = false; yes.focus(); });

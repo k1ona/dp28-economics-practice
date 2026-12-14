@@ -1,7 +1,7 @@
-// Optional online feedback on written answers, through the class's own Apps Script server.
+// Sign-in and optional online feedback on written answers, through the class's own Apps Script server.
 // Off until the teacher puts the server address in config.json. Students sign in once with their
-// student ID and PIN; after that, a request needs only a connection. Nothing here works offline,
-// and the offline feedback generator (feedback.js) is always available instead.
+// student ID and PIN when they first open the app; the practice log (track.js) uses the same sign-in.
+// Online feedback needs a connection; the offline feedback generator (feedback.js) is always available.
 import { db } from "./db.js";
 import { content } from "./content.js";
 
@@ -10,8 +10,8 @@ export class ApiError extends Error {}
 const MESSAGES = {
   no_endpoint: "Online feedback is not switched on for this class yet.",
   network: "No connection. Your answer is saved; ask for feedback again when you are online.",
-  not_signed_in: "Sign in under Settings → Online feedback first.",
-  bad_credentials: "Student ID or PIN not recognised. Check them under Settings → Online feedback.",
+  not_signed_in: "Sign in under Settings → Sign-in first.",
+  bad_credentials: "Student ID or PIN not recognised. Check them and try again.",
   locked: "Too many wrong PINs. Try again in an hour.",
   rate_limited: "You have used your online feedback for now. Use the checklist feedback and try again later.",
   feedback_off: "Your teacher has paused online feedback.",
@@ -57,8 +57,21 @@ export async function signIn(studentId, pin) {
   const profile = (await db.get("profile", "me")) || {};
   profile.studentId = j.studentId;
   profile.token = j.token;
+  if (j.level === "HL" || j.level === "SL") profile.level = j.level; // the teacher's class list decides the level
+  profile.createdAt = profile.createdAt || new Date().toISOString();
   await db.put("profile", profile, "me");
   return j;
+}
+
+let offlineSkip = false;
+/** Let a student in without signing in, for this visit only, when there is no connection. */
+export function skipSignInOffline() { offlineSkip = true; }
+
+/** True when the class uses sign-in and this device has not signed in yet (teacher preview is exempt). */
+export async function needsSignIn() {
+  if (offlineSkip || !(await onlineEnabled())) return false;
+  const p = await db.get("profile", "me");
+  return !(p && (p.token || p.preview));
 }
 
 export async function signedIn() {

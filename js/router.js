@@ -7,6 +7,7 @@ import { mixedScreen, prepScreen } from "./screens/practice.js";
 import { reviewScreen } from "./screens/review.js";
 import { iaHome, iaPage, iaPractice } from "./screens/ia.js";
 import { settings, setup } from "./screens/settings.js";
+import { needsSignIn } from "./ai.js";
 
 const routes = [
   [/^#\/?$/, () => home()],
@@ -32,6 +33,7 @@ let navToken = 0;
 export async function route() {
   const main = document.getElementById("main");
   const hash = location.hash || "#/";
+  if (!/^#\/(setup|settings)$/.test(hash) && (await needsSignIn())) { location.hash = "#/setup"; return; }
   const token = ++navToken; // a slower, older screen must never overwrite a newer one
   for (const [re, fn] of routes) {
     const m = hash.match(re);

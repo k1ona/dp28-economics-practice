@@ -1,6 +1,6 @@
 // Service worker: pre-caches every file listed in precache-manifest.json so the whole app runs offline.
-// The build script replaces 3e8610e85b45 with a content hash, so a new build installs a new cache.
-const VERSION = "3e8610e85b45";
+// The build script replaces 71790c26e6b0 with a content hash, so a new build installs a new cache.
+const VERSION = "71790c26e6b0";
 const CACHE = `dp28econ-${VERSION}`;
 
 self.addEventListener("install", (event) => {

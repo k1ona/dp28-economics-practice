@@ -1,10 +1,10 @@
 {
- "version": "3e8610e85b45",
+ "version": "71790c26e6b0",
  "files": [
   {
    "path": "config.json",
    "bytes": 353,
-   "sha256": "5aed133133372d9b4ef06c866c0c3e5f22c342447eab36f0ee3b43cfcb99bd65"
+   "sha256": "53f5c4c8321ff84f35fb49f603ff22c82e5ccfc09158fec372824f92dc32575b"
   },
   {
    "path": "content/assessments.json",
@@ -218,8 +218,8 @@
   },
   {
    "path": "js/ai.js",
-   "bytes": 3609,
-   "sha256": "6d70bda5ac96c0faa3387df1df6a702cae0aa12c280d5a9d376854dcca1e0a77"
+   "bytes": 4278,
+   "sha256": "4f3848fe3dd2ee650edbd891cffbabaf7f892da1efa7cd46480fd0f122452184"
   },
   {
    "path": "js/content.js",
@@ -228,8 +228,8 @@
   },
   {
    "path": "js/db.js",
-   "bytes": 3340,
-   "sha256": "522cffc0d62ec9cd2572a02324a808060c943456f5a9823bf92d201c27975b6b"
+   "bytes": 3544,
+   "sha256": "3794941c496d2df257aff06d94d812f9e13665419ce4fc2b451bccdb98cea6fb"
   },
   {
    "path": "js/diagrams.js",
@@ -248,18 +248,18 @@
   },
   {
    "path": "js/main.js",
-   "bytes": 1527,
-   "sha256": "d645b24b2b78a063d9792c397533e8248719d14a93adec3bbf48cb18e3399378"
+   "bytes": 1590,
+   "sha256": "a3a12ecbde39e3cb6879524f3b1d048f1877c6517345a95e1abc98e8340ea945"
   },
   {
    "path": "js/progress.js",
-   "bytes": 1520,
-   "sha256": "525257d0f8c65eb5132765774869d9f1acd9e466b16acf2cbd875a4619f0534e"
+   "bytes": 1706,
+   "sha256": "354a480fc8d6932d8c2f2578ad2d048fd930226f3107fb4c4f7c5ab82ac6be7f"
   },
   {
    "path": "js/router.js",
-   "bytes": 2429,
-   "sha256": "a30b7cb2fd25e475745fc9aebf3229c2ccacb664d240264e71c47f57661e6166"
+   "bytes": 2575,
+   "sha256": "981f4fe971a10886a18ec3580ad935c4673ba6631202a4bde787cb020fa29507"
   },
   {
    "path": "js/schedule.js",
@@ -273,8 +273,8 @@
   },
   {
    "path": "js/screens/ia.js",
-   "bytes": 14669,
-   "sha256": "f5eea4790e26af4e7d1616b393d5852993d7a84264c72a2418bd2a34a2a63811"
+   "bytes": 14898,
+   "sha256": "41c0d3d3f990be411db931de9859830b126c8ad449a0cbb5098b960624f37f74"
   },
   {
    "path": "js/screens/practice.js",
@@ -283,23 +283,28 @@
   },
   {
    "path": "js/screens/review.js",
-   "bytes": 3368,
-   "sha256": "f59138d69adeadd9ecdc73ef88cbacf13bcf2f8a95a77b6423b37414341f83e8"
+   "bytes": 3508,
+   "sha256": "3902ecadcb762262a4fc52dfc965ab258fa2340ec5eb7070f6f99a0a66b5ef46"
   },
   {
    "path": "js/screens/section.js",
-   "bytes": 8883,
-   "sha256": "b91a98dcb2b01caeaca3c912bead9187e9fadbfd6eabc4d6c794322cc8a6533d"
+   "bytes": 9019,
+   "sha256": "e8392de606e1d20f7bd3d9ec51137995be8262b355bd6df9a23890f965acbd2e"
   },
   {
    "path": "js/screens/settings.js",
-   "bytes": 6972,
-   "sha256": "d2439b86187515919b12c0ab293c3233f3f3da69ac05b32768f2f63236dddbc1"
+   "bytes": 9017,
+   "sha256": "3eac39c57894acb2583845cef792300de6a0714f8f51057d05e9aaca9b4bf75b"
   },
   {
    "path": "js/screens/written.js",
-   "bytes": 17106,
-   "sha256": "e2a0124d2095ff5807b0eb16833fc17f3cb3d62cac24375148d0c908d419cf1c"
+   "bytes": 17475,
+   "sha256": "fe7947127233c3b51b5db45f0827151be4fb98c3e389d89651db135074b396d6"
+  },
+  {
+   "path": "js/track.js",
+   "bytes": 4087,
+   "sha256": "017146d06a3f5329db355320b98c55f620be7c1b89afc941e4a9d97f5abbe941"
   },
   {
    "path": "js/util.js",
