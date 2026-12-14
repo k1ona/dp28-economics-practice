@@ -4,6 +4,7 @@ import { db } from "../db.js";
 import { content } from "../content.js";
 import { getProfile, visibleFor, sectionStates, fmtDay } from "../schedule.js";
 import { sectionProgress, recordItem } from "../progress.js";
+import { logEvent } from "../track.js";
 import { renderItem } from "../items.js";
 import { renderDiagram } from "../diagrams.js";
 
@@ -65,8 +66,10 @@ export async function notesScreen(id) {
     const btn = el("button", { type: "button", class: isRead ? "secondary" : "" }, isRead ? "Read ✓" : "Mark as read");
     btn.addEventListener("click", async () => {
       const r = (await db.get("reading", id)) || { read: [] };
-      if (!r.read.includes(n.id)) r.read.push(n.id);
+      const fresh = !r.read.includes(n.id);
+      if (fresh) r.read.push(n.id);
       await db.put("reading", r, id);
+      if (fresh) logEvent("notes", { sectionId: id, itemId: n.id });
       btn.textContent = "Read ✓"; btn.className = "secondary";
     });
     card.append(el("div", { class: "row" }, btn));

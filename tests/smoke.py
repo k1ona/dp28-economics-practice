@@ -14,6 +14,19 @@ SHOTS = ROOT / "tests" / "shots"
 SHOTS.mkdir(exist_ok=True)
 errors = []
 
+EVENTS = []
+def fake_server(route):
+    """Stand-in for the class server: accepts the sign-in and collects the practice log."""
+    import json as _j
+    body = _j.loads(route.request.post_data or "{}")
+    if body.get("action") == "login":
+        ok = body.get("studentId") == "S01" and body.get("pin") == "123456"
+        route.fulfill(json={"ok": True, "studentId": "S01", "level": "HL", "token": "S01.1.test"} if ok else {"ok": False, "error": "bad_credentials"})
+    elif body.get("action") == "activity":
+        EVENTS.extend(body.get("events", [])); route.fulfill(json={"ok": True, "saved": len(body.get("events", []))})
+    else:
+        route.fulfill(json={"ok": False, "error": "feedback_off"})
+
 srv = subprocess.Popen([sys.executable, str(ROOT / "scripts" / "serve.py"), "8123"])
 time.sleep(1)
 try:
@@ -24,9 +37,12 @@ try:
         page.on("console", lambda m: m.type == "error" and errors.append(f"console: {m.text}"))
         page.on("pageerror", lambda e: errors.append(f"pageerror: {e}"))
         base = "http://127.0.0.1:8123/"
-        page.goto(base)
+        ctx.route("https://script.google.com/**", fake_server)
+        page.goto(base + "#/s/E-2.7/notes")  # nothing opens before sign-in
         page.wait_for_selector("text=Welcome")
-        page.click("text=Higher level (HL)")
+        page.fill("#sid", "s01"); page.fill("#pin", "000000"); page.click("button:has-text('Sign in')")
+        page.wait_for_selector("text=not recognised")
+        page.fill("#pin", "123456"); page.click("button:has-text('Sign in')")
         page.wait_for_selector("text=DP Economics practice")
         page.wait_for_timeout(500)
         page.screenshot(path=str(SHOTS / "home.png"), full_page=True)
@@ -101,6 +117,15 @@ try:
         page.goto(base + "#/ia/practice/daryn"); page.fill("textarea.answer", "Efficiency efficiency efficiency. The diagram shows MSC and MSB, a negative externality, welfare loss because 600 and 900.")
         page.click("text=Check my commentary"); page.wait_for_selector("text=Checklist feedback")
         page.goto(base + "#/settings"); page.wait_for_selector("text=Export my work")
+        # Practice log: queued events reach the server, without any answer text.
+        page.evaluate("import('./js/track.js').then(m => m.flush())"); page.wait_for_timeout(1500)
+        kinds = {e["type"] for e in EVENTS}
+        assert {"open", "item", "notes", "written", "term"} <= kinds, f"log types missing: {kinds}"
+        assert all("text" not in e and "response" not in e for e in EVENTS), "answer text must not be logged"
+        assert any(e["type"] == "item" and e["sectionId"] == "E-2.7" and 0 <= e["score"] <= 1 for e in EVENTS)
+        assert len({e["eid"] for e in EVENTS}) == len(EVENTS), "an event was sent twice"
+        assert page.evaluate("import('./js/db.js').then(m => m.db.all('syncQueue')).then(q => q.length)") == 0, "queue not emptied"
+        print("log events:", len(EVENTS), sorted(kinds))
         # Offline: the service worker should serve everything.
         page.goto(base); page.wait_for_timeout(1500)
         page.evaluate("navigator.serviceWorker.ready")
@@ -108,6 +133,11 @@ try:
         ctx.set_offline(True)
         page.reload(); page.wait_for_selector("text=DP Economics practice")
         page.goto(base + "#/s/E-2.7/notes"); page.wait_for_selector("svg.diagram")
+        page.goto(base + "#/s/E-2.7/practice"); page.wait_for_selector(".item")
+        first = page.locator(".item").first
+        if first.get_attribute("data-type") == "mcq":
+            first.locator("input[type=radio]").first.check(); first.locator("button.check").click(); page.wait_for_timeout(300)
+            assert page.evaluate("import('./js/db.js').then(m => m.db.all('syncQueue')).then(q => q.length)") >= 1, "offline work not queued"
         print("offline ok")
         ctx.set_offline(False)
         # SL view hides HL content

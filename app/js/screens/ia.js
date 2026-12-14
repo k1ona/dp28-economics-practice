@@ -6,6 +6,7 @@ import { content } from "../content.js";
 import { buildFeedback } from "../feedback.js";
 import { onlineEnabled, signedIn, requestFeedback, explain } from "../ai.js";
 import { fmtDay } from "../schedule.js";
+import { logEvent } from "../track.js";
 
 const crumbs = (here) => el("nav", { class: "crumbs small" }, el("a", { href: "#/" }, "Home"), " › ",
   here ? el("a", { href: "#/ia" }, "Internal assessment") : "Internal assessment", here ? ` › ${here}` : "");
@@ -183,6 +184,8 @@ export async function iaPractice(id) {
       { label: "Uses facts and numbers from the article", met: (p.numbers || []).some((n) => ta.value.includes(n)), action: "Use the article's own figures in your analysis and calculations." },
     ];
     const steps = items.filter((c) => !c.met).slice(0, 3);
+    logEvent("written", { sectionId: "IA", itemId: p.id, kind: "ia", words: wordCount(ta.value),
+      score: Math.round((items.filter((c) => c.met).length / items.length) * 100) / 100 });
     fbBox.replaceChildren(el("div", { class: "card" }, el("h2", { style: "margin-top:0" }, "Checklist feedback"),
       el("ul", { class: "checklist" }, ...items.map((c) => el("li", { class: c.met ? "met" : "unmet" }, el("span", { class: "mark" }, c.met ? "✓" : "✗"), " ", c.label))),
       steps.length ? el("div", {}, el("strong", {}, "Next steps"), el("ol", {}, ...steps.map((s) => el("li", {}, s.action)))) : el("p", {}, "Every check is met."),

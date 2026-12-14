@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Practice dashboard</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1c2430; --muted:#5d6878; --line:#dfe3ea; --accent:#1f5fae; --good:#1b7a45; --mid:#8a6100; --bad:#b3261e; --bar:#3b7dd8; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#12161c; --card:#1b212a; --ink:#e8ecf2; --muted:#9aa5b5; --line:#2e3744; --accent:#7fb2f0; --good:#6fd39a; --mid:#e3b85a; --bad:#ff8a80; --bar:#5a9bea; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:1180px; margin:0 auto; padding:20px 16px 60px; }
+  h1 { font-size:22px; margin:0 0 2px; } h2 { font-size:17px; margin:0 0 10px; }
+  .muted { color:var(--muted); } .small { font-size:13px; }
+  .bar { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:end; margin:14px 0 18px; }
+  label { font-size:13px; color:var(--muted); display:block; }
+  select { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit, minmax(160px, 1fr)); gap:12px; margin-bottom:16px; }
+  .tile, .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .tile .v { font-size:26px; font-weight:650; } .tile .k { font-size:13px; color:var(--muted); }
+  .card { margin-bottom:16px; overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th { font-size:12.5px; color:var(--muted); font-weight:600; cursor:pointer; user-select:none; position:sticky; top:0; background:var(--card); }
+  th.num, td.num { text-align:right; font-variant-numeric:tabular-nums; }
+  tbody tr.click { cursor:pointer; } tbody tr.click:hover { background:rgba(127,127,127,.09); }
+  tr.sel { background:rgba(59,125,216,.14); }
+  .good { color:var(--good); } .mid { color:var(--mid); } .bad { color:var(--bad); }
+  .pill { display:inline-block; padding:1px 8px; border-radius:99px; border:1px solid var(--line); font-size:12.5px; margin:0 6px 6px 0; }
+  .warn { border-color:var(--bad); color:var(--bad); }
+  svg text { fill:var(--muted); font-size:11px; }
+  .grid2 { display:grid; grid-template-columns:1fr; gap:16px; } @media (min-width:980px) { .grid2 { grid-template-columns:1fr 1fr; } }
+  button.link { background:none; border:0; color:var(--accent); font:inherit; cursor:pointer; padding:0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Practice dashboard</h1>
+  <div class="muted small" id="stamp"></div>
+  <div class="bar">
+    <div><label for="fApp">App</label><select id="fApp"></select></div>
+    <div><label for="fPeriod">Period</label><select id="fPeriod">
+      <option value="7">Last 7 days</option><option value="14">Last 14 days</option><option value="30">Last 30 days</option><option value="0">All time</option></select></div>
+    <div><label for="fLevel">Level</label><select id="fLevel"><option value="">HL and SL</option><option>HL</option><option>SL</option></select></div>
+  </div>
+  <div id="problems"></div>
+  <div class="tiles" id="tiles"></div>
+  <div class="card"><h2>Students active each day</h2><div id="chart"></div></div>
+  <div class="card"><h2>No practice in this period</h2><div id="idle"></div></div>
+  <div class="card"><h2>Students</h2><p class="muted small">Click a student to see their sections. Click a column heading to sort.</p><div id="students"></div><div id="studentDetail"></div></div>
+  <div class="card"><h2>Sections</h2><p class="muted small">Click a section to see its questions. Scores are the average of every checked answer.</p><div id="sections"></div><div id="sectionDetail"></div></div>
+  <div class="card"><h2>Hardest questions (all time)</h2><p class="muted small">Auto-marked questions tried by at least three students, lowest average score first.</p><div id="hard"></div></div>
+  <p class="muted small">Scores come from auto-marked practice and the app's checklist for written answers. They show practice, not grades. Answer text is never stored here.</p>
+</main>
+<script>
+var DATA = /*DATA*/null;
+(function () {
+  if (!DATA) { document.getElementById('stamp').textContent = 'No data.'; return; }
+  var $ = function (id) { return document.getElementById(id); };
+  function el(tag, attrs, kids) {
+    var n = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) { if (k === 'text') n.textContent = attrs[k]; else if (k === 'on') n.addEventListener('click', attrs[k]); else n.setAttribute(k, attrs[k]); });
+    (kids || []).forEach(function (c) { if (c !== null && c !== undefined) n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
+    return n;
+  }
+  function pct(sum, n) { return n ? Math.round(100 * sum / n) : null; }
+  function pctCell(v) { var td = el('td', { class: 'num ' + (v === null ? 'muted' : v >= 80 ? 'good' : v >= 50 ? 'mid' : 'bad'), text: v === null ? '–' : v + '%' }); return td; }
+  function addDays(iso, n) { var d = new Date(iso + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
+  function daysAgo(iso) { return Math.round((new Date(DATA.today + 'T12:00:00Z') - new Date(iso + 'T12:00:00Z')) / 86400000); }
+  function when(iso) { if (!iso) return 'never'; var d = daysAgo(iso); return d <= 0 ? 'today' : d === 1 ? 'yesterday' : d + ' days ago'; }
+  function mins(m) { m = Math.round(m); return m < 60 ? m + ' min' : Math.floor(m / 60) + ' h ' + (m % 60) + ' min'; }
+  function secName(id) { return (DATA.sections && DATA.sections[id]) || id || 'Home and menus'; }
+  function secOrder(id) { var m = String(id).match(/(\d+)\.(\d+)/); return m ? Number(m[1]) * 100 + Number(m[2]) : 9999; }
+
+  var apps = []; DATA.students.forEach(function (s) { if (apps.indexOf(s.app) < 0) apps.push(s.app); });
+  DATA.days.forEach(function (d) { if (apps.indexOf(d.app) < 0) apps.push(d.app); });
+  $('fApp').appendChild(el('option', { value: '', text: apps.length > 1 ? 'All apps' : (apps[0] || 'All apps') }));
+  if (apps.length > 1) apps.forEach(function (a) { $('fApp').appendChild(el('option', { value: a, text: a })); });
+  $('stamp').textContent = 'Updated ' + DATA.generated + ' (Astana time). Reload the page for the latest figures.';
+  (DATA.problems || []).forEach(function (p) { $('problems').appendChild(el('p', { class: 'pill warn', text: 'Could not read ' + p })); });
+
+  var state = { sort: 'last', dir: -1, student: null, section: null };
+
+  function table(cols, rows, opts) {
+    opts = opts || {};
+    var t = el('table'), hr = el('tr');
+    cols.forEach(function (c) {
+      var th = el('th', { class: c.num ? 'num' : '', text: c.label + (opts.sortKey && opts.sortKey === c.key ? (opts.dir > 0 ? ' ▲' : ' ▼') : '') });
+      if (opts.onSort && c.key) th.addEventListener('click', function () { opts.onSort(c.key); });
+      hr.appendChild(th);
+    });
+    t.appendChild(el('thead', {}, [hr]));
+    var tb = el('tbody');
+    rows.forEach(function (r) {
+      var tr = el('tr', { class: (opts.onRow ? 'click ' : '') + (opts.selected && opts.selected(r) ? 'sel' : '') });
+      cols.forEach(function (c) { var v = c.cell(r); tr.appendChild(v instanceof Node ? v : el('td', { class: c.num ? 'num' : '', text: String(v) })); });
+      if (opts.onRow) tr.addEventListener('click', function () { opts.onRow(r); });
+      tb.appendChild(tr);
+    });
+    t.appendChild(tb);
+    return rows.length ? t : el('p', { class: 'muted', text: opts.empty || 'Nothing yet.' });
+  }
+
+  function render() {
+    var app = $('fApp').value, period = Number($('fPeriod').value), level = $('fLevel').value;
+    var from = period ? addDays(DATA.today, -(period - 1)) : '0000-00-00';
+    var roster = DATA.students.filter(function (s) { return (!app || s.app === app) && (!level || s.level === level); });
+    var inRoster = {}; roster.forEach(function (s) { inRoster[s.app + '|' + s.id] = s; });
+    var all = DATA.days.filter(function (d) { return (!app || d.app === app) && inRoster[d.app + '|' + d.sid]; });
+    var rows = all.filter(function (d) { return d.day >= from; });
+
+    // Per student.
+    var byStudent = {};
+    roster.forEach(function (s) { byStudent[s.app + '|' + s.id] = { s: s, last: '', dayset: {}, minutes: 0, items: 0, score: 0, written: 0, notes: 0, terms: 0, secs: {} }; });
+    all.forEach(function (d) { var b = byStudent[d.app + '|' + d.sid]; if (d.day > b.last) b.last = d.day; });
+    rows.forEach(function (d) {
+      var b = byStudent[d.app + '|' + d.sid];
+      b.dayset[d.day] = 1; b.minutes += d.minutes; b.items += d.items; b.score += d.score; b.written += d.written; b.notes += d.notes; b.terms += d.terms;
+      var sc = b.secs[d.sec] || (b.secs[d.sec] = { sec: d.sec, minutes: 0, items: 0, score: 0, written: 0, notes: 0, last: '' });
+      sc.minutes += d.minutes; sc.items += d.items; sc.score += d.score; sc.written += d.written; sc.notes += d.notes; if (d.day > sc.last) sc.last = d.day;
+    });
+    var list = Object.keys(byStudent).map(function (k) { var b = byStudent[k]; b.key = k; b.days = Object.keys(b.dayset).length; b.pct = pct(b.score, b.items); return b; });
+    var active = list.filter(function (b) { return b.days > 0; });
+
+    // Tiles.
+    var tot = { items: 0, score: 0, minutes: 0, written: 0 };
+    rows.forEach(function (d) { tot.items += d.items; tot.score += d.score; tot.minutes += d.minutes; tot.written += d.written; });
+    var avg = pct(tot.score, tot.items);
+    $('tiles').replaceChildren.apply($('tiles'), [
+      ['Students who practised', active.length + ' of ' + roster.length], ['Questions checked', String(tot.items)],
+      ['Average score', avg === null ? '–' : avg + '%'], ['Time practised', mins(tot.minutes)], ['Written answers', String(tot.written)]
+    ].map(function (t) { return el('div', { class: 'tile' }, [el('div', { class: 'v', text: t[1] }), el('div', { class: 'k', text: t[0] })]); }));
+
+    // Daily chart: number of students active each day.
+    var span = period || Math.min(60, Math.max(7, rows.reduce(function (m, d) { return Math.max(m, daysAgo(d.day) + 1); }, 7)));
+    var perDay = {}; rows.forEach(function (d) { (perDay[d.day] || (perDay[d.day] = {}))[d.app + '|' + d.sid] = 1; });
+    var W = Math.max(520, span * 26), H = 150, max = Math.max(1, roster.length);
+    var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + (H + 34)); svg.setAttribute('width', '100%'); svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', 'Students active each day');
+    var bw = (W - 30) / span;
+    for (var i = 0; i < span; i++) {
+      var day = addDays(DATA.today, -(span - 1 - i)), n = perDay[day] ? Object.keys(perDay[day]).length : 0, h = Math.round((H - 16) * n / max);
+      var x = 26 + i * bw;
+      var r = document.createElementNS(svg.namespaceURI, 'rect');
+      r.setAttribute('x', x + 2); r.setAttribute('y', H - h); r.setAttribute('width', Math.max(2, bw - 4)); r.setAttribute('height', Math.max(n ? 2 : 0, h)); r.setAttribute('rx', 3); r.setAttribute('fill', 'var(--bar)');
+      var tip = document.createElementNS(svg.namespaceURI, 'title'); tip.textContent = day + ': ' + n + ' student' + (n === 1 ? '' : 's'); r.appendChild(tip); svg.appendChild(r);
+      if (n) { var v = document.createElementNS(svg.namespaceURI, 'text'); v.setAttribute('x', x + bw / 2); v.setAttribute('y', H - h - 4); v.setAttribute('text-anchor', 'middle'); v.textContent = n; svg.appendChild(v); }
+      if (span <= 14 || i % Math.ceil(span / 12) === 0 || i === span - 1) { var t = document.createElementNS(svg.namespaceURI, 'text'); t.setAttribute('x', x + bw / 2); t.setAttribute('y', H + 16); t.setAttribute('text-anchor', 'middle'); t.textContent = day.slice(8) + '.' + day.slice(5, 7); svg.appendChild(t); }
+    }
+    var base = document.createElementNS(svg.namespaceURI, 'line'); base.setAttribute('x1', 26); base.setAttribute('x2', W - 4); base.setAttribute('y1', H); base.setAttribute('y2', H); base.setAttribute('stroke', 'var(--line)'); svg.appendChild(base);
+    $('chart').replaceChildren(svg);
+
+    // Idle students.
+    var idle = list.filter(function (b) { return b.days === 0; }).sort(function (a, b) { return a.s.name.localeCompare(b.s.name); });
+    $('idle').replaceChildren.apply($('idle'), idle.length ? idle.map(function (b) {
+      return el('span', { class: 'pill', text: b.s.name + (apps.length > 1 && !app ? ' · ' + b.s.app : '') + ' (last: ' + when(b.last) + ')' });
+    }) : [el('span', { class: 'muted', text: roster.length ? 'Every student practised in this period.' : 'No students listed yet.' })]);
+
+    // Students table.
+    var keyFn = { name: function (b) { return b.s.name.toLowerCase(); }, level: function (b) { return b.s.level; }, app: function (b) { return b.s.app; }, last: function (b) { return b.last; },
+      days: function (b) { return b.days; }, minutes: function (b) { return b.minutes; }, items: function (b) { return b.items; }, pct: function (b) { return b.pct === null ? -1 : b.pct; },
+      written: function (b) { return b.written; }, notes: function (b) { return b.notes; } };
+    list.sort(function (a, b) { var x = keyFn[state.sort](a), y = keyFn[state.sort](b); return (x < y ? -1 : x > y ? 1 : a.s.name.localeCompare(b.s.name)) * (x === y ? 1 : state.dir); });
+    var cols = [{ key: 'name', label: 'Student', cell: function (b) { return b.s.name; } }, { key: 'level', label: 'Level', cell: function (b) { return b.s.level; } }];
+    if (apps.length > 1 && !app) cols.push({ key: 'app', label: 'App', cell: function (b) { return b.s.app; } });
+    cols = cols.concat([
+      { key: 'last', label: 'Last practised', cell: function (b) { return when(b.last); } },
+      { key: 'days', label: 'Days active', num: true, cell: function (b) { return b.days; } },
+      { key: 'minutes', label: 'Time', num: true, cell: function (b) { return mins(b.minutes); } },
+      { key: 'items', label: 'Questions', num: true, cell: function (b) { return b.items; } },
+      { key: 'pct', label: 'Average score', num: true, cell: function (b) { return pctCell(b.pct); } },
+      { key: 'written', label: 'Written answers', num: true, cell: function (b) { return b.written; } },
+      { key: 'notes', label: 'Notes read', num: true, cell: function (b) { return b.notes; } }]);
+    $('students').replaceChildren(table(cols, list, { sortKey: state.sort, dir: state.dir, empty: 'No students listed yet.',
+      onSort: function (k) { if (state.sort === k) state.dir = -state.dir; else { state.sort = k; state.dir = (k === 'name' || k === 'level' || k === 'app') ? 1 : -1; } render(); },
+      onRow: function (b) { state.student = state.student === b.key ? null : b.key; render(); }, selected: function (b) { return b.key === state.student; } }));
+    var sd = $('studentDetail'); sd.replaceChildren();
+    var cur = state.student && byStudent[state.student];
+    if (cur) {
+      var secs = Object.keys(cur.secs).map(function (k) { return cur.secs[k]; }).sort(function (a, b) { return secOrder(a.sec) - secOrder(b.sec); });
+      sd.appendChild(el('h2', { style: 'margin-top:16px', text: cur.s.name + ' · ' + cur.s.app }));
+      sd.appendChild(table([
+        { label: 'Section', cell: function (r) { return secName(r.sec); } }, { label: 'Last practised', cell: function (r) { return when(r.last); } },
+        { label: 'Time', num: true, cell: function (r) { return mins(r.minutes); } }, { label: 'Questions', num: true, cell: function (r) { return r.items; } },
+        { label: 'Average score', num: true, cell: function (r) { return pctCell(pct(r.score, r.items)); } }, { label: 'Written answers', num: true, cell: function (r) { return r.written; } },
+        { label: 'Notes read', num: true, cell: function (r) { return r.notes; } }], secs, { empty: 'No practice in this period.' }));
+    }
+
+    // Sections table.
+    var bySec = {};
+    rows.forEach(function (d) {
+      if (!d.sec) return;
+      var k = d.app + '|' + d.sec, b = bySec[k] || (bySec[k] = { key: k, app: d.app, sec: d.sec, who: {}, items: 0, score: 0, minutes: 0, written: 0 });
+      if (d.items || d.written || d.notes || d.minutes) b.who[d.sid] = 1;
+      b.items += d.items; b.score += d.score; b.minutes += d.minutes; b.written += d.written;
+    });
+    var secList = Object.keys(bySec).map(function (k) { return bySec[k]; }).sort(function (a, b) { return a.app.localeCompare(b.app) || secOrder(a.sec) - secOrder(b.sec); });
+    var scols = [{ label: 'Section', cell: function (r) { return secName(r.sec); } }];
+    if (apps.length > 1 && !app) scols.push({ label: 'App', cell: function (r) { return r.app; } });
+    scols = scols.concat([{ label: 'Students', num: true, cell: function (r) { return Object.keys(r.who).length; } }, { label: 'Questions', num: true, cell: function (r) { return r.items; } },
+      { label: 'Average score', num: true, cell: function (r) { return pctCell(pct(r.score, r.items)); } }, { label: 'Time', num: true, cell: function (r) { return mins(r.minutes); } },
+      { label: 'Written answers', num: true, cell: function (r) { return r.written; } }]);
+    $('sections').replaceChildren(table(scols, secList, { empty: 'No practice in this period.',
+      onRow: function (r) { state.section = state.section === r.key ? null : r.key; render(); }, selected: function (r) { return r.key === state.section; } }));
+    var qcols = [{ label: 'Question', cell: function (r) { return r.item; } }, { label: 'Students', num: true, cell: function (r) { return r.students; } },
+      { label: 'Answers checked', num: true, cell: function (r) { return r.n; } }, { label: 'Average score', num: true, cell: function (r) { return pctCell(pct(r.score, r.n)); } }];
+    var det = $('sectionDetail'); det.replaceChildren();
+    if (state.section && bySec[state.section]) {
+      var sc = bySec[state.section];
+      var qs = DATA.items.filter(function (i) { return i.app === sc.app && i.sec === sc.sec; }).sort(function (a, b) { return a.score / a.n - b.score / b.n; });
+      det.appendChild(el('h2', { style: 'margin-top:16px', text: secName(sc.sec) + ' · questions (all time)' }));
+      det.appendChild(table(qcols, qs, { empty: 'No auto-marked questions checked yet.' }));
+    }
+
+    // Hardest questions.
+    var hard = DATA.items.filter(function (i) { return (!app || i.app === app) && i.students >= 3; }).sort(function (a, b) { return a.score / a.n - b.score / b.n; }).slice(0, 12);
+    $('hard').replaceChildren(table([{ label: 'Section', cell: function (r) { return secName(r.sec); } }].concat(qcols), hard, { empty: 'Not enough answers yet.' }));
+  }
+  ['fApp', 'fPeriod', 'fLevel'].forEach(function (id) { $(id).addEventListener('change', render); });
+  render();
+})();
+</script>
+</body>
+</html>

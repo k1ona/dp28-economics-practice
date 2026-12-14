@@ -27,3 +27,34 @@ What it does: when a student presses **Detailed feedback (online)** on a Paper 1
 
 - No grades and no tracking of results. The Log has no answer text.
 - No feedback on real IA drafts: the script only accepts the app's practice article IDs.
+
+## Practice log and teacher dashboard (added 14 Dec 2026)
+
+The app sends a practice log to the same server: which section and question, the score, minutes of active use,
+and the word count of written answers. Answer text is never sent. Students sign in when they first open the app.
+The log is the **Activity** tab of the Sheet (created automatically). Teacher preview is not logged.
+
+### Update an existing set-up
+1. Open the Apps Script project. In `Code.gs`, select everything, delete it, and paste the new `Code.gs`.
+2. Project Settings → tick **Show "appsscript.json" manifest file in editor**. Open `appsscript.json`, replace its
+   contents with the new `appsscript.json` (it adds one permission: reading your own email address, used to
+   check that the person opening the dashboard is you). Save.
+3. Choose the function **dashboardCheck** and press **Run**. Approve the permission prompt.
+4. **Deploy → Manage deployments → pencil icon → Version: New version → Deploy.** The web address stays the same,
+   so the app needs no change.
+5. **Deploy → New deployment → Web app → Execute as: Me → Who has access: Only myself → Deploy.** Copy the
+   address, add `?page=dashboard` to the end, and bookmark it. This is the dashboard.
+
+### Reading the dashboard
+- Filters: app, period, level. Reload the page for the latest figures.
+- Students: last practised, days active, time, questions checked, average score, written answers, notes read.
+  Click a student for their sections.
+- Sections: students, questions, average score, time. Click a section for its questions.
+- Hardest questions: auto-marked questions tried by at least three students, lowest average first.
+
+### Other apps
+Each app keeps its own Sheet with `Students` and `Activity` tabs in the same column order. To show another app,
+add a line to the Settings key `dashboard.sources`: `App name | Google Sheet ID` (one app per line).
+
+### Switch the log off
+Settings tab: `activity.enabled` = FALSE. The app then stops being recorded; sign-in stays.

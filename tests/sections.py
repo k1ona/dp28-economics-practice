@@ -9,6 +9,19 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent.parent
 CHROME = sys.argv[1] if len(sys.argv) > 1 else None
 errors = []
+
+EVENTS = []
+def fake_server(route):
+    """Stand-in for the class server: accepts the sign-in and collects the practice log."""
+    import json as _j
+    body = _j.loads(route.request.post_data or "{}")
+    if body.get("action") == "login":
+        ok = body.get("studentId") == "S01" and body.get("pin") == "123456"
+        route.fulfill(json={"ok": True, "studentId": "S01", "level": "HL", "token": "S01.1.test"} if ok else {"ok": False, "error": "bad_credentials"})
+    elif body.get("action") == "activity":
+        EVENTS.extend(body.get("events", [])); route.fulfill(json={"ok": True, "saved": len(body.get("events", []))})
+    else:
+        route.fulfill(json={"ok": False, "error": "feedback_off"})
 secs = sorted(p.stem for p in (ROOT / "site/content/sections").glob("*.json"))
 srv = subprocess.Popen([sys.executable, str(ROOT / "scripts/serve.py"), "8124"])
 time.sleep(1)
@@ -20,7 +33,9 @@ try:
         page.on("console", lambda m: m.type == "error" and errors.append(f"{cur['where']} console: {m.text}"))
         page.on("pageerror", lambda e: errors.append(f"{cur['where']} pageerror: {e}"))
         base = "http://127.0.0.1:8124/"
-        page.goto(base); page.wait_for_selector("text=Welcome"); page.click("text=Higher level (HL)")
+        page.context.route("https://script.google.com/**", fake_server)
+        page.goto(base); page.wait_for_selector("text=Welcome")
+        page.fill("#sid", "S01"); page.fill("#pin", "123456"); page.click("button:has-text('Sign in')")
         page.wait_for_selector("text=DP Economics practice")
         page.evaluate(PREVIEW_JS); page.wait_for_timeout(300)  # teacher preview: open future sections too
         for s in secs:

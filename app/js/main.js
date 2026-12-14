@@ -2,6 +2,7 @@
 import { db, requestPersistence } from "./db.js";
 import { route } from "./router.js";
 import { toast } from "./util.js";
+import { startTracking } from "./track.js";
 
 function applyTheme() {
   let t = null;
@@ -35,6 +36,7 @@ async function boot() {
   const profile = await db.get("profile", "me");
   if (!profile || !profile.level) location.hash = "#/setup";
   await route();
+  startTracking();
 }
 
 boot();

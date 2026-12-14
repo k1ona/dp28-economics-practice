@@ -1,6 +1,7 @@
-// Progress is always derived from what is stored on this device. Nothing is sent anywhere.
+// Progress shown in the app is derived from what is stored on this device. Scores (never answers) also go to the practice log.
 import { db } from "./db.js";
 import { visibleFor } from "./schedule.js";
+import { logEvent, sectionOf } from "./track.js";
 
 /** Record an answer to an auto-marked item; keeps the best and the last score. */
 export async function recordItem(itemId, score, response) {
@@ -8,6 +9,7 @@ export async function recordItem(itemId, score, response) {
   const entry = { score, at: new Date().toISOString() };
   const next = { best: Math.max(prev.best, score), last: score, history: [...prev.history, entry].slice(-20), response };
   await db.put("itemResults", next, itemId);
+  logEvent("item", { sectionId: sectionOf(itemId), itemId, score: Math.round(score * 100) / 100 });
   return next;
 }
 
